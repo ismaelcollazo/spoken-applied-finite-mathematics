@@ -1,0 +1,2628 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+
+CHAPTER 7 — SETS AND COUNTING
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of
+Chapter 7. Set notation is spoken in words first, with the compact
+printed notation after in parentheses where it helps: "A union B"
+is the printed A ∪ B, "A intersect B" is A ∩ B, and "the complement
+of A" (written A with a bar over it) is the set of elements of the
+universal set that are not in A. Factorials, permutations, and
+combinations are spoken as the source writes them: "5 factorial"
+is 5!, "n P r" is the permutation count, and "n C r" is the
+combination count. Every worked example is carried step by step,
+every content table row by row, and the complete exercise sets are
+included, with all answers separated to the end of the edition.
+The source publishes no answer key for this chapter; every exercise
+answer was computed independently for this edition and is marked
+"(computed)". Print-page markers ("Print page N.", the book's
+printed folio numbers, aligned against the print PDF) stand at
+every print-page boundary in this chapter. This chapter's nine
+figures are all schematic diagrams — Venn diagrams, tree diagrams,
+a circle-seating diagram, and a deck-of-cards diagram — with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is disclosed at each figure. The chapter
+landing page carries no thumbnail image in the source. Section 7.7
+carries no list of learning objectives in the source; that absence
+is disclosed at the section. Disclosures about anything not
+carried, and the register of source defects, appear in place and
+at the very end.
+
+======================================================================
+
+Print page 216.
+
+CHAPTER INTRODUCTION
+
+In this chapter, you will learn to:
+- Use set theory and Venn diagrams to solve counting problems.
+- Use the Multiplication Axiom to solve counting problems.
+- Use Permutations to solve counting problems.
+- Use Combinations to solve counting problems.
+- Use the Binomial Theorem to expand (x + y) to the n.
+
+The chapter contains: Section 7.1, Sets and Counting; Section
+7.1.1, Sets and Counting (Exercises); Section 7.2, Tree Diagrams
+and the Multiplication Axiom; Section 7.2.1, Tree Diagrams and the
+Multiplication Axiom (Exercises); Section 7.3, Permutations;
+Section 7.3.1, Permutations (Exercises); Section 7.4, Circular
+Permutations and Permutations with Similar Elements; Section
+7.4.1, Circular Permutations and Permutations with Similar
+Elements (Exercises); Section 7.5, Combinations; Section 7.5.1,
+Combinations (Exercises); Section 7.6, Combinations — Involving
+Several Sets; Section 7.6.1, Combinations — Involving Several Sets
+(Exercises); Section 7.7, Binomial Theorem; Section 7.7.1,
+Binomial Theorem (Exercises); and Section 7.8, Chapter Review.
+
+======================================================================
+
+Print page 217.
+
+SECTION 7.1 — SETS AND COUNTING
+
+Learning objectives. In this section, you will learn to:
+- Use set notation to represent unions, intersections, and
+  complements of sets.
+- Use Venn diagrams to solve counting problems.
+
+Introduction to Sets
+
+In this section, we will familiarize ourselves with set operations
+and notations, so that we can apply these concepts to both
+counting and probability problems. We begin by defining some
+terms.
+
+Definition: Set and Elements. A set is a collection of objects,
+and its members are called the elements of the set.
+
+We name the set by using capital letters, and enclose its members
+in braces. Suppose we need to list the members of the chess club.
+We use the following set notation.
+
+C = { Ken, Bob, Tran, Shanti, Eric }
+
+Definition: Empty Set. A set that has no members is called an
+empty set. The empty set is denoted by the symbol ∅.
+
+Definition: Set Equality. Two sets are equal if they have the same
+elements.
+
+Definition: Subset. Set A is a subset of a set B if every member of
+A is also a member of B.
+
+Suppose C = { Al, Bob, Chris, David, Ed } and A = { Bob, David }.
+Then A is a subset of C, written as A ⊆ C.
+
+Every set is a subset of itself, and the empty set is a subset of
+every set.
+
+Definition: Union of Two Sets. Let A and B be two sets, then the
+union of A and B, written as A ∪ B, is the set of all elements
+that are either in A or in B, or in both A and B.
+
+Print page 218.
+
+Definition: Intersection of Two Sets. Let A and B be two sets,
+then the intersection of A and B, written as A ∩ B, is the set of
+all elements that are common to both sets A and B.
+
+Definition: Universal Set. A universal set U is the set consisting
+of all elements under consideration.
+
+Definition: Complement of a Set and Disjoint Sets. Let A be any
+set, then the complement of set A, written as A with a bar over
+it, is the set consisting of elements in the universal set U that
+are not in A.
+
+Two sets A and B are called disjoint sets if their intersection is
+an empty set. Clearly, a set and its complement are disjoint;
+however two sets can be disjoint and not be complements.
+
+------ EXAMPLE 7.1.1 ------------------------------------------------
+
+List all the subsets of the set of primary colors { red, yellow,
+blue }.
+
+Solution
+
+The subsets are ∅, {red}, {yellow}, {blue}, {red, yellow}, {red,
+blue}, {yellow, blue}, {red, yellow, blue}.
+
+Note that the empty set is a subset of every set, and a set is a
+subset of itself.
+
+------ EXAMPLE 7.1.2 ------------------------------------------------
+
+Let F = { Aikman, Jackson, Rice, Sanders, Young }, and let B =
+{ Griffey, Jackson, Sanders, Thomas }. Find the intersection of
+the sets F and B.
+
+Solution
+
+The intersection of the two sets is the set whose elements belong
+to both sets. Therefore, F ∩ B = { Jackson, Sanders }.
+
+------ EXAMPLE 7.1.3 ------------------------------------------------
+
+Find the union of the sets F and B given as follows.
+F = { Aikman, Jackson, Rice, Sanders, Young }
+B = { Griffey, Jackson, Sanders, Thomas }
+
+Solution
+
+The union of two sets is the set whose elements are either in A or
+in B or in both A and B. Observe that when writing the union of
+two sets, the repetitions are avoided.
+
+F ∪ B = { Aikman, Griffey, Jackson, Rice, Sanders, Thomas, Young }
+
+Print page 219.
+
+------ EXAMPLE 7.1.4 ------------------------------------------------
+
+Let the universal set U = { red, orange, yellow, green, blue,
+indigo, violet }, and P = { red, yellow, blue }. Find the
+complement of P.
+
+Solution
+
+The complement of a set P is the set consisting of elements in the
+universal set U that are not in P. Therefore,
+
+the complement of P = { orange, green, indigo, violet }.
+
+To achieve a better understanding, let us suppose that the
+universal set U represents the colors of the spectrum, and P the
+primary colors, then the complement of P represents those colors
+of the spectrum that are not primary colors.
+
+------ EXAMPLE 7.1.5 ------------------------------------------------
+
+Let the universal set U = { red, orange, yellow, green, blue,
+indigo, violet }, and P = { red, yellow, blue }. Find a set R so
+that R is not the complement of P but R and P are disjoint.
+
+Solution
+
+R = { orange, green } and P = { red, yellow, blue } are disjoint
+because the intersection of the two sets is the empty set. The
+sets have no elements in common. However they are not complements
+because their union P ∪ R = { red, yellow, blue, orange, green }
+is not equal to the universal set U.
+
+------ EXAMPLE 7.1.6 ------------------------------------------------
+
+Let U = { red, orange, yellow, green, blue, indigo, violet }, P =
+{ red, yellow, blue }, Q = { red, green }, and R = { orange,
+green, indigo }. Find the complement of (P union Q), intersected
+with the complement of R.
+
+Solution
+
+We do the problems in steps:
+
+P ∪ Q = { red, yellow, blue, green }. The complement of (P ∪ Q) =
+{ orange, indigo, violet }. The complement of R = { red, yellow,
+blue, violet }. The complement of (P ∪ Q) intersected with the
+complement of R = {violet}.
+
+Venn Diagrams
+
+We now use Venn diagrams to illustrate the relations between sets.
+In the late 1800s, an English logician named John Venn developed a
+method to represent relationship between sets. He represented
+these relationships using diagrams, which are now known as Venn
+diagrams.
+
+A Venn diagram represents a set as the interior of a circle. Often
+two or more circles are enclosed in a rectangle where the
+rectangle represents the universal set. To visualize an
+intersection or union of a set is easy. In this section, we will
+mainly use Venn diagrams to sort various populations and count
+objects.
+
+Print page 220.
+
+------ EXAMPLE 7.1.7 ------------------------------------------------
+
+Suppose a survey of car enthusiasts showed that over a certain
+time period, 30 drove cars with automatic transmissions, 20 drove
+cars with standard transmissions, and 12 drove cars of both types.
+If everyone in the survey drove cars with one of these
+transmissions, how many people participated in the survey?
+
+Solution
+
+We will use Venn diagrams to solve this problem.
+
+Let the set A represent those car enthusiasts who drove cars with
+automatic transmissions, and set S represent the car enthusiasts
+who drove the cars with standard transmissions. Now we use Venn
+diagrams to sort out the information given in this problem.
+
+Since 12 people drove both cars, we place the number 12 in the
+region common to both sets.
+
+Figure 7.1 (described in place): the Venn diagram for this
+example — two overlapping circles, for automatic and for standard
+transmissions, inside a rectangle for the universal set; the
+overlap region carries the number 12, as the solution states. The
+diagram is a schematic with no function or data behind it, so it
+is described from the values the solution itself gives, and no computed reading is made for it.
+
+Because 30 people drove cars with automatic transmissions, the
+circle A must contain 30 elements. This means that
+
+x + 12 = 30, or x = 18.
+
+Similarly, since 20 people drove cars with standard transmissions,
+the circle B must contain 20 elements.
+
+Thus, y + 12 = 20 which in turn makes y = 8.
+
+Now that all the information is sorted out, it is easy to read
+from the diagram that 18 people drove cars with automatic
+transmissions only, 12 people drove both types of cars, and 8
+drove cars with standard transmissions only.
+
+Therefore, 18 + 12 + 8 = 38 people took part in the survey.
+
+------ EXAMPLE 7.1.8 ------------------------------------------------
+
+A survey of 100 people in California indicates that 60 people have
+visited Disneyland, 15 have visited Knott's Berry Farm, and 6 have
+visited both. How many people have visited neither place?
+
+Solution
+
+The problem is similar to the one in the previous example.
+
+Let the set D represent the people who have visited Disneyland,
+and K the set of people who have visited Knott's Berry Farm.
+
+Figure 7.2 (described in place): the Venn diagram for this
+example — two overlapping circles, for Disneyland and for Knott's
+Berry Farm, inside a rectangle for the universal set of 100
+people. The diagram is a schematic; the region values are the ones
+the solution computes next, and no computed reading is made for it.
+
+Print page 221.
+
+We fill the three regions associated with the sets D and K in the
+same manner as before. Since 100 people participated in the
+survey, the rectangle representing the universal set U must
+contain 100 objects. Let x represent those people in the universal
+set that are neither in the set D nor in K. This means 54 + 6 + 9
++ x = 100, or x = 31.
+
+Therefore, there are 31 people in the survey who have visited
+neither place.
+
+------ EXAMPLE 7.1.9 ------------------------------------------------
+
+A survey of 100 exercise conscious people resulted in the
+following information:
+- 50 jog, 30 swim, and 35 cycle
+- 14 jog and swim
+- 7 swim and cycle
+- 9 jog and cycle
+- 3 people take part in all three activities
+- How many jog but do not swim or cycle?
+- How many take part in only one of the activities?
+- How many do not take part in any of these activities?
+
+Solution
+
+Let J represent the set of people who jog, S the set of people who
+swim, and C who cycle.
+
+In using Venn diagrams, our ultimate aim is to assign a number to
+each region. We always begin by first assigning the number to the
+innermost region and then working our way out.
+
+We'll show the solution step by step. As you practice working out
+such problems, you will find that with practice you will not need
+to draw multiple copies of the diagram.
+
+Figures 7.3 and 7.4 (described in place): the two Venn diagrams
+for this example — three overlapping circles, for jogging,
+swimming, and cycling, inside a rectangle for the universal set,
+shown at successive stages of the solution as the region numbers
+are filled in. The diagrams are schematics; every region value is
+stated in the solution text that follows, and no computed reading is made for them.
+
+Print page 222.
+
+We place a 3 in the innermost region of figure I because it
+represents the number of people who participate in all three
+activities. Next we use figure II to compute x, y and z.
+
+Since 14 people jog and swim, x + 3 = 14, or x = 11.
+
+The fact that 9 people jog and cycle results in y + 3 = 9, or
+y = 6.
+
+Since 7 people swim and cycle, z + 3 = 7, or z = 4.
+
+This information is depicted in figure III.
+
+Now we proceed to find the unknowns m, n and p, as shown in
+figure IV.
+
+Since 50 people jog, m + 11 + 6 + 3 = 50, or m = 30.
+
+30 people swim, therefore, n + 11 + 4 + 3 = 30, or n = 12.
+
+35 people cycle, therefore, p + 6 + 4 + 3 = 35, or p = 22.
+
+By adding all the entries in all three sets, we get a sum of 88.
+Since 100 people were surveyed, the number inside the universal
+set but outside of all three sets is 100 − 88, or 12.
+
+In figure V, all the information is sorted out, and the questions
+can readily be answered.
+- The number of people who jog but do not swim or cycle is 30.
+- The number who take part in only one of these activities is
+  30 + 12 + 22 = 64.
+- The number of people who do not take part in any of these
+  activities is 12.
+
+
+======================================================================
+
+Print page 223.
+
+SECTION 7.1.1 — SETS AND COUNTING (EXERCISES)
+
+Find the indicated sets.
+
+1. List all subsets of the following set. { Al, Bob }
+2. List all subsets of the following set. { Al, Bob, Chris }
+3. List the elements of the following set.
+   { Al, Bob, Chris, Dave } ∩ { Bob, Chris, Dave, Ed }
+4. List the elements of the following set.
+   { Al, Bob, Chris, Dave } ∪ { Bob, Chris, Dave, Ed }
+
+Problems 5–8: Let Universal set U = { a, b, c, d, e, f, g, h, i, j },
+sets V = { a, e, i, f, h }, W = { a, c, e, g, i }. List the members
+of the following sets.
+
+5. (a) V ∪ W (b) V ∩ W
+6. (a) V ∪ W (b) V ∩ W
+   [Disclosed in place — defect D7-1: the source prints problems 5
+   and 6 as the same pair of requests in two sibling lettered
+   lists; both are carried as printed, and the computed answers
+   give both parts for each.]
+7. The complement of (V ∪ W).
+8. The complement of V, intersected with the complement of W.
+
+Problems 9–12: Let Universal set U = { 1, 2, 3, 4, 5, 6, 7, 8, 9,
+10 } and sets A = { 1, 2, 3, 4, 5 }, B = { 1, 3, 4, 6 }, and C =
+{ 2, 4, 6 }. List the members of the following sets.
+
+9. A ∪ B
+10. A ∩ C
+11. The complement of (A ∪ B), intersected with C.
+12. The complement of A, union the complement of (B ∩ C).
+
+Use Venn Diagrams to find the number of elements in the following
+sets.
+
+13. In Mrs. Yamamoto's class of 35 students, 12 students are
+taking history, 18 are taking English, and 4 are taking both.
+Draw a Venn diagram and use it determine how many students are
+taking neither history nor English.
+14. In a survey of 1200 college students, 700 used Spotify to
+listen to music and 400 used iTunes to listen to music; of these,
+100 used both.
+   (a) Draw a Venn Diagram and find the number of people in each
+   region of the diagram.
+   (b) How many used either Spotify or iTunes?
+Print page 224.
+
+15. A survey of athletes revealed that for their minor aches and
+pains, 30 used aspirin, 50 used ibuprofen, and 15 used both. How
+many athletes were surveyed?
+16. In 2016, 80 college students were surveyed about what video
+services they subscribed to. Suppose the survey showed that 50 use
+Amazon Prime, 30 use Netflix, 20 use Hulu. Of those, 13 use Amazon
+Prime and Netflix, 9 use Amazon Prime and Hulu, 7 use Netflix and
+Hulu. 3 students use all three services.
+   (a) Draw a Venn Diagram and use it to determine the number of
+   people in each region of the diagram.
+   (b) How many use at least one of these?
+   (c) How many use none of these?
+17. A survey of 100 students at a college finds that 50 take math,
+40 take English, and 30 take history. Of these 15 take English and
+math, 10 take English and history, 10 take math and history, and
+5 take all three subjects. Draw a Venn diagram and find the
+numbers in each region. Use the diagram to answer the questions
+below.
+   (a) Find the number of students taking math but not the other
+   two subjects.
+   (b) The number of students taking English or math but not
+   history.
+   (c) The number of students taking none of these subjects.
+18. In a survey of investors it was found that 100 invested in
+stocks, 60 in mutual funds, and 50 in bonds. Of these, 35 invested
+in stocks and mutual funds, 30 in mutual funds and bonds, 28 in
+stocks and bonds, and 20 in all three. Draw a Venn diagram and
+find the numbers in each region. Use the diagram to answer the
+questions below.
+   (a) Find the number of investors that participated in the
+   survey.
+   (b) How many invested in stocks or mutual funds but not in
+   bonds?
+   (c) How many invested in exactly one type of investment?
+19. A survey of 100 students at a college finds that 50 take math,
+40 take English, and 30 take history. Of these 15 take English and
+math, 10 take English and history, 10 take math and history, and
+5 take all three subjects. (This question relates back to question
+#17.) For each of the following draw a Venn Diagram and shade the
+indicated sets and determine the number of students in the set.
+   (a) Students who take at least one of these classes
+   (b) Students who take exactly one of these classes
+   (c) Students who take at least two of these classes
+   (d) Students who take exactly two of these classes
+   (e) Students who take at most two of these classes
+   (f) Students who take English or Math but not both
+   (g) Students who take Math or History but not English
+   (h) Students who take all of these classes
+20. In a survey of investors it was found that 100 invested in
+stocks, 60 in mutual funds, and 50 in bonds. Of these, 35 invested
+in stocks and mutual funds, 30 in mutual funds and bonds, 28 in
+stocks and bonds, and 20 in all three. (This question relates back
+to question #18.) For each of the following draw a Venn Diagram
+and shade the indicated sets and determine the number of students
+in the set.
+   (a) Investors who invested in mutual funds only
+   (b) Investors who invested in stocks and bonds but not mutual
+   funds
+Print page 225.
+
+   (c) Investors who invested in exactly one of these investments
+   (d) Investors who invested in exactly two of these investments
+   (e) Investors who invested in at least two of these investments
+   (f) Investors who invested in at most two of these investments
+   (g) Investors who did not invest in bonds
+   (h) Investors who invested in all three investments
+
+======================================================================
+
+Print page 226.
+
+SECTION 7.2 — TREE DIAGRAMS AND THE MULTIPLICATION AXIOM
+
+Learning objectives. In this section you will learn to:
+- Use trees to count possible outcomes in a multi-step process.
+- Use the multiplication axiom to count possible outcomes in a
+  multi-step process.
+
+In this chapter, we are trying to develop counting techniques that
+will be used in the next chapter to study probability. One of the
+most fundamental of such techniques is called the Multiplication
+Axiom. Before we introduce the multiplication axiom, we first look
+at some examples.
+
+------ EXAMPLE 7.2.1 ------------------------------------------------
+
+If a woman has two blouses and three skirts, how many different
+outfits consisting of a blouse and a skirt can she wear?
+
+Solution
+
+Suppose we call the blouses b1 and b2, and skirts s1, s2, and s3.
+
+We can have the following six outfits.
+
+b1 s1, b1 s2, b1 s3, b2 s1, b2 s2, b2 s3
+
+Alternatively, we can draw a tree diagram:
+
+Figure 7.5 (described in place): the tree diagram for this
+example — a first branching into the two blouses, and from each
+blouse a branching into the three skirts, giving the six outfits
+listed above as the six end branches. The diagram is a schematic;
+the six outcomes are listed in the text, and no computed reading is made for it.
+
+The tree diagram gives us all six possibilities. The method
+involves two steps. First the woman chooses a blouse. She has two
+choices: blouse one or blouse two. If she chooses blouse one, she
+has three skirts to match it with; skirt one, skirt two, or skirt
+three. Similarly if she chooses blouse two, she can match it with
+each of the three skirts, again. The tree diagram helps us
+visualize these possibilities.
+
+The reader should note that the process involves two steps. For
+the first step of choosing a blouse, there are two choices, and
+for each choice of a blouse, there are three choices of choosing a
+skirt. So altogether there are 2 · 3 = 6 possibilities.
+
+If, in the previous example, we add the shoes to the outfit, we
+have the following problem.
+
+Print page 227.
+
+------ EXAMPLE 7.2.2 ------------------------------------------------
+
+If a woman has two blouses, three skirts, and two pumps, how many
+different outfits consisting of a blouse, a skirt, and a pair of
+pumps can she wear?
+
+Solution
+
+Suppose we call the blouses b1 and b2, the skirts s1, s2, and s3,
+and the pumps p1, and p2.
+
+The following tree diagram results.
+
+Figure 7.6 (described in place): the tree diagram for this
+example — branchings for blouse (2), then skirt (3), then pumps
+(2), giving twelve end branches. The diagram is a schematic; the
+count and one sample outfit are stated in the text, and no computed reading is made for it.
+
+We count the number of branches in the tree, and see that there
+are 12 different possibilities.
+
+This time the method involves three steps. First, the woman
+chooses a blouse. She has two choices: blouse one or blouse two.
+Now suppose she chooses blouse one. This takes us to step two of
+the process which consists of choosing a skirt. She has three
+choices for a skirt, and let us suppose she chooses skirt two. Now
+that she has chosen a blouse and a skirt, we have moved to the
+third step of choosing a pair of pumps. Since she has two pairs of
+pumps, she has two choices for the last step. Let us suppose she
+chooses pumps two. She has chosen the outfit consisting of blouse
+one, skirt two, and pumps two, or b1 s2 p2. By looking at the
+different branches on the tree, one can easily see the other
+possibilities.
+
+The important thing to observe here, again, is that this is a
+three step process. There are two choices for the first step of
+choosing a blouse. For each choice of a blouse, there are three
+choices of choosing a skirt, and for each combination of a blouse
+and a skirt, there are two choices of selecting a pair of pumps.
+All in all, we have 2 · 3 · 2 = 12 different possibilities.
+
+Tree diagrams help us visualize the different possibilities, but
+they are not practical when the possibilities are numerous.
+Besides, we are mostly interested in finding the number of
+elements in the set and not the actual list of all possibilities;
+once the problem is envisioned, we can solve it without a tree
+diagram. The two examples we just solved may have given us a clue
+to do just that.
+
+Let us now try to solve Example 7.2.2 without a tree diagram. The
+problem involves three steps: choosing a blouse, choosing a skirt,
+and choosing a pair of pumps. The number of ways of choosing each
+are listed below. By multiplying these three numbers we get 12,
+which is what we got when we did the problem using a tree diagram.
+
+Table (ways to choose each item of the outfit): The number of ways
+of choosing a blouse: 2. The number of ways of choosing a skirt: 3.
+The number of ways of choosing pumps: 2.
+
+Print page 228.
+
+The procedure we just employed is called the multiplication axiom.
+
+The Multiplication Axiom
+
+If a task can be done in m ways, and a second task can be done in
+n ways, then the operation involving the first task followed by
+the second can be performed in m · n ways.
+
+The general multiplication axiom is not limited to just two tasks
+and can be used for any number of tasks.
+
+------ EXAMPLE 7.2.3 ------------------------------------------------
+
+A truck license plate consists of a letter followed by four
+digits. How many such license plates are possible?
+
+Solution
+
+Since there are 26 letters and 10 digits, we have the following
+choices for each.
+
+Table (choices per position): Letter: 26. Digit: 10. Digit: 10.
+Digit: 10. Digit: 10.
+
+Therefore, the number of possible license plates is 26 · 10 · 10 ·
+10 · 10 = 260,000.
+
+------ EXAMPLE 7.2.4 ------------------------------------------------
+
+In how many different ways can a 3-question true-false test be
+answered?
+
+Solution
+
+Since there are two choices for each question, we have:
+
+Table (choices per question): Question 1: 2. Question 2: 2.
+Question 3: 2.
+
+Applying the multiplication axiom, we get 2 · 2 · 2 = 8 different
+ways.
+
+We list all eight possibilities: TTT, TTF, TFT, TFF, FTT, FTF,
+FFT, FFF.
+
+The reader should note that the first letter in each possibility
+is the answer corresponding to the first question, the second
+letter corresponds to the answer to the second question, and so
+on. For example, TFF, says that the answer to the first question
+is given as true, and the answers to the second and third
+questions false.
+
+------ EXAMPLE 7.2.5 ------------------------------------------------
+
+In how many different ways can four people be seated in a row?
+
+Solution
+
+Suppose we put four chairs in a row, and proceed to put four
+people in these seats.
+
+There are four choices for the first chair we choose. Once a
+person sits down in that chair, there are only three choices for
+the second chair, and so on. We list as shown below.
+
+Print page 229.
+
+Table (choices per chair): 4, 3, 2, 1.
+
+So there are altogether 4 · 3 · 2 · 1 = 24 different ways.
+
+------ EXAMPLE 7.2.6 ------------------------------------------------
+
+How many three-letter word sequences can be formed using the
+letters { A, B, C } if no letter is to be repeated?
+
+Solution
+
+The problem is very similar to the previous example.
+
+Imagine a child having three building blocks labeled A, B, and C.
+Suppose he puts these blocks on top of each other to make word
+sequences. For the first letter he has three choices, namely A, B,
+or C. Let us suppose he chooses the first letter to be a B, then
+for the second block which must go on top of the first, he has
+only two choices: A or C. And for the last letter he has only one
+choice. We list the choices below.
+
+Table (choices per letter): 3, 2, 1.
+
+Therefore, 6 different word sequences can be formed.
+
+Finally, we'd like to illustrate this with a tree diagram showing
+all six possibilities.
+
+Figure 7.7 (described in place): the tree diagram for this
+example — a first branching into the three letters A, B, C; from
+each, a branching into the two remaining letters; from each of
+those, the one remaining letter — six end branches in all, the six
+sequences counted above. The diagram is a schematic, and no computed reading is made for it.
+
+
+======================================================================
+
+Print page 230.
+
+SECTION 7.2.1 — TREE DIAGRAMS AND THE MULTIPLICATION AXIOM
+(EXERCISES)
+
+Do the following problems using a tree diagram or the
+multiplication axiom.
+
+1. A man has 3 shirts, and 2 pairs of pants. Use a tree diagram to
+determine the number of possible outfits.
+2. In a city election, there are 2 candidates for mayor, and 3 for
+supervisor. Use a tree diagram to find the number of ways to fill
+the two offices.
+3. There are 4 roads from Town A to Town B, 2 roads from Town B to
+Town C. Use a tree diagram to find the number of ways one can
+travel from Town A to Town C.
+4. Brown Home Construction offers a selection of 3 floor plans, 2
+roof types, and 2 exterior wall types. Use a tree diagram to
+determine the number of possible homes available.
+5. For lunch, a small restaurant offers 2 types of soups, three
+kinds of sandwiches, and two types of soft drinks. Use a tree
+diagram to determine the number of possible meals consisting of a
+soup, sandwich, and a soft drink.
+6. A California license plate consists of a number from 1 to 5,
+then three letters followed by three digits. How many such plates
+are possible?
+
+Do the following problems using the Multiplication Axiom.
+
+7. A license plate consists of three letters followed by three
+digits. How many license plates are possible if no letter may be
+repeated?
+8. How many different 4-letter radio station call letters can be
+made if the first letter must be K or W and no letters can be
+repeated?
+9. How many seven-digit telephone numbers are possible if the
+first two digits cannot be ones or zeros?
+10. How many 3-letter word sequences can be formed using the
+letters {a, b, c, d} if no letter is to be repeated?
+
+Use a tree diagram for questions 11 and 12:
+
+11. A family has two children, use a tree diagram to determine all
+four possibilities of outcomes by gender.
+12. A coin is tossed three times and the sequence of heads and
+tails is recorded. Use a tree diagram to list all the possible
+outcomes.
+
+Do the following problems using the Multiplication Axiom.
+
+13. In how many ways can a 4-question true-false test be answered?
+14. In how many ways can three people be arranged to stand in a
+straight line?
+Print page 231.
+
+15. A combination lock is opened by first turning to the left,
+then to the right, and then to the left again. If there are 30
+digits on the dial, how many possible combinations are there?
+16. How many different answers are possible for a multiple-choice
+test with 10 questions and five possible answers for each
+question?
+17. In the past, a college required students to use a 4 digit PIN
+(Personal Identification Number) as their password for its
+registration system. How many different PINs are possible if each
+must have 4 digits with no restrictions on selection or
+arrangement of the digits used?
+18. The college decided that a more secure password system is
+needed. New passwords must have 3 numerical digits followed by 6
+letters. There are no restrictions on the selection of the
+numerical digits. However, the letters I and O are not permitted.
+How many different passwords are possible?
+
+======================================================================
+
+Print page 232.
+
+SECTION 7.3 — PERMUTATIONS
+
+Learning objectives. In this section you will learn to:
+- Count the number of possible permutations (ordered arrangement)
+  of n items taken r at a time.
+- Count the number of possible permutations when there are
+  conditions imposed on the arrangements.
+- Perform calculations using factorials.
+
+In Example 7.2.6 of section 7.2, we were asked to find the word
+sequences formed by using the letters { A, B, C } if no letter is
+to be repeated. The tree diagram gave us the following six
+arrangements.
+
+ABC, ACB, BAC, BCA, CAB, and CBA.
+
+Arrangements like these, where order is important and no element
+is repeated, are called permutations.
+
+Definition: Permutations. A permutation of a set of elements is an
+ordered arrangement where each element is used once.
+
+------ EXAMPLE 7.3.1 ------------------------------------------------
+
+How many three-letter word sequences can be formed using the
+letters { A, B, C, D }?
+
+Solution
+
+There are four choices for the first letter of our word, three
+choices for the second letter, and two choices for the third.
+
+Table (choices per letter): 4, 3, 2.
+
+Applying the multiplication axiom, we get 4 · 3 · 2 = 24 different
+arrangements.
+
+------ EXAMPLE 7.3.2 ------------------------------------------------
+
+How many permutations of the letters of the word ARTICLE have
+consonants in the first and last positions?
+
+Solution
+
+In the word ARTICLE, there are 4 consonants.
+
+Since the first letter must be a consonant, we have four choices
+for the first position, and once we use up a consonant, there are
+only three consonants left for the last spot. We show as follows:
+
+Table (choices for the first and last positions): 4, 3.
+
+Since there are no more restrictions, we can go ahead and make the
+choices for the rest of the positions.
+
+So far we have used up 2 letters, therefore, five remain. So for
+the next position there are five choices, for the position after
+that there are four choices, and so on. We get:
+
+Print page 233.
+
+Table (choices for all seven positions, in the order first, then
+the middle five, then last): 4, 5, 4, 3, 2, 1, 3.
+
+So the total permutations are 4 · 5 · 4 · 3 · 2 · 1 · 3 = 1440.
+
+------ EXAMPLE 7.3.3 ------------------------------------------------
+
+Given five letters { A, B, C, D, E }. Find the following:
+(a) The number of four-letter word sequences.
+(b) The number of three-letter word sequences.
+(c) The number of two-letter word sequences.
+
+Solution
+
+The problem is easily solved by the multiplication axiom, and
+answers are as follows:
+(a) The number of four-letter word sequences is 5 · 4 · 3 · 2 = 120.
+(b) The number of three-letter word sequences is 5 · 4 · 3 = 60.
+(c) The number of two-letter word sequences is 5 · 4 = 20.
+
+We often encounter situations where we have a set of n objects and
+we are selecting r objects to form permutations. We refer to this
+as permutations of n objects taken r at a time, and we write it as
+n P r.
+
+Therefore, the above example can also be answered as listed below.
+(a) The number of four-letter word sequences is 5P4 = 120.
+(b) The number of three-letter word sequences is 5P3 = 60.
+(c) The number of two-letter word sequences is 5P2 = 20.
+
+Before we give a formula for nPr, we'd like to introduce a symbol
+that we will use a great deal in this as well as in the next
+chapter.
+
+Definition: Factorial. n! = n (n − 1) (n − 2) (n − 3) ··· 3 · 2 · 1,
+where n is a natural number. And 0! = 1.
+
+Now we define nPr.
+
+Definition: nPr — The Number of Permutations of n Objects Taken r
+at a Time. nPr = n (n − 1) (n − 2) (n − 3) ··· (n − r + 1), or
+nPr = n! divided by (n − r)!, where n and r are natural numbers.
+
+Print page 234.
+
+The reader should become familiar with both formulas and should
+feel comfortable in applying either.
+
+------ EXAMPLE 7.3.4 ------------------------------------------------
+
+Compute the following using both formulas.
+(a) 6P3
+(b) 7P2
+
+Solution
+
+We will identify n and r in each case and solve using the formulas
+provided.
+
+a. 6P3 = 6 · 5 · 4 = 120, alternately 6P3 = 6! divided by (6 − 3)!
+= 6! divided by 3! = (6 · 5 · 4 · 3 · 2 · 1) divided by (3 · 2 · 1)
+= 120.
+
+b. 7P2 = 7 · 6 = 42, or 7P2 = 7! divided by 5! = (7 · 6 · 5 · 4 ·
+3 · 2 · 1) divided by (5 · 4 · 3 · 2 · 1) = 42.
+
+Next we consider some more permutation problems to get further
+insight into these concepts.
+
+------ EXAMPLE 7.3.5 ------------------------------------------------
+
+In how many different ways can 4 people be seated in a straight
+line if two of them insist on sitting next to each other?
+
+Solution
+
+Let us suppose we have four people A, B, C, and D. Further suppose
+that A and B want to sit together. For the sake of argument, we
+tie A and B together and treat them as one person.
+
+The four people are [AB] C D. Since [AB] is treated as one person,
+we have the following possible arrangements.
+
+[AB] CD, [AB] DC, C [AB] D, D [AB] C, CD [AB], DC [AB]
+
+Note that there are six more such permutations because A and B
+could also be tied in the order BA. And they are:
+
+[BA] CD, [BA] DC, C [BA] D, D [BA] C, CD [BA], DC [BA]
+
+So altogether there are 12 different permutations.
+
+Let us now do the problem using the multiplication axiom.
+
+After we tie two of the people together and treat them as one
+person, we can say we have only three people. The multiplication
+axiom tells us that three people can be seated in 3! ways. Since
+two people can be tied together 2! ways, there are 3! 2! = 12
+different arrangements.
+
+------ EXAMPLE 7.3.6 ------------------------------------------------
+
+You have 4 math books and 5 history books to put on a shelf that
+has 5 slots. In how many ways can the books be shelved if the
+first three slots are filled with math books and the next two
+slots are filled with history books?
+
+Solution
+
+Print page 235.
+
+We first do the problem using the multiplication axiom.
+
+Since the math books go in the first three slots, there are 4
+choices for the first slot, 3 choices for the second and 2 choices
+for the third.
+
+The fourth slot requires a history book, and has five choices.
+Once that choice is made, there are 4 history books left, and
+therefore, 4 choices for the last slot. The choices are shown
+below.
+
+Table (choices per slot): 4, 3, 2, 5, 4.
+
+Therefore, the number of permutations are 4 · 3 · 2 · 5 · 4 = 480.
+
+Alternately, we can see that 4 · 3 · 2 is really same as 4P3, and
+5 · 4 is 5P2.
+
+So the answer can be written as (4P3) (5P2) = 480.
+
+Clearly, this makes sense. For every permutation of three math
+books placed in the first three slots, there are 5P2 permutations
+of history books that can be placed in the last two slots. Hence
+the multiplication axiom applies, and we have the answer
+(4P3) (5P2).
+
+We summarize the concepts of this section:
+
+Note
+1. Permutations. A permutation of a set of elements is an ordered
+arrangement where each element is used once.
+2. Factorial. n! = n (n − 1) (n − 2) (n − 3) ··· 3 · 2 · 1, where n
+is a natural number. 0! = 1.
+3. Permutations of n Objects Taken r at a Time. nPr = n (n − 1)
+(n − 2) (n − 3) ··· (n − r + 1), or nPr = n! divided by (n − r)!,
+where n and r are natural numbers.
+
+
+======================================================================
+
+Print page 236.
+
+SECTION 7.3.1 — PERMUTATIONS (EXERCISES)
+
+Do the following problems using permutations.
+
+1. How many three-letter words can be made using the letters
+{ a, b, c, d, e } if no repetitions are allowed?
+2. A grocery store has five checkout counters, and seven clerks.
+How many different ways can the 7 clerks be assigned to the 5
+counters?
+3. A group of fifteen people who are members of an investment club
+wish to choose a president, and a secretary. How many different
+ways can this be done?
+4. Compute the following.
+   (a) 9P2 (b) 6P4 (c) 8P3 (d) 7P4
+5. In how many ways can the letters of the word CUPERTINO be
+arranged if each letter is used only once in each arrangement?
+6. How many permutations of the letters of the word PROBLEM end in
+a vowel?
+7. How many permutations of the letters of the word SECURITY end
+in a consonant?
+8. How many permutations of the letters PRODUCT have consonants in
+the second and third positions?
+9. How many three-digit numbers are there?
+10. How many three-digit odd numbers are there?
+11. In how many different ways can five people be seated in a row
+if two of them insist on sitting next to each other?
+12. In how many different ways can five people be seated in a row
+if two of them insist on not sitting next to each other?
+13. In how many ways can 3 English, 3 history, and 2 math books be
+set on a shelf, if the English books are set on the left, history
+books in the middle, and math books on the right?
+14. In how many ways can 3 English, 3 history, and 2 math books be
+set on a shelf, if they are grouped by subject?
+15. You have 5 math books and 6 history books to put on a shelf
+with five slots. In how many ways can you put the books on the
+shelf if the first two slots are to be filled with math books and
+the next three with history books?
+16. You have 5 math books and 6 history books to put on a shelf
+with five slots. In how many ways can you put the books on the
+shelf if the first two slots are to be filled with the books of
+one subject and the next three slots are to be filled with the
+books of the other subject?
+17. A bakery has 9 different fancy cakes. In how many ways can 5
+of the 9 fancy cakes be lined up in a row in the bakery display
+case?
+18. A landscaper has 6 different flowering plants. She needs to
+plant 4 of them in a row in a garden. How many different ways can
+4 of the 6 plants be arranged in a row?
+Print page 237.
+
+19. At an auction of used construction vehicles, there are 7
+different vehicles for sale. In how many orders could these 7
+vehicles be listed in the auction program?
+20. A landscaper has 6 different flowering plants and 4 different
+non-flowering bushes. She needs to plant a row of 6 plants in a
+garden. There must be a bush at each end, and four flowering
+plants in a row in between the bushes. How many different
+arrangements in a row are possible?
+21. In how many ways can all 7 letters of the word QUIETLY be
+arranged if the letters Q and U must be next to each other in the
+order QU?
+22. (a) In how many ways can the letters ABCDEXY be arranged if
+the X and Y must be next to each other in either order XY or YX?
+(b) In how many ways can the letters ABCDEXY be arranged if the X
+and Y can not be next to each other?
+
+======================================================================
+
+Print page 238.
+
+SECTION 7.4 — CIRCULAR PERMUTATIONS AND PERMUTATIONS WITH SIMILAR
+ELEMENTS
+
+Learning objectives. In this section you will learn to:
+- Count the number of possible permutations of items arranged in a
+  circle.
+- Count the number of possible permutations when there are
+  repeated items.
+
+In this section we will address the following two problems.
+- In how many different ways can five people be seated in a
+  circle?
+- In how many different ways can the letters of the word
+  MISSISSIPPI be arranged?
+
+The first problem comes under the category of Circular
+Permutations, and the second under Permutations with Similar
+Elements.
+
+Circular Permutations
+
+Suppose we have three people named A, B, and C. We have already
+determined that they can be seated in a straight line in 3! or 6
+ways. Our next problem is to see how many ways these people can be
+seated in a circle. We draw a diagram.
+
+Figure 7.8 (described in place): the diagram for this section —
+three people, A, B, and C, seated around a circle, illustrating
+that rotating the whole seating does not produce a new
+arrangement. The diagram is a schematic; the count it illustrates
+is stated in the text, and no computed reading is made for it.
+
+It happens that there are only two ways we can seat three people
+in a circle, relative to each other's positions. This kind of
+permutation is called a circular permutation. In such cases, no
+matter where the first person sits, the permutation is not
+affected. Each person can shift as many places as they like, and
+the permutation will not be changed. We are interested in the
+position of each person in relation to the others. Imagine the
+people on a merry-go-round; the rotation of the permutation does
+not generate a new permutation. So in circular permutations, the
+first person is considered a place holder, and where he sits does
+not matter.
+
+Definition: Circular Permutations. The number of permutations of n
+elements in a circle is (n − 1)!.
+
+------ EXAMPLE 7.4.1 ------------------------------------------------
+
+In how many different ways can five people be seated at a circular
+table?
+
+Solution
+
+Print page 239.
+
+We have already determined that the first person is just a place
+holder. Therefore, there is only one choice for the first spot. We
+have:
+
+Table (choices around the table): 1, 4, 3, 2, 1.
+
+So the answer is 24.
+
+------ EXAMPLE 7.4.2 ------------------------------------------------
+
+In how many ways can four couples be seated at a round table if
+the men and women want to sit alternately?
+
+Solution
+
+We again emphasize that the first person can sit anywhere without
+affecting the permutation.
+
+So there is only one choice for the first spot. Suppose a man sat
+down first. The chair next to it must belong to a woman, and there
+are 4 choices. The next chair belongs to a man, so there are three
+choices and so on. We list the choices below.
+
+Table (choices around the table): 1, 4, 3, 3, 2, 2, 1, 1.
+
+So the answer is 144.
+
+PERMUTATIONS WITH SIMILAR ELEMENTS
+
+Let us determine the number of distinguishable permutations of the
+letters ELEMENT.
+
+Suppose we make all the letters different by labeling the letters
+as follows.
+
+E1 L E2 M E3 N T
+
+Since all the letters are now different, there are 7! different
+permutations.
+
+Let us now look at one such permutation, say
+
+L E1 M E2 N E3 T
+
+Suppose we form new permutations from this arrangement by only
+moving the E's. Clearly, there are 3! or 6 such arrangements. We
+list them below.
+
+L E1 M E2 N E3 T
+L E1 M E3 N E2 T
+L E2 M E1 N E3 T
+L E2 M E3 N E1 T
+L E3 M E2 N E1 T
+L E3 M E1 N E2 T
+
+[Disclosed in place — defect D7-2: in the source's printed list,
+the third and fourth arrangements drop the final T and the sixth
+subscript prints as a capital I; the list is carried here in its
+evident intended form, with all six arrangements ending in T and
+numbered subscripts, since the surrounding text counts exactly
+these six.]
+
+Because the E's are not different, there is only one arrangement
+LEMENET and not six. This is true for every permutation.
+
+Let us suppose there are n different permutations of the letters
+ELEMENT.
+
+Then there are n · 3! permutations of the letters E1 L E2 M E3 N T.
+
+But we know there are 7! permutations of the letters
+E1 L E2 M E3 N T.
+
+Therefore, n · 3! = 7!
+
+Print page 240.
+
+Or n = 7! divided by 3!.
+
+This gives us the method we are looking for.
+
+Definition: Permutations with Similar Elements. The number of
+permutations of n elements taken n at a time, with r1 elements of
+one kind, r2 elements of another kind, and so on, is n! divided by
+(r1! r2! ··· rk!).
+
+------ EXAMPLE 7.4.3 ------------------------------------------------
+
+Find the number of different permutations of the letters of the
+word MISSISSIPPI.
+
+Solution
+
+The word MISSISSIPPI has 11 letters. If the letters were all
+different there would have been 11! different permutations. But
+MISSISSIPPI has 4 S's, 4 I's, and 2 P's that are alike.
+
+So the answer is 11! divided by (4! 4! 2!) = 34,650.
+
+------ EXAMPLE 7.4.4 ------------------------------------------------
+
+If a coin is tossed six times, how many different outcomes
+consisting of 4 heads and 2 tails are there?
+
+Solution
+
+Again, we have permutations with similar elements.
+
+We are looking for permutations for the letters HHHHTT.
+
+The answer is 6! divided by (4! 2!) = 15.
+
+------ EXAMPLE 7.4.5 ------------------------------------------------
+
+In how many different ways can 4 nickels, 3 dimes, and 2 quarters
+be arranged in a row?
+
+Solution
+
+Assuming that all nickels are similar, all dimes are similar, and
+all quarters are similar, we have permutations with similar
+elements. Therefore, the answer is 9! divided by (4! 3! 2!) =
+1260.
+
+------ EXAMPLE 7.4.6 ------------------------------------------------
+
+A stock broker wants to assign 20 new clients equally to 4 of its
+salespeople. In how many different ways can this be done?
+
+Solution
+
+Print page 241.
+
+This means that each sales person gets 5 clients. The problem can
+be thought of as an ordered partitions problem. In that case,
+using the formula we get 20! divided by (5! 5! 5! 5!) =
+11,732,745,024.
+
+------ EXAMPLE 7.4.7 ------------------------------------------------
+
+A shopping mall has a straight row of 5 flagpoles at its main
+entrance plaza. It has 3 identical green flags and 2 identical
+yellow flags. How many distinct arrangements of flags on the
+flagpoles are possible?
+
+Solution
+
+The problem can be thought of as distinct permutations of the
+letters GGGYY; that is arrangements of 5 letters, where 3 letters
+are similar, and the remaining 2 letters are similar:
+
+5! divided by (3! 2!) = 10.
+
+Just to provide a little more insight into the solution, we list
+all 10 distinct permutations:
+
+GGGYY, GGYGY, GGYYG, GYGGY, GYGYG, GYYGG, YGGGY, YGGYG, YGYGY,
+YYGGG.
+
+We summarize.
+
+Summary
+1. Circular Permutations. The number of permutations of n elements
+in a circle is (n − 1)!.
+2. Permutations with Similar Elements. The number of permutations
+of n elements taken n at a time, with r1 elements of one kind, r2
+elements of another kind, and so on, such that n = r1 + r2 + ··· +
+rk, is n! divided by (r1! r2! ··· rk!). This is also referred to
+as ordered partitions.
+
+
+======================================================================
+
+Print page 242.
+
+SECTION 7.4.1 — CIRCULAR PERMUTATIONS AND PERMUTATIONS WITH
+SIMILAR ELEMENTS (EXERCISES)
+
+Do the following problems using the techniques learned in this
+section.
+
+1. In how many different ways can five children hold hands to play
+"Ring Around the Rosy"?
+2. In how many ways can three people be made to sit at a round
+table?
+3. In how many different ways can six children ride a "Merry Go
+Around" with six horses?
+   [Answer reading disclosed: the computed answer follows the
+   section's own stated circular rule, (n − 1)! — see the answers
+   and defect D7-4.]
+4. In how many ways can three couples be seated at a round table,
+so that men and women sit alternately?
+5. In how many ways can six trinkets be arranged on a chain?
+   [Answer reading disclosed: answered by the section's stated
+   circular rule (n − 1)!; the section states no flip
+   identification for a chain — see defect D7-4.]
+6. In how many ways can five keys be put on a key ring?
+   [Answer reading disclosed: as problem 5 — see defect D7-4.]
+7. Find the number of different permutations of the letters of the
+word MASSACHUSETTS.
+8. Find the number of different permutations of the letters of the
+word MATHEMATICS.
+9. Seven flags are to be flown on seven poles: 3 flags are red, 2
+are white, and 2 are blue. How many different arrangements are
+possible?
+10. How many different ways can 3 pennies, 2 nickels and 5 dimes
+be arranged in a row?
+11. How many four-digit numbers can be made using two 2's and two
+3's?
+12. How many five-digit numbers can be made using two 6's and
+three 7's?
+13. If a coin is tossed 5 times, how many different outcomes of 3
+heads and 2 tails are possible?
+14. If a coin is tossed 10 times, how many different outcomes of 7
+heads and 3 tails are possible?
+15. If a team plays ten games, how many different outcomes of 6
+wins and 4 losses are possible?
+16. If a team plays ten games, how many different ways can the
+team have a winning season?
+
+======================================================================
+
+Print page 243.
+
+SECTION 7.5 — COMBINATIONS
+
+Learning objectives. In this section you will learn to:
+1. Count the number of combinations of r out of n items
+   (selections without regard to arrangement).
+2. Use factorials to perform calculations involving combinations.
+
+Suppose we have a set of three letters { A, B, C }, and we are
+asked to make two-letter word sequences. We have the following six
+permutations.
+
+AB BA BC CB AC CA
+
+Now suppose we have a group of three people { A, B, C } as Al, Bob,
+and Chris, respectively, and we are asked to form committees of
+two people each. This time we have only three committees, namely,
+
+AB BC AC
+
+When forming committees, the order is not important, because the
+committee that has Al and Bob is no different than the committee
+that has Bob and Al. As a result, we have only three committees
+and not six.
+
+Forming word sequences is an example of permutations, while
+forming committees is an example of combinations — the topic of
+this section.
+
+Permutations are those arrangements where order is important,
+while combinations are those arrangements where order is not
+significant. From now on, this is how we will tell permutations
+and combinations apart.
+
+In the above example, there were six permutations, but only three
+combinations.
+
+Just as the symbol nPr represents the number of permutations of n
+objects taken r at a time, nCr represents the number of
+combinations of n objects taken r at a time.
+
+So in the above example, 3P2 = 6, and 3C2 = 3.
+
+Our next goal is to determine the relationship between the number
+of combinations and the number of permutations in a given
+situation.
+
+In the above example, if we knew that there were three
+combinations, we could have found the number of permutations by
+multiplying this number by 2!. That is because each combination
+consists of two letters, and that makes 2! permutations.
+
+------ EXAMPLE 7.5.1 ------------------------------------------------
+
+Given the set of letters { A, B, C, D }. Write the number of
+combinations of three letters, and then from these combinations
+determine the number of permutations.
+
+Solution
+
+We have the following four combinations.
+
+ABC BCD CDA BDA
+
+Since every combination has three letters, there are 3!
+permutations for every combination. We list them below.
+
+Table (the permutations of each combination; each column is one
+combination and its six permutations):
+Column ABC: ABC, ACB, BAC, BCA, CAB, CBA.
+Column BCD: BCD, BDC, CDB, CBD, DCB, DBC.
+Column CDA: CDA, CAD, DAC, DCA, ACD, ADC.
+Column BDA: BDA, BAD, DAB, DBA, ADB, ABD.
+
+Print page 244.
+
+The number of permutations are 3! times the number of
+combinations; that is
+
+4P3 = 3! · 4C3
+
+or
+
+4C3 = 4P3 divided by 3!.
+
+In general, nCr = nPr divided by r!.
+
+Since nPr = n! divided by (n − r)!,
+
+we have, nCr = n! divided by ((n − r)! r!).
+
+Summarizing,
+
+Note
+1. Combinations. A combination of a set of elements is an
+arrangement where each element is used once, and order is not
+important.
+2. The Number of Combinations of n Objects Taken r at a Time.
+nCr = n! divided by ((n − r)! r!), where n and r are natural
+numbers.
+
+------ EXAMPLE 7.5.2 ------------------------------------------------
+
+Compute:
+(a) 5C3
+(b) 7C3
+
+Solution
+
+We use the above formula.
+
+5C3 = 5! divided by ((5 − 3)! 3!) = 5! divided by (2! 3!) = 10.
+
+7C3 = 7! divided by ((7 − 3)! 3!) = 7! divided by (4! 3!) = 35.
+
+Print page 245.
+
+------ EXAMPLE 7.5.3 ------------------------------------------------
+
+In how many different ways can a student select to answer five
+questions from a test that has seven questions, if the order of
+the selection is not important?
+
+Solution
+
+Since the order is not important, it is a combination problem, and
+the answer is
+
+7C5 = 21.
+
+------ EXAMPLE 7.5.4 ------------------------------------------------
+
+How many line segments can be drawn by connecting any two of the
+six points that lie on the circumference of a circle?
+
+Solution
+
+Since the line that goes from point A to point B is same as the
+one that goes from B to A, this is a combination problem.
+
+It is a combination of 6 objects taken 2 at a time. Therefore, the
+answer is
+
+6C2 = 6! divided by (4! 2!) = 15.
+
+------ EXAMPLE 7.5.5 ------------------------------------------------
+
+There are ten people at a party. If they all shake hands, how many
+hand-shakes are possible?
+
+Solution
+
+Note that between any two people there is only one hand shake.
+Therefore, we have
+
+10C2 = 45 hand-shakes.
+
+------ EXAMPLE 7.5.6 ------------------------------------------------
+
+The shopping area of a town is in the shape of square that is 5
+blocks by 5 blocks. How many different routes can a taxi driver
+take to go from one corner of the shopping area to the opposite
+cater-corner?
+
+Solution
+
+Let us suppose the taxi driver drives from the point A, the lower
+left hand corner, to the point B, the upper right hand corner as
+shown in the figure below.
+
+[The source's figure at this point is a two-cell layout table
+carrying only the labels B and A — the corner labels of the route
+diagram; the diagram itself is the 5-by-5 block grid the text
+describes, with A at the lower left corner and B at the upper
+right. Disclosed here; nothing further is carried from the image.]
+
+Print page 246.
+
+To reach his destination, he has to travel ten blocks; five
+horizontal, and five vertical. So if out of the ten blocks he
+chooses any five horizontal, the other five will have to be the
+vertical blocks, and vice versa.
+
+Therefore, all he has to do is to choose 5 out of ten to be the
+horizontal blocks.
+
+The answer is 10C5, or 252.
+
+Alternately, the problem can be solved by permutations with
+similar elements.
+
+The taxi driver's route consists of five horizontal and five
+vertical blocks. If we call a horizontal block H, and a vertical
+block a V, then one possible route may be as follows.
+
+HHHHHVVVVV
+
+Clearly there are 10! divided by (5! 5!) = 252 permutations.
+
+Further note that by definition 10C5 = 10! divided by (5! 5!).
+
+------ EXAMPLE 7.5.7 ------------------------------------------------
+
+If a coin is tossed six times, in how many ways can it fall four
+heads and two tails?
+
+Solution
+
+First we solve this problem using section 6.5 technique —
+permutations with similar elements. [Disclosed in place — defect
+D7-3: the technique named is this book's Section 7.4 material; the
+source's "section 6.5" reference is carried as printed and flagged
+here.]
+
+We need 4 heads and 2 tails, that is
+
+HHHHTT
+
+There are 6! divided by (4! 2!) = 15 permutations.
+
+Now we solve this problem using combinations.
+
+Suppose we have six spots to put the coins on. If we choose any
+four spots for heads, the other two will automatically be tails.
+So the problem is simply
+
+6C4 = 15.
+
+Incidentally, we could have easily chosen the two tails, instead.
+In that case, we would have gotten
+
+6C2 = 15.
+
+Further observe that by definition
+
+6C4 = 6! divided by (2! 4!)
+
+and
+
+6C2 = 6! divided by (4! 2!)
+
+Print page 247.
+
+Which implies 6C4 = 6C2.
+
+
+======================================================================
+
+Print page 248.
+
+SECTION 7.5.1 — COMBINATIONS (EXERCISES)
+
+Do the following problems using combinations.
+
+1. How many different 3-people committees can be chosen from ten
+people?
+2. How many different 5-player teams can be chosen from eight
+players?
+3. In how many ways can a person chose to vote for three out of
+five candidates on a ballot for a school board election?
+4. Compute the following:
+   (a) 9C2 (b) 6C4 (c) 8C3 (d) 7C4
+5. How many 5-card hands can be chosen from a deck of cards?
+6. How many 13-card bridge hands can be chosen from a deck of
+cards?
+7. There are twelve people at a party. If they all shake hands,
+how many different hand-shakes are there?
+8. In how many ways can a student choose to do four questions out
+of five on a test?
+9. Five points lie on a circle. How many chords can be drawn
+through them?
+10. How many diagonals does a hexagon have?
+11. There are five team in a league. How many games are played if
+every team plays each other twice?
+12. A team plays 15 games a season. In how many ways can it have 8
+wins and 7 losses?
+13. In how many different ways can a 4-child family have 2 boys
+and 2 girls?
+14. A coin is tossed five times. In how many ways can it fall
+three heads and two tails?
+15. The shopping area of a town is a square that is six blocks by
+six blocks. How many different routes can a taxi driver take to
+go from one corner of the shopping area to the opposite
+cater-corner?
+16. If the shopping area in the previous problem has a rectangular
+form of 5 blocks by 3 blocks, then how many different routes can a
+taxi driver take to drive from one end of the shopping area to the
+opposite kitty corner end?
+17. A team of 7 workers is assigned to a project. In how many ways
+can 3 of the 7 workers be selected to make a presentation to the
+management about their progress on the project?
+18. A real estate company has 12 houses listed for sale by their
+clients. In how many ways can 5 of the 12 houses be selected to be
+featured in an advertising brochures?
+19. A frozen yogurt store has 9 toppings to choose from. In how
+many ways can 3 of the 9 toppings be selected?
+20. A kindergarten teacher has 14 books about a holiday. In how
+many ways can she select 4 of the books to read to her class in
+the week before the holiday?
+
+Print page 249.
+
+======================================================================
+
+Print page 250.
+
+SECTION 7.6 — COMBINATIONS INVOLVING SEVERAL SETS
+
+Learning objectives. In this section you will learn to:
+- Count the number of items selected from more than one set.
+- Count the number of items selected when there are restrictions
+  on the selections.
+
+So far we have solved the basic combination problem of r objects
+chosen from n different objects. Now we will consider certain
+variations of this problem.
+
+------ EXAMPLE 7.6.1 ------------------------------------------------
+
+How many five-people committees consisting of 2 men and 3 women
+can be chosen from a total of 4 men and 4 women?
+
+Solution
+
+We list 4 men and 4 women as follows:
+
+M1 M2 M3 M4 W1 W2 W3 W4
+
+Since we want 5-people committees consisting of 2 men and 3 women,
+we'll first form all possible two-man committees and all possible
+three-woman committees. Clearly there are 4C2 = 6 two-man
+committees, and 4C3 = 4 three-woman committees, we list them as
+follows:
+
+Table (the committees):
+2-Man Committees: M1 M2; M1 M3; M1 M4; M2 M3; M2 M4; M3 M4.
+3-Woman Committees: W1 W2 W3; W1 W2 W4; W1 W3 W4; W2 W3 W4.
+
+For every 2-man committee there are four 3-woman committees that
+can be chosen to make a 5-person committee. If we choose M1 M2 as
+our 2-man committee, then we can choose any of W1 W2 W3, W1 W2 W4,
+W1 W3 W4, or W2 W3 W4 as our 3-woman committees. As a result, we
+get
+
+[M1 M2] W1 W2 W3, [M1 M2] W1 W2 W4, [M1 M2] W1 W3 W4,
+[M1 M2] W2 W3 W4.
+
+Similarly, if we choose M1 M3 as our 2-man committee, then, again,
+we can choose any of W1 W2 W3, W1 W2 W4, W1 W3 W4, or W2 W3 W4 as
+our 3-woman committees.
+
+[M1 M3] W1 W2 W3, [M1 M3] W1 W2 W4, [M1 M3] W1 W3 W4,
+[M1 M3] W2 W3 W4.
+
+And so on.
+
+Since there are six 2-man committees, and for every 2-man
+committee there are four 3-woman committees, there are altogether
+6 · 4 = 24 five-people committees.
+
+In essence, we are applying the multiplication axiom to the
+different combinations.
+
+Print page 251.
+
+------ EXAMPLE 7.6.2 ------------------------------------------------
+
+A high school club consists of 4 freshmen, 5 sophomores, 5 juniors,
+and 6 seniors. How many ways can a committee of 4 people be chosen
+that includes
+(a) One student from each class?
+(b) All juniors?
+(c) Two freshmen and 2 seniors?
+(d) No freshmen?
+(e) At least three seniors?
+
+Solution
+
+a. Applying the multiplication axiom to the combinations involved,
+we get
+
+(4C1) (5C1) (5C1) (6C1) = 600.
+
+b. We are choosing all 4 members from the 5 juniors, and none from
+the others.
+
+5C4 = 5.
+
+c. 4C2 · 6C2 = 90.
+
+d. Since we don't want any freshmen on the committee, we need to
+choose all members from the remaining 16. That is
+
+16C4 = 1820.
+
+e. Of the 4 people on the committee, we want at least three
+seniors. This can be done in two ways. We could have three
+seniors, and one non-senior, or all four seniors.
+
+(6C3) (14C1) + 6C4 = 295.
+
+------ EXAMPLE 7.6.3 ------------------------------------------------
+
+How many five-letter word sequences consisting of 2 vowels and 3
+consonants can be formed from the letters of the word INTRODUCE?
+
+Solution
+
+First we select a group of five letters consisting of 2 vowels and
+3 consonants. Since there are 4 vowels and 5 consonants, we have
+
+(4C2) (5C3).
+
+Since our next task is to make word sequences out of these
+letters, we multiply these by 5!.
+
+(4C2) (5C3) (5!) = 7200.
+
+------ EXAMPLE 7.6.4 ------------------------------------------------
+
+A standard deck of playing cards has 52 cards consisting of 4
+suits each with 13 cards. In how many different ways can a 5-card
+hand consisting of four cards of one suit and one of another be
+drawn?
+
+Solution
+
+Print page 252.
+
+We will do the problem using the following steps. Step 1. Select a
+suit. Step 2. Select four cards from this suit. Step 3. Select
+another suit. Step 4. Select a card from that suit.
+
+Applying the multiplication axiom, we have:
+
+Table (ways at each step): Ways of selecting the first suit: 4C1.
+Ways of selecting 4 cards from this suit: 13C4. Ways of selecting
+the next suit: 3C1. Ways of selecting a card from that suit: 13C1.
+
+(4C1) (13C4) (3C1) (13C1) = 111,540.
+
+A STANDARD DECK OF 52 PLAYING CARDS
+
+As in the previous example, many examples and homework problems in
+this book refer to a standard deck of 52 playing cards. Before we
+end this section, we take a minute to describe a standard deck of
+playing cards, as some readers may not be familiar with this.
+
+A standard deck of 52 playing cards has 4 suits with 13 cards in
+each suit.
+
+Figure 7.9 (described in place): the deck-of-cards diagram for
+this section — the 52 cards of a standard deck displayed by suit.
+The diagram's full content is the display table that follows in
+the text, carried row by row below; the diagram itself adds
+nothing beyond it, and no computed reading is made for it.
+
+Each suit is associated with a color, either black (spades, clubs)
+or red (diamonds, hearts).
+
+Each suit contains 13 denominations (or values) for cards:
+
+nine numbers 2, 3, 4, …., 10 and Jack (J), Queen (Q), King (K),
+Ace (A).
+
+The Jack, Queen and King are called "face cards" because they have
+pictures on them. Therefore a standard deck has 12 face cards:
+(3 values J Q K) × (4 suits: diamonds, hearts, spades, clubs).
+
+We can visualize the 52 cards by the following display.
+
+Table (the standard deck; columns: Suit, Color, Values
+(Denominations)):
+Diamonds: Red: 2 3 4 5 6 7 8 9 10 J Q K A.
+Hearts: Red: 2 3 4 5 6 7 8 9 10 J Q K A.
+Spades: Black: 2 3 4 5 6 7 8 9 10 J Q K A.
+Clubs: Black: 2 3 4 5 6 7 8 9 10 J Q K A.
+
+
+======================================================================
+
+Print page 253.
+
+SECTION 7.6.1 — COMBINATIONS INVOLVING SEVERAL SETS (EXERCISES)
+
+Following problems involve combinations from several different
+sets.
+
+1. How many 5-people committees consisting of three boys and two
+girls can be chosen from a group of four boys and four girls?
+2. A club has 4 men, 5 women, 8 boys and 10 girls as members. In
+how many ways can a group of 2 men, 3 women, 4 boys and 4 girls be
+chosen?
+3. How many 4-people committees chosen from 4 men and 6 women will
+have at least 3 men?
+4. A batch contains 10 transistors of which three are defective.
+If three are chosen, in how many ways can they be selected with
+two defective?
+5. In how many ways can five counters labeled A, B, C, D and E at
+a store be staffed by two men and three women chosen from a group
+of four men and six women?
+6. How many 4-letter word sequences consisting of two vowels and
+two consonants can be made from the letters of the word PHOENIX if
+no letter is repeated?
+
+Three marbles are chosen from an urn that contains 5 red, 4 white,
+and 3 blue marbles. How many samples of the following type are
+possible?
+
+7. All three white.
+8. Two blue and one white.
+9. One of each color.
+10. All three of the same color.
+11. At least two red.
+12. None red.
+
+The following problems involve combinations from several different
+sets.
+
+Five coins are chosen from a bag that contains 4 dimes, 5 nickels,
+and 6 pennies. How many samples of five coins of the following
+types are possible?
+
+13. At least four nickels.
+14. No pennies.
+15. Five of a kind.
+16. Four of a kind.
+17. Two of one kind, two of another, and one of the third.
+18. Three of one kind and two of another.
+
+Find the number of different ways draw a 5-card hand from a deck
+to have the following combinations.
+
+19. Three face cards.
+   [Answer reading disclosed: read as exactly three face cards,
+   the other two cards non-face — see defect D7-6.]
+20. A heart flush (all hearts).
+Print page 254.
+
+21. Two hearts and three diamonds.
+22. Two cards of one suit, and three of another suit.
+23. Two kings and three queens. [The source prints "queesns"; the
+   word is queens.]
+24. 2 cards of one value and 3 of another value.
+
+The party affiliation of the 100 United States Senators in the
+114th Congress, January 2015, was: 44 Democrats, 54 Republicans,
+and 2 Independents.
+
+25. In how many ways could a 10 person committee be selected if
+it is to contain 4 Democrats, 5 Republicans, and 1 Independent?
+26. In how many different ways could a 10 person committee be
+selected with 6 or 7 Republicans and the Democrats (with no
+Independents)?
+
+The 100 United States Senators in the 114th Congress, January
+2015, included 80 men and 20 women. Suppose a committee senators
+is working on legislation about wage discrimination by gender.
+
+27. In how many ways could a 12 person committee be selected to
+contain equal numbers of men and women.
+28. In how many ways could a 6 person committee be selected to
+contain fewer women than men?
+
+Jorge has 6 rock songs, 7 rap songs and 4 country songs that he
+likes to listen to while he exercises. He randomly selects six (6)
+of these songs to create a playlist to listen to today while he
+exercises.
+
+How many different playlists of 6 songs can be selected that
+satisfy each of the following: (We care which songs are selected
+to be on the playlist, but not what order they are selected or
+listed in.)
+
+29. Playlist has 2 songs of each type.
+30. Playlist has no country songs.
+31. Playlist has 3 rocks, 2 raps, and 1 country song.
+32. Playlist has 3 or 4 rock songs and all the rest are rap songs.
+
+======================================================================
+
+Print page 255.
+
+SECTION 7.7 — BINOMIAL THEOREM
+
+[Disclosure: this section carries NO list of learning objectives in the source — verified in the source. None is invented here.]
+
+We end this chapter with one more application of combinations.
+Combinations are used in determining the coefficients of a
+binomial expansion such as (x + y) to the n. Expanding a binomial
+expression by multiplying it out is a very tedious task, and is
+not practiced. Instead, a formula known as the Binomial Theorem is
+utilized to determine such an expansion. Before we introduce the
+Binomial Theorem, however, consider the following expansions.
+
+(x + y)^2 = x^2 + 2xy + y^2
+(x + y)^3 = x^3 + 3x^2 y + 3x y^2 + y^3
+(x + y)^4 = x^4 + 4x^3 y + 6x^2 y^2 + 4x y^3 + y^4
+(x + y)^5 = x^5 + 5x^4 y + 10x^3 y^2 + 10x^2 y^3 + 5x y^4 + y^5
+(x + y)^6 = x^6 + 6x^5 y + 15x^4 y^2 + 20x^3 y^3 + 15x^2 y^4 +
+6x y^5 + y^6
+
+[Disclosed in place — defect D7-5: in the source's printed list,
+the (x + y)^4 line prints the second term as "4 x^2 y" and the
+(x + y)^6 line prints its first term as "x 6"; both are carried
+here in their correct forms, 4x^3 y and x^6, which the list's own
+stated observations (powers of x decrease by one from n) require.]
+
+We make the following observations.
+- There are n + 1 terms in the expansion (x + y)^n.
+- The sum of the powers of x and y is n.
+- The powers of x begin with n and decrease by one with each
+  successive term. The powers of y begin with 0 and increase by
+  one with each successive term.
+
+Suppose we want to expand (x + y)^3. We first write the expansion
+without the coefficients. We temporarily substitute a blank in
+place of the coefficients.
+
+(x + y)^3 = □ x^3 + □ x^2 y + □ x y^2 + □ y^3   (I)
+
+Our next job is to replace each of the blanks in equation (I) with
+the corresponding coefficients that belong to this expansion.
+Clearly,
+
+(x + y)^3 = (x + y)(x + y)(x + y).
+
+If we multiply the right side and do not collect terms, we get the
+following.
+
+xxx + xxy + xyx + xyy + yxx + yxy + yyx + yyy
+
+Each product in the above expansion is the result of multiplying
+three variables by picking one from each of the factors
+(x + y)(x + y)(x + y). For example, the product xxy is gotten by
+choosing x from the first factor, x from the second factor, and y
+from the third factor. There are three such products that simplify
+to x^2 y, namely xxy, xyx, and yxx. These products take place when
+we choose an x from two of the factors and choose a y from the
+other factor. Clearly this can be done in 3C2, or 3 ways.
+Therefore, the coefficient of the term x^2 y is 3. The coefficients
+of the other terms are obtained in a similar manner.
+
+We now replace the blanks with the coefficients in equation (I),
+and we get
+
+(x + y)^3 = x^3 + 3x^2 y + 3x y^2 + y^3.
+
+------ EXAMPLE 7.7.1 ------------------------------------------------
+
+Find the coefficient of the term x^2 y^5 in the expansion
+(x + y)^7.
+
+Solution
+
+The expansion (x + y)^7 = (x + y) (x + y) (x + y) (x + y) (x + y)
+(x + y) (x + y).
+
+In multiplying the right side, each product is gotten by picking
+an x or y from each of the seven factors (x + y) (x + y) (x + y)
+(x + y) (x + y) (x + y) (x + y).
+
+Print page 256.
+
+The term x^2 y^5 is obtained by choosing an x from two of the
+factors and a y from the other five factors. This can be done in
+7C2, or 21 ways.
+
+Therefore, the coefficient of the term x^2 y^5 is 21.
+
+------ EXAMPLE 7.7.2 ------------------------------------------------
+
+Expand (x + y)^7.
+
+Solution
+
+We first write the expansion without the coefficients.
+
+(x + y)^7 = □ x^7 + □ x^6 y + □ x^5 y^2 + □ x^4 y^3 + □ x^3 y^4 +
+□ x^2 y^5 + □ x y^6 + □ y^7
+
+Now we determine the coefficient of each term as we did in
+Example 7.7.1.
+
+The coefficient of the term x^7 is 7C7 or 7C0 which equals 1.
+
+The coefficient of the term x^6 y is 7C6 or 7C1 which equals 7.
+
+The coefficient of the term x^5 y^2 is 7C5 or 7C2 which equals 21.
+
+The coefficient of the term x^4 y^3 is 7C4 or 7C3 which equals 35,
+
+and so on.
+
+Substituting, we get: (x + y)^7 = x^7 + 7x^6 y + 21x^5 y^2 +
+35x^4 y^3 + 35x^3 y^4 + 21x^2 y^5 + 7x y^6 + y^7.
+
+We generalize the result.
+
+Definition: Binomial Theorem. (x + y)^n = nC0 x^n + nC1 x^(n−1) y +
+nC2 x^(n−2) y^2 + ··· + nC(n−1) x y^(n−1) + nCn y^n.
+
+------ EXAMPLE 7.7.3 ------------------------------------------------
+
+Expand (3a − 2b)^4.
+
+Solution
+
+If we let x = 3a and y = −2b, and apply the Binomial Theorem, we
+get
+
+(3a − 2b)^4 = 4C0 (3a)^4 + 4C1 (3a)^3 (−2b) + 4C2 (3a)^2 (−2b)^2 +
+4C3 (3a) (−2b)^3 + 4C4 (−2b)^4
+= 1 (81 a^4) + 4 (27 a^3) (−2b) + 6 (9 a^2) (4 b^2) + 4 (3a)
+(−8 b^3) + 1 (16 b^4)
+= 81 a^4 − 216 a^3 b + 216 a^2 b^2 − 96 a b^3 + 16 b^4.
+
+------ EXAMPLE 7.7.4 ------------------------------------------------
+
+Find the fifth term of the expansion (3a − 2b)^7.
+
+Solution
+
+Print page 257.
+
+The Binomial theorem tells us that in the r-th term of an
+expansion, the exponent of the y term is always one less than r,
+and, the coefficient of the term is nC(r−1).
+
+n = 7 and r − 1 = 5 − 1 = 4, so the coefficient is 7C4 = 35.
+
+Thus, the fifth term is (7C4) (3a)^3 (−2b)^4 = 35 (27 a^3)
+(16 b^4) = 15120 a^3 b^4.
+
+
+======================================================================
+
+Print page 258.
+
+SECTION 7.7.1 — BINOMIAL THEOREM (EXERCISES)
+
+Use the Binomial Theorem to do the following problems.
+
+1. Expand (a + b)^5.
+2. Expand (a − b)^6.
+3. Expand (x − 2y)^5.
+4. Expand (2x − 3y)^4.
+5. Find the third term of (2x − 3y)^6.
+6. Find the sixth term of (5x + y)^8.
+7. Find the coefficient of the x^3 y^4 term in the expansion of
+(2x + y)^7.
+8. Find the coefficient of the a^4 b^6 term in the expansion of
+(3a − b)^10.
+9. A coin is tossed 5 times, in how many ways is it possible to
+get three heads and two tails?
+10. A coin is tossed 10 times, in how many ways is it possible to
+get seven heads and three tails?
+11. How many subsets are there of a set that has 6 elements?
+12. How many subsets are there of a set that has n elements?
+
+======================================================================
+
+Print page 259.
+
+SECTION 7.8 — CHAPTER REVIEW
+
+1. Suppose of the 4,000 freshmen at a college everyone is enrolled
+in a mathematics or an English class during a given quarter. If
+2,000 are enrolled in a mathematics class, and 3,000 in an English
+class, how many are enrolled in both a mathematics class and an
+English class?
+2. In a survey of 250 people, it was found that 125 had read Time
+magazine, 175 had read Newsweek, 100 had read U. S. News, 75 had
+read Time and Newsweek, 60 had read Newsweek and U. S. News, 55
+had read Time and U. S. News, and 25 had read all three.
+   (a) How many had read Time but not the other two?
+   (b) How many had read Time or Newsweek but not the U. S. News
+   And World Report?
+   (c) How many had read none of these three magazines?
+3. At a manufacturing plant, a product goes through assembly,
+testing, and packing. If a plant has three assembly stations, two
+testing stations, and two packing stations, in how many different
+ways can a product achieve its completion?
+4. Six people are to line up for a photograph. How many different
+lineups are possible if three of them insist on standing next to
+each other?
+5. How many four-letter word sequences can be made from the
+letters of the word CUPERTINO?
+6. In how many different ways can a 20-question multiple choice
+test be designed so that its answers contain 2 A's, 4 B's, 9 C's,
+3 D's, and 2 E's?
+7. The U. S. Supreme Court has nine judges. In how many different
+ways can the judges cast a six-to-three decision in favor of a
+ruling?
+8. In how many different ways can a coach choose a linebacker, a
+guard, and a tackle from five players on the bench, if all five
+can play any of the three positions?
+9. How many three digit even numbers can be formed from the digits
+1, 2, 3, 4, 5 if no repetitions are allowed?
+10. Compute:
+    (a) 9C4 (b) 8P3 (c) 10! divided by (4! (10 − 4)!)
+11. In how many ways can 3 English, 3 Math, and 4 Spanish books be
+set on a shelf if the books are grouped by subject?
+12. In how many ways can a 10-question multiple choice test with
+four possible answers for each question be answered?
+13. On a soccer team three fullbacks can play any of the three
+fullback positions, left, center, and right. The three halfbacks
+can play any of the three halfback positions, the four forwards
+can play any of the four positions, and the goalkeeper plays only
+his position. How many different arrangements of the 11 players
+are possible?
+14. From a group of 6 people, 3 are assigned to cleaning, 2 to
+hauling and one to garbage collecting. How many different ways can
+this be done?
+15. How many three-letter word sequences can be made from the
+letters of the word OXYGEN?
+16. In how many ways can 3 books be selected from 4 English and 2
+History books if at least one English book must be chosen?
+17. Five points lie on the rim of a circle. Choosing the points as
+vertices, how many different triangles can be drawn?
+18. A club consists of six men and nine women. In how many ways
+can a president, a vice president and a treasurer be chosen if
+the two of the officers must be women?
+    [Answer reading disclosed: read as exactly two of the three
+    officers women — see defect D7-7.]
+19. Of its 12 sales people, a company wants to assign 4 to its
+Western territory, 5 to its Northern territory, and 3 to its
+Southern territory. How many ways can this be done?
+20. How many permutations of the letters of the word OUTSIDE have
+consonants in the first and last place?
+21. How many distinguishable permutations are there in the word
+COMMUNICATION?
+22. How many five-card poker hands consisting of the following
+distribution are there?
+    (a) A flush (all five cards of a single suit)
+    (b) Three of a kind (e.g. three aces and two other cards)
+    (c) Two pairs (e.g. two aces, two kings and one other card)
+    (d) A straight (all five cards in a sequence)
+    [Answer readings disclosed: the flush and straight are counted
+    on the plain stated distributions, with no exclusion of
+    straight flushes stated — see defect D7-7.]
+23. Company stocks on an exchange are given symbols consisting of
+three letters. How many different three-letter symbols are
+possible?
+24. How many four-digit odd numbers are there?
+25. In how many ways can 7 people be made to stand in a straight
+line? In a circle?
+26. A United Nations delegation consists of 6 Americans, 5
+Russians, and 4 Chinese. Answer the following questions.
+    (a) How many committees of five people are there?
+    (b) How many committees of three people consisting of at least
+    one American are there?
+Print page 260.
+
+    (c) How many committees of four people having no Russians are
+    there?
+    (d) How many committees of three people have more Americans
+    than Russians?
+    (e) How many committees of three people do not have all three
+    Americans?
+27. If a coin is flipped five times, in how many different ways
+can it show up three heads?
+28. To reach his destination, a man is to walk three blocks north
+and four blocks west. How many different routes are possible?
+29. All three players of the women's beach volleyball team, and
+all three players of the men's beach volleyball team are to line
+up for a picture with all members of the women's team lined
+together and all members of men's team lined up together. How many
+ways can this be done?
+30. From a group of 6 Americans, 5 Japanese and 4 German
+delegates, two Americans, two Japanese and a German are chosen to
+line up for a photograph. In how many different ways can this be
+done?
+31. Find the fourth term of the expansion (2x − 3y)^8.
+32. Find the coefficient of the a^5 b^4 term in the expansion of
+(a − 2b)^9.
+
+======================================================================
+
+ANSWERS TO THE CHAPTER 7 EXERCISES (all computed)
+
+The source publishes no answer key for this chapter. Every answer
+below was computed independently for this edition (exact set
+arithmetic and Venn region arithmetic for Section 7.1; exact
+integer counting for Sections 7.2–7.6 and the review; term-by-term
+binomial expansions for Section 7.7) and is marked "(computed)".
+Readings adopted where a statement admits two are disclosed at the
+problem and in the defect register (D7-4, D7-6, D7-7).
+
+SECTION 7.1 — SETS AND COUNTING
+1. Subsets of {Al, Bob}: the empty set, {Al}, {Bob}, {Al, Bob} —
+4 subsets (computed)
+2. Subsets of {Al, Bob, Chris}: the empty set, {Al}, {Bob},
+{Al, Bob}, {Chris}, {Al, Chris}, {Bob, Chris}, {Al, Bob, Chris} —
+8 subsets (computed)
+3. Intersection: {Bob, Chris, Dave} (computed)
+4. Union: {Al, Bob, Chris, Dave, Ed} (computed)
+5. (a) V union W = {a, c, e, f, g, h, i} (computed)
+   (b) V intersect W = {a, e, i} (computed)
+6. (a) V union W = {a, c, e, f, g, h, i} (computed)
+   (b) V intersect W = {a, e, i} (computed)
+7. Complement of (V union W) = {b, d, j} (computed)
+8. Complement of V, intersect complement of W = {b, d, j}
+(computed)
+9. A union B = {1, 2, 3, 4, 5, 6} (computed)
+10. A intersect C = {2, 4} (computed)
+11. Complement of (A union B), intersect C = the empty set
+(computed)
+12. Complement of A, union complement of (B intersect C) =
+{1, 2, 3, 5, 6, 7, 8, 9, 10} (computed)
+13. Neither history nor English: 9 (regions: history only 8,
+English only 14, both 4) (computed)
+14. (a) Regions: Spotify only 600, iTunes only 300, both 100,
+neither 200 (computed)
+    (b) Either Spotify or iTunes: 1000 (computed)
+15. Athletes surveyed: 30 + 50 − 15 = 65 (computed)
+16. (a) Regions (Prime, Netflix, Hulu): only Prime 31, only
+Netflix 13, only Hulu 7, Prime and Netflix only 10, Prime and Hulu
+only 6, Netflix and Hulu only 4, all three 3, none 6 (computed)
+    (b) At least one: 74 (computed)
+    (c) None: 6 (computed)
+17. Regions (Math, English, History): only Math 30, only English
+20, only History 15, Math and English only 10, Math and History
+only 5, English and History only 5, all three 5, none 10
+(computed)
+    (a) Math but not the other two: 30 (computed)
+    (b) English or Math but not History: 60 (computed)
+    (c) None of these: 10 (computed)
+18. Regions (Stocks, Funds, Bonds): only Stocks 57, only Funds 15,
+only Bonds 12, Stocks and Funds only 15, Stocks and Bonds only 8,
+Funds and Bonds only 10, all three 20 (computed)
+    (a) Survey participants (invested in at least one): 137
+    (computed)
+    (b) Stocks or Funds but not Bonds: 87 (computed)
+    (c) Exactly one type: 84 (computed)
+19. (a) At least one class: 90 (computed)
+    (b) Exactly one class: 65 (computed)
+    (c) At least two classes: 25 (computed)
+    (d) Exactly two classes: 20 (computed)
+    (e) At most two classes: 95 (computed)
+    (f) English or Math but not both: 60 (computed)
+    (g) Math or History but not English: 50 (computed)
+    (h) All three classes: 5 (computed)
+20. (a) Mutual funds only: 15 (computed)
+    (b) Stocks and Bonds but not Funds: 8 (computed)
+    (c) Exactly one investment: 84 (computed)
+    (d) Exactly two investments: 33 (computed)
+    (e) At least two investments: 53 (computed)
+    (f) At most two investments: 117 (computed)
+    (g) Did not invest in Bonds: 87 (computed)
+    (h) All three investments: 20 (computed)
+
+SECTION 7.2 — TREE DIAGRAMS AND THE MULTIPLICATION AXIOM
+1. Outfits: 3 × 2 = 6 (computed)
+2. Ways to fill the two offices: 2 × 3 = 6 (computed)
+3. Routes A to C: 4 × 2 = 8 (computed)
+4. Homes: 3 × 2 × 2 = 12 (computed)
+5. Meals: 2 × 3 × 2 = 12 (computed)
+6. California plates: 5 × 26^3 × 10^3 = 87,880,000 (computed)
+7. Plates, no letter repeated: 26 × 25 × 24 × 10^3 = 15,600,000
+(computed)
+8. Call letters: 2 × 25 × 24 × 23 = 27,600 (computed)
+9. Telephone numbers: 8 × 8 × 10^5 = 6,400,000 (computed)
+10. 3-letter sequences from 4 letters, no repeat: 4 × 3 × 2 = 24
+(computed)
+11. Two children, gender outcomes: BB, BG, GB, GG — 4
+possibilities (computed)
+12. Three coin tosses: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT —
+8 outcomes (computed)
+13. True-false test: 2^4 = 16 (computed)
+14. Three people in a line: 3! = 6 (computed)
+15. Lock combinations: 30^3 = 27,000 (computed)
+16. Multiple-choice answers: 5^10 = 9,765,625 (computed)
+17. PINs: 10^4 = 10,000 (computed)
+18. Passwords: 10^3 × 24^6 = 191,102,976,000 (computed)
+
+SECTION 7.3 — PERMUTATIONS
+1. 3-letter words from 5 letters: P(5,3) = 60 (computed)
+2. Clerks to counters: P(7,5) = 2,520 (computed)
+3. President and secretary from 15: P(15,2) = 210 (computed)
+4. (a) 9P2 = 72 (b) 6P4 = 360 (c) 8P3 = 336 (d) 7P4 = 840
+(computed)
+5. CUPERTINO (9 distinct letters): 9! = 362,880 (computed)
+6. PROBLEM ending in a vowel: 2 × 6! = 1,440 (computed)
+7. SECURITY ending in a consonant: 5 × 7! = 25,200 (computed)
+8. PRODUCT, consonants in positions 2 and 3: P(5,2) × 5! = 2,400
+(computed)
+9. Three-digit numbers: 9 × 10 × 10 = 900 (computed)
+10. Three-digit odd numbers: 9 × 10 × 5 = 450 (computed)
+11. Five people, two together: 2 × 4! = 48 (computed)
+12. Five people, two not together: 5! − 48 = 72 (computed)
+13. Books fixed English, History, Math: 3! × 3! × 2! = 72
+(computed)
+14. Books grouped by subject: 3! × (3! × 3! × 2!) = 432 (computed)
+15. First two math, next three history: P(5,2) × P(6,3) = 2,400
+(computed)
+16. First two one subject, next three the other: 2 × P(5,2) ×
+P(6,3) = 4,800 (computed)
+17. Cakes lined up: P(9,5) = 15,120 (computed)
+18. Plants in a row: P(6,4) = 360 (computed)
+19. Auction listing orders: 7! = 5,040 (computed)
+20. Bush at each end, 4 flowering between: P(4,2) × 4! = 288
+(computed)
+21. QUIETLY with QU block: 6! = 720 (computed)
+22. (a) ABCDEXY, X and Y adjacent (either order): 2 × 6! = 1,440
+(computed)
+    (b) ABCDEXY, X and Y not adjacent: 7! − 1440 = 3,600 (computed)
+
+SECTION 7.4 — CIRCULAR PERMUTATIONS AND PERMUTATIONS WITH
+SIMILAR ELEMENTS
+1. Five children in a ring: (5 − 1)! = 24 (computed)
+2. Three people at a round table: (3 − 1)! = 2 (computed)
+3. Six children on a merry-go-round: (6 − 1)! = 120 — by the
+section's own circular rule; the section's merry-go-round passage
+counts rotations as the same permutation (computed)
+4. Three couples alternating at a round table: (3 − 1)! × 3! = 12
+(computed)
+5. Six trinkets on a chain: (6 − 1)! = 120 — the section states no
+flip identification; its circular rule governs (computed)
+6. Five keys on a key ring: (5 − 1)! = 24 — same disclosure as
+problem 5 (computed)
+7. MASSACHUSETTS (13 letters; A 2, S 4, T 2, others single):
+13! divided by (2! 4! 2!) = 64,864,800 (computed)
+8. MATHEMATICS (11 letters; M 2, A 2, T 2): 11! divided by
+(2! 2! 2!) = 4,989,600 (computed)
+9. Flags 3 red, 2 white, 2 blue: 7! divided by (3! 2! 2!) = 210
+(computed)
+10. Coins 3 pennies, 2 nickels, 5 dimes: 10! divided by
+(3! 2! 5!) = 2,520 (computed)
+11. Four-digit numbers from two 2's and two 3's: 4! divided by
+(2! 2!) = 6 (computed)
+12. Five-digit numbers from two 6's and three 7's: 5! divided by
+(2! 3!) = 10 (computed)
+13. 5 tosses, 3 heads 2 tails: 5! divided by (3! 2!) = 10
+(computed)
+14. 10 tosses, 7 heads 3 tails: 10! divided by (7! 3!) = 120
+(computed)
+15. 10 games, 6 wins 4 losses: 10! divided by (6! 4!) = 210
+(computed)
+16. Winning season in 10 games (6 or more wins): C(10,6) + C(10,7)
++ C(10,8) + C(10,9) + C(10,10) = 386 (computed)
+
+SECTION 7.5 — COMBINATIONS
+1. Committees: C(10,3) = 120 (computed)
+2. Teams: C(8,5) = 56 (computed)
+3. Ballot choices: C(5,3) = 10 (computed)
+4. (a) 9C2 = 36 (b) 6C4 = 15 (c) 8C3 = 56 (d) 7C4 = 35 (computed)
+5. 5-card hands: C(52,5) = 2,598,960 (computed)
+6. Bridge hands: C(52,13) = 635,013,559,600 (computed)
+7. Handshakes: C(12,2) = 66 (computed)
+8. Test questions: C(5,4) = 5 (computed)
+9. Chords through 5 points: C(5,2) = 10 (computed)
+10. Hexagon diagonals: C(6,2) − 6 = 9 (computed)
+11. League games, each pair twice: 2 × C(5,2) = 20 (computed)
+12. 8 wins and 7 losses in 15 games: C(15,8) = 6,435 (computed)
+13. 2 boys and 2 girls in a 4-child family: C(4,2) = 6 (computed)
+14. 3 heads and 2 tails in 5 tosses: C(5,3) = 10 (computed)
+15. Routes across 6 by 6 blocks: C(12,6) = 924 (computed)
+16. Routes across 5 by 3 blocks: C(8,3) = 56 (computed)
+17. Workers for a presentation: C(7,3) = 35 (computed)
+18. Houses to feature: C(12,5) = 792 (computed)
+19. Toppings: C(9,3) = 84 (computed)
+20. Books to read: C(14,4) = 1,001 (computed)
+
+SECTION 7.6 — COMBINATIONS INVOLVING SEVERAL SETS
+1. Committees of 3 boys and 2 girls from 4 and 4: C(4,3) × C(4,2)
+= 24 (computed)
+2. Club group 2 men, 3 women, 4 boys, 4 girls: C(4,2) × C(5,3) ×
+C(8,4) × C(10,4) = 882,000 (computed)
+3. Committees of 4 from 4 men and 6 women with at least 3 men:
+C(4,3) C(6,1) + C(4,4) = 25 (computed)
+4. Two defective in 3 chosen from 10 with 3 defective: C(3,2) ×
+C(7,1) = 21 (computed)
+5. Counters staffed by 2 men and 3 women, assigned to 5 labeled
+counters: C(4,2) × C(6,3) × 5! = 14,400 (computed)
+6. PHOENIX sequences, 2 vowels and 2 consonants: C(3,2) × C(4,2)
+× 4! = 432 (computed)
+7. All three white: C(4,3) = 4 (computed)
+8. Two blue and one white: C(3,2) × C(4,1) = 12 (computed)
+9. One of each color: 5 × 4 × 3 = 60 (computed)
+10. All three the same color: C(5,3) + C(4,3) + C(3,3) = 15
+(computed)
+11. At least two red: C(5,2) C(7,1) + C(5,3) = 80 (computed)
+12. None red: C(7,3) = 35 (computed)
+13. At least four nickels: C(5,4) × 10 + C(5,5) = 51 (computed)
+14. No pennies: C(9,5) = 126 (computed)
+15. Five of a kind: C(5,5) + C(6,5) = 7 (computed)
+16. Four of a kind (and one other): C(4,4) × 11 + C(5,4) × 10 +
+C(6,4) × 9 = 196 (computed)
+17. Two of one kind, two of another, and one of the third: 1,410
+(computed)
+18. Three of one kind and two of another: 630 (computed)
+19. Five-card hand with exactly three face cards: C(12,3) ×
+C(40,2) = 171,600 (computed)
+20. A heart flush: C(13,5) = 1,287 (computed)
+21. Two hearts and three diamonds: C(13,2) × C(13,3) = 22,308
+(computed)
+22. Two cards of one suit and three of another: 4 × 3 × C(13,2) ×
+C(13,3) = 267,696 (computed)
+23. Two kings and three queens: C(4,2) × C(4,3) = 24 (computed)
+24. Two of one value and three of another (full house): 13 ×
+C(4,2) × 12 × C(4,3) = 3,744 (computed)
+25. Senate committee 4 Democrats, 5 Republicans, 1 Independent:
+C(44,4) × C(54,5) × C(2,1) = 858,627,790,020 (computed)
+26. Senate committee with 6 or 7 Republicans, rest Democrats, no
+Independents: C(54,6) C(44,4) + C(54,7) C(44,3) =
+5,851,583,292,555 (computed)
+27. 12-person committee, 6 men and 6 women: C(80,6) × C(20,6) =
+11,647,387,752,000 (computed)
+28. 6-person committee with fewer women than men: C(20,0) C(80,6)
++ C(20,1) C(80,5) + C(20,2) C(80,4) = 1,081,800,720 (computed)
+29. Playlist, 2 of each type: C(6,2) × C(7,2) × C(4,2) = 1,890
+(computed)
+30. Playlist, no country songs: C(13,6) = 1,716 (computed)
+31. Playlist, 3 rock 2 rap 1 country: C(6,3) × C(7,2) × C(4,1) =
+1,680 (computed)
+32. Playlist, 3 or 4 rock and the rest rap: C(6,3) C(7,3) +
+C(6,4) C(7,2) = 1,015 (computed)
+
+SECTION 7.7 — BINOMIAL THEOREM
+1. (a + b)^5 = a^5 + 5 a^4 b + 10 a^3 b^2 + 10 a^2 b^3 + 5 a b^4
++ b^5 (computed)
+2. (a − b)^6 = a^6 − 6 a^5 b + 15 a^4 b^2 − 20 a^3 b^3 + 15 a^2 b^4
+− 6 a b^5 + b^6 (computed)
+3. (x − 2y)^5 = x^5 − 10 x^4 y + 40 x^3 y^2 − 80 x^2 y^3 +
+80 x y^4 − 32 y^5 (computed)
+4. (2x − 3y)^4 = 16 x^4 − 96 x^3 y + 216 x^2 y^2 − 216 x y^3 +
+81 y^4 (computed)
+5. Third term of (2x − 3y)^6: C(6,2) (2x)^4 (−3y)^2 =
+2160 x^4 y^2 (computed)
+6. Sixth term of (5x + y)^8: C(8,5) (5x)^3 y^5 = 7000 x^3 y^5
+(computed)
+7. Coefficient of x^3 y^4 in (2x + y)^7: C(7,4) × 2^3 = 280
+(computed)
+8. Coefficient of a^4 b^6 in (3a − b)^10: C(10,6) × 3^4 × (−1)^6 =
+17010 (computed)
+9. 3 heads and 2 tails in 5 tosses: C(5,3) = 10 (computed)
+10. 7 heads and 3 tails in 10 tosses: C(10,7) = 120 (computed)
+11. Subsets of a 6-element set: 2^6 = 64 (computed)
+12. Subsets of an n-element set: 2^n (computed)
+
+SECTION 7.8 — CHAPTER REVIEW
+1. Enrolled in both: 2000 + 3000 − 4000 = 1000 (computed)
+2. Regions (Time, Newsweek, U.S. News): only Time 20, only
+Newsweek 65, only U.S. News 10, Time and Newsweek only 50, Time
+and U.S. News only 30, Newsweek and U.S. News only 35, all three
+25, none 15 (computed)
+   (a) Time but not the other two: 20 (computed)
+   (b) Time or Newsweek but not U.S. News: 135 (computed)
+   (c) None of the three: 15 (computed)
+3. Product routes through the plant: 3 × 2 × 2 = 12 (computed)
+4. Six people, three together: 3! × 4! = 144 (computed)
+5. Four-letter sequences from CUPERTINO (9 distinct letters):
+P(9,4) = 3,024 (computed)
+6. Test designs with 2 A, 4 B, 9 C, 3 D, 2 E: 20! divided by
+(2! 4! 9! 3! 2!) = 11,639,628,000 (computed)
+7. Six-to-three decisions: C(9,6) = 84 (computed)
+8. Coach assigning three positions from 5 players: P(5,3) = 60
+(computed)
+9. Three-digit even numbers from 1–5, no repeats: 2 × 4 × 3 = 24
+(computed)
+10. (a) 9C4 = 126 (b) 8P3 = 336 (c) 10! divided by (4! 6!) = 210
+(computed)
+11. Books grouped by subject: 3! × (3! × 3! × 4!) = 5,184
+(computed)
+12. Answering a 10-question, 4-choice test: 4^10 = 1,048,576
+(computed)
+13. Soccer arrangements: 3! × 3! × 4! = 864 (computed)
+14. Assigning 3 cleaning, 2 hauling, 1 garbage from 6: 6! divided
+by (3! 2! 1!) = 60 (computed)
+15. Three-letter sequences from OXYGEN: P(6,3) = 120 (computed)
+16. 3 books from 4 English and 2 History, at least one English:
+C(6,3) − 0 = 20 (all-history impossible with only 2 History books)
+(computed)
+17. Triangles from 5 points on a circle: C(5,3) = 10 (computed)
+18. Officers with exactly two women (disclosed reading): C(3,2)
+× P(9,2) × 6 = 1,296 (computed)
+19. Territory assignments 4, 5, 3 from 12: 12! divided by
+(4! 5! 3!) = 27,720 (computed)
+20. OUTSIDE, consonants first and last: P(3,2) × 5! = 720
+(computed)
+21. COMMUNICATION (13 letters; C 2, O 2, M 2, N 2, I 2): 13!
+divided by (2! 2! 2! 2! 2!) = 194,594,400 (computed)
+22. (a) Flush: 4 × C(13,5) = 5,148 (computed)
+    (b) Three of a kind: 13 × C(4,3) × C(12,2) × 4 × 4 = 54,912
+    (computed)
+    (c) Two pairs: C(13,2) × C(4,2) × C(4,2) × 11 × 4 = 123,552
+    (computed)
+    (d) Straight: 10 × 4^5 = 10,240 (computed)
+23. Three-letter symbols: 26^3 = 17,576 (computed)
+24. Four-digit odd numbers: 9 × 10 × 10 × 5 = 4,500 (computed)
+25. Seven people in a line: 7! = 5,040; in a circle: (7 − 1)! =
+720 (computed)
+26. (a) Committees of five from 15 delegates: C(15,5) = 3,003
+    (computed)
+    (b) Committees of three with at least one American: C(15,3) −
+    C(9,3) = 371 (computed)
+    (c) Committees of four with no Russians: C(10,4) = 210
+    (computed)
+    (d) Committees of three with more Americans than Russians:
+    C(6,3) + C(6,2) C(5,1) + C(6,2) C(4,1) + C(6,1) C(4,2) = 191
+    (computed)
+    (e) Committees of three not all American: C(15,3) − C(6,3) =
+    435 (computed)
+27. Three heads in five flips: C(5,3) = 10 (computed)
+28. Routes, 3 north and 4 west: C(7,3) = 35 (computed)
+29. Volleyball photo, teams together: 2! × 3! × 3! = 72 (computed)
+30. Delegates chosen and lined up: C(6,2) × C(5,2) × C(4,1) × 5!
+= 72,000 (computed)
+31. Fourth term of (2x − 3y)^8: C(8,3) (2x)^5 (−3y)^3 =
+−48,384 x^5 y^3 (computed)
+32. Coefficient of a^5 b^4 in (a − 2b)^9: C(9,4) × (−2)^4 = 2,016
+(computed)
+
+======================================================================
+
+DEFECT REGISTER — CHAPTER 7 (each defect is also disclosed at its
+site in the edition above)
+
+D7-1. Section 7.1 problems 5 and 6: the source prints the same pair
+of requests (V ∪ W and V ∩ W) twice, as two sibling lettered lists
+under the shared Problems 5–8 instruction. Both are carried as
+printed, and the computed answers give both parts for each
+problem; problems 7 and 8 (the two complement requests) follow
+without duplication.
+D7-2. Section 7.4, the ELEMENT permutations list: in the source's
+printed list of the six arrangements of the labeled E's, the third
+and fourth arrangements drop the final T and the sixth subscript
+prints as a capital I. The list is carried in its evident intended
+form (six arrangements, each ending in T, numbered subscripts);
+the surrounding text counts exactly these six.
+D7-3. Example 7.5.7: the source directs solving "using section 6.5
+technique — permutations with similar elements." Permutations with
+similar elements is this book's Section 7.4 material; the "section
+6.5" reference is carried as printed and flagged here.
+D7-4. Section 7.4 problems 3, 5, and 6 (disclosed readings, flagged
+for the auditor): the answers follow the section's own stated
+circular rule, (n − 1)!. Problem 3's merry-go-round is the
+section's own circular-permutation illustration, whose passage
+states that rotation does not generate a new permutation; the
+section states no flip identification for problem 5's chain or
+problem 6's key ring, so those are answered by the book's rule
+rather than by the necklace refinement (which would halve them).
+D7-5. Section 7.7's opening expansion list: the (x + y)^4 line
+prints its second term as "4 x^2 y" and the (x + y)^6 line prints
+its first term as "x 6". Both are carried corrected (4x^3 y;
+x^6), as the list's own stated observations require, and disclosed
+in place.
+D7-6. Section 7.6 problem 19 (disclosed reading): "Three face
+cards" in a 5-card hand is read as exactly three face cards, the
+other two cards non-face: C(12,3) × C(40,2) = 171,600.
+D7-7. Chapter review problems 18 and 22 (disclosed readings):
+problem 18's "the two of the officers must be women" is read as
+exactly two of the three officers women; problem 22's flush and
+straight are counted on the plain stated distributions (4 ×
+C(13,5) and 10 × 4^5), with no exclusion of straight flushes,
+because the statements state no exclusion.
+D7-8. Section 7.7 carries no list of learning objectives in the source (verified); none is invented in this edition.
+The chapter landing page likewise carries no thumbnail image in
+the source; none is described.
+
+What was carried, and how: all prose of Sections 7.1–7.8 in full;
+all 43 worked examples step by step (§7.1: Examples 1–9, §7.2:
+Examples 1–6, §7.3: Examples 1–6, §7.4: Examples 1–7, §7.5:
+Examples 1–7, §7.6: Examples 1–4, §7.7: Examples 1–4); all 15
+definitions and all 3 notes; every content table row by row (the
+§7.2 choice tables, the §7.3 choice tables, the §7.5 combination/
+permutation table, the §7.6 committee lists and step table, and
+the §7.6 standard-deck display); all 172 exercises in full with
+computed answers separated above, each marked "(computed)"; and
+all 9 figures, described in place as Figures 7.1–7.9 from the
+values the surrounding worked examples and text themselves state
+(§7.1's four Venn diagrams, §7.2's three tree diagrams, §7.4's
+circle-seating diagram, §7.6's deck diagram). No figure in this chapter is backed by a function or data a reading could be computed from, so no figure narration was made for any of them; that limit is
+disclosed at each figure. What could not be transferred: the
+diagrams' drawn geometry beyond the values the text states — the
+descriptions carry every number and relation the solutions depend
+on.
+
+END OF CHAPTER 7.

@@ -1,0 +1,1079 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+CHAPTER 3 — LINEAR PROGRAMMING: A GEOMETRIC APPROACH
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of Chapter 3.
+Equations are given in spoken words first, with the compact printed notation
+after in parentheses. Every worked example is carried step by step, every
+table row by row, and the complete exercise sets are included, with all
+answers separated to the end of the edition. The feasibility-region graphs are computed exactly (rational arithmetic) from the constraint data; each graph reading below was computed from that data, not copied from the picture. Audio readings of every graph reading are available as the
+companion MP3 files named Finite_Math_Ch3_Graph_<example>.mp3.
+Disclosures about anything not carried appear at the very end.
+
+======================================================================
+Print page 84.
+CHAPTER INTRODUCTION
+======================================================================
+
+In this chapter, you will learn to:
+- Solve linear programming problems that maximize the objective function.
+- Solve linear programming problems that minimize the objective function.
+
+The chapter contains: Section 3.1, Maximization Applications (application
+problems in business, economics, and social and life sciences often ask us
+to make decisions on the basis of certain conditions; the conditions or
+constraints often take the form of inequalities; in this section we will
+begin to formulate, analyze, and solve such problems, at a simple level, to
+understand the many components of such a problem); Section 3.1.1,
+Maximization Applications (Exercises); Section 3.2, Minimization
+Applications (minimization linear programming problems are solved in much
+the same way as the maximization problems); Section 3.2.1, Minimization
+Applications (Exercises); and Section 3.3, Chapter Review.
+
+Chapter opening figure (thumbnail): a pictorial representation of a simple
+linear program with two variables and six inequalities. The set of feasible
+solutions is depicted in yellow and forms a polygon, a 2-dimensional
+polytope. The linear cost function is represented by the red line and the
+arrow: the red line is a level set of the cost function, and the arrow
+indicates the direction in which we are optimizing. (Caption as printed in
+the source; image credit CC0, Ylloh via Wikipedia.) This is a schematic illustration; every data-backed graph in this chapter is read in full where it occurs.
+
+======================================================================
+Print page 85.
+SECTION 3.1 — MAXIMIZATION APPLICATIONS
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Recognize the typical form of a linear programming problem.
+2. Formulate maximization linear programming problems.
+3. Graph feasibility regions for maximization linear programming problems.
+4. Determine optimal solutions for maximization linear programming problems.
+
+Application problems in business, economics, and social and life sciences
+often ask us to make decisions on the basis of certain conditions. The
+conditions or constraints often take the form of inequalities. In this
+section, we will begin to formulate, analyze, and solve such problems, at a
+simple level, to understand the many components of such a problem.
+
+A typical linear programming problem consists of finding an extreme value
+of a linear function subject to certain constraints. We are either trying
+to maximize or minimize the value of this linear function, such as to
+maximize profit or revenue, or to minimize cost. That is why these linear
+programming problems are classified as maximization or minimization
+problems, or just optimization problems. The function we are trying to
+optimize is called an objective function, and the conditions that must be
+satisfied are called constraints.
+
+A typical example is to maximize profit from producing several products,
+subject to limitations on materials or resources needed for producing these
+items; the problem requires us to determine the amount of each item
+produced. Another type of problem involves scheduling; we need to determine
+how much time to devote to each of several activities in order to maximize
+income from (or minimize cost of) these activities, subject to limitations
+on time and other resources available for each activity.
+
+In this chapter, we will work with problems that involve only two
+variables, and therefore, can be solved by graphing. In the next chapter,
+we'll learn an algorithm to find a solution numerically. That will provide
+us with a tool to solve problems with more than two variables. At that
+time, with a little more knowledge about linear programming, we'll also
+explore the many ways these techniques are used in business and wide
+variety of other fields.
+
+We begin by solving a maximization problem.
+
+----------------------------------------------------------------------
+EXAMPLE 3.1.1
+----------------------------------------------------------------------
+
+Niki holds two part-time jobs, Job I and Job II. She never wants to work
+more than a total of 12 hours a week. She has determined that for every hour
+she works at Job I, she needs 2 hours of preparation time, and for every
+hour she works at Job II, she needs one hour of preparation time, and she
+cannot spend more than 16 hours for preparation. If Nikki makes $40 an hour
+at Job I, and $30 an hour at Job II, how many hours should she work per
+week at each job to maximize her income?
+
+(Editorial note: the source spells her name "Niki" in the first sentence
+and "Nikki" afterwards. Both spellings are carried as printed; see the
+source-defect list at the end of this edition.)
+
+Solution.
+
+We start by choosing our variables.
+- Let x (x) = the number of hours per week Niki will work at Job I.
+- Let y (y) = the number of hours per week Niki will work at Job II.
+
+Now we write the objective function. Since Niki gets paid $40 an hour at
+Job I, and $30 an hour at Job II, her total income I is given by the
+following equation: I equals forty x plus thirty y (I = 40x + 30y).
+
+Print page 86.
+Our next task is to find the constraints. The second sentence in the
+problem states, "She never wants to work more than a total of 12 hours a
+week." This translates into the following constraint: x plus y is less than
+or equal to twelve (x + y ≤ 12).
+
+The third sentence states, "For every hour she works at Job I, she needs 2
+hours of preparation time, and for every hour she works at Job II, she
+needs one hour of preparation time, and she cannot spend more than 16 hours
+for preparation." The translation follows: two x plus y is less than or
+equal to sixteen (2x + y ≤ 16).
+
+The fact that x and y can never be negative is represented by the following
+two constraints: x is greater than or equal to zero, and y is greater than
+or equal to zero (x ≥ 0, and y ≥ 0).
+
+Well, good news! We have formulated the problem. We restate it as:
+Maximize I = 40x + 30y, subject to: x + y ≤ 12; 2x + y ≤ 16; x ≥ 0; y ≥ 0.
+(In words: maximize I equals forty x plus thirty y, subject to x plus y
+less than or equal to twelve, two x plus y less than or equal to sixteen,
+and both variables non-negative.)
+
+In order to solve the problem, we graph the constraints and shade the
+region that satisfies all the inequality constraints. Any appropriate
+method can be used to graph the lines for the constraints. However often
+the easiest method is to graph the line by plotting the x-intercept and
+y-intercept.
+
+The line for a constraint will divide the plane into two regions, one of
+which satisfies the inequality part of the constraint. A test point is used
+to determine which portion of the plane to shade to satisfy the inequality.
+Any point on the plane that is not on the line can be used as a test point.
+- If the test point satisfies the inequality, then the region of the plane
+  that satisfies the inequality is the region that contains the test point.
+- If the test point does not satisfy the inequality, then the region that
+  satisfies the inequality lies on the opposite side of the line from the
+  test point.
+
+In the graph below, after the lines representing the constraints were
+graphed using an appropriate method from Chapter 1, the point (0, 0) was
+used as a test point to determine that:
+- (0, 0) satisfies the constraint x + y ≤ 12 because 0 + 0 < 12 (zero plus
+  zero is less than twelve);
+- (0, 0) satisfies the constraint 2x + y ≤ 16 because 2(0) + 0 < 16 (two
+  times zero, plus zero, is less than sixteen).
+Therefore, in this example, we shade the region that is below and to the
+left of both constraint lines, but also above the x-axis and to the right
+of the y-axis, in order to further satisfy the constraints x ≥ 0 and y ≥ 0.
+
+Figure for Example 3.1.1 (source figure file Example3.1.1.png). The printed
+figure shows the two constraint lines labeled "2x + y = 16" and "x + y = 12",
+with the shaded feasibility region and the labeled corners (0, 12), (4, 8),
+and (8, 0). The computed reading of the same constraint system follows; it
+agrees with the printed figure on every labeled corner and line.
+
+GRAPH READING (computed exactly from the constraints):
+Figure 3.1. Example 3.1.1. Feasible region for the two-jobs income problem. The region is defined by four constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is less than or equal to twelve. Its boundary line crosses the x-axis at twelve and crosses the y-axis at twelve. The line falls as x increases. Constraint four: two x plus y is less than or equal to sixteen. Its boundary line crosses the x-axis at eight and crosses the y-axis at sixteen. The line falls as x increases. The feasible region is a quadrilateral. Its corner points, going around the boundary, are (zero, zero), (eight, zero), (four, eight), (zero, twelve). The region is bounded; it closes completely. The objective, I equals forty x plus thirty y, takes these values at the corners: at (zero, zero) it equals zero; at (eight, zero) it equals three hundred twenty; at (four, eight) it equals four hundred; at (zero, twelve) it equals three hundred sixty. The objective is maximized at the corner (four, eight), where it equals four hundred.
+
+Print page 87.
+The shaded region where all conditions are satisfied is called the
+feasibility region or the feasibility polygon.
+
+The Fundamental Theorem of Linear Programming states that the maximum (or
+minimum) value of the objective function always takes place at the vertices
+of the feasibility region. Therefore, we will identify all the vertices
+(corner points) of the feasibility region. We call these points critical
+points. They are listed as (0, 0), (0, 12), (4, 8), (8, 0). To maximize
+Niki's income, we will substitute these points in the objective function to
+see which point gives us the highest income per week. We list the results
+below.
+
+Table for Example 3.1.1. Column headings: Critical Points; Income.
+Row 1: (0, 0); income 40(0) + 30(0) = $0 (forty times zero plus thirty times
+zero equals zero dollars).
+Row 2: (0, 12); income 40(0) + 30(12) = $360 (forty times zero plus thirty
+times twelve equals three hundred sixty dollars).
+Row 3: (4, 8); income 40(4) + 30(8) = $400 (forty times four plus thirty
+times eight equals four hundred dollars).
+Row 4: (8, 0); income 40(8) + 30(0) = $320 (forty times eight plus thirty
+times zero equals three hundred twenty dollars).
+
+Clearly, the point (4, 8) gives the most profit: $400. Therefore, we
+conclude that Niki should work 4 hours at Job I, and 8 hours at Job II.
+
+----------------------------------------------------------------------
+EXAMPLE 3.1.2
+----------------------------------------------------------------------
+
+A factory manufactures two types of gadgets, regular and premium. Each
+gadget requires the use of two operations, assembly and finishing, and
+there are at most 12 hours available for each operation. A regular gadget
+requires 1 hour of assembly and 2 hours of finishing, while a premium
+gadget needs 2 hours of assembly and 1 hour of finishing. Due to other
+restrictions, the company can make at most 7 gadgets a day. If a profit of
+$20 is realized for each regular gadget and $30 for a premium gadget, how
+many of each should be manufactured to maximize profit?
+
+Solution.
+
+We choose our variables.
+- Let x (x) = the number of regular gadgets manufactured each day.
+- And y (y) = the number of premium gadgets manufactured each day.
+
+The objective function is P equals twenty x plus thirty y (P = 20x + 30y).
+
+Print page 88.
+We now write the constraints. The fourth sentence states that the company
+can make at most 7 gadgets a day. This translates as x plus y is less than
+or equal to seven (x + y ≤ 7).
+
+Since the regular gadget requires one hour of assembly and the premium
+gadget requires two hours of assembly, and there are at most 12 hours
+available for this operation, we get x plus two y is less than or equal to
+twelve (x + 2y ≤ 12).
+
+Similarly, the regular gadget requires two hours of finishing and the
+premium gadget one hour. Again, there are at most 12 hours available for
+finishing. This gives us the following constraint: two x plus y is less
+than or equal to twelve (2x + y ≤ 12).
+
+The fact that x and y can never be negative is represented by the following
+two constraints: x ≥ 0, and y ≥ 0.
+
+We have formulated the problem as follows: Maximize P = 20x + 30y, subject
+to: x + y ≤ 7; x + 2y ≤ 12; 2x + y ≤ 12; x ≥ 0; y ≥ 0.
+
+In order to solve the problem, we next graph the constraints and
+feasibility region. Again, we have shaded the feasibility region, where all
+constraints are satisfied.
+
+Figure for Example 3.1.2 (source figure file Example3.1.2.png). The printed
+figure shows the lines labeled "2x + y = 12", "x + 2y = 12", and "x + y = 7",
+with the shaded feasibility region and the labeled corners (0, 0), (0, 6),
+(2, 5), (5, 2), and (6, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on every labeled corner and line.
+
+GRAPH READING (computed exactly from the constraints):
+Figure 3.2. Example 3.1.2. Feasible region for the gadgets profit problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is less than or equal to seven. Its boundary line crosses the x-axis at seven and crosses the y-axis at seven. The line falls as x increases. Constraint four: x plus two y is less than or equal to twelve. Its boundary line crosses the x-axis at twelve and crosses the y-axis at six. The line falls as x increases. Constraint five: two x plus y is less than or equal to twelve. Its boundary line crosses the x-axis at six and crosses the y-axis at twelve. The line falls as x increases. The feasible region is a pentagon. Its corner points, going around the boundary, are (zero, zero), (six, zero), (five, two), (two, five), (zero, six). The region is bounded; it closes completely. The objective, P equals twenty x plus thirty y, takes these values at the corners: at (zero, zero) it equals zero; at (six, zero) it equals one hundred twenty; at (five, two) it equals one hundred sixty; at (two, five) it equals one hundred ninety; at (zero, six) it equals one hundred eighty. The objective is maximized at the corner (two, five), where it equals one hundred ninety.
+
+Since the extreme value of the objective function always takes place at the
+vertices of the feasibility region, we identify all the critical points.
+They are listed as (0, 0), (0, 6), (2, 5), (5, 2), and (6, 0). To maximize
+profit, we will substitute these points in the objective function to see
+which point gives us the maximum profit each day. The results are listed
+below.
+
+Table for Example 3.1.2. Column headings: Critical Point; Income.
+Row 1: (0, 0); 20(0) + 30(0) = $0.
+Row 2: (0, 6); 20(0) + 30(6) = $180 (twenty times zero plus thirty times six
+equals one hundred eighty dollars).
+Row 3: (2, 5); 20(2) + 30(5) = $190 (twenty times two plus thirty times five
+equals one hundred ninety dollars).
+Row 4: (5, 2); 20(5) + 30(2) = $160 (twenty times five plus thirty times two
+equals one hundred sixty dollars).
+Row 5: (6, 0); 20(6) + 30(0) = $120 (twenty times six plus thirty times zero
+equals one hundred twenty dollars).
+
+The point (2, 5) gives the most profit, and that profit is $190. Therefore,
+we conclude that we should manufacture 2 regular gadgets and 5 premium
+gadgets daily to obtain the maximum profit of $190.
+
+So far we have focused on "standard maximization problems" in which:
+- The objective function is to be maximized.
+- All constraints are of the form ax + by ≤ c (a x plus b y is less than or
+  equal to c).
+- All variables are constrained to be non-negative (x ≥ 0, y ≥ 0).
+
+We will next consider an example where that is not the case. Our next
+problem is said to have "mixed constraints", since some of the inequality
+constraints are of the form ax + by ≤ c and some are of the form ax + by ≥ c.
+The non-negativity constraints are still an important requirement in any
+linear program.
+
+----------------------------------------------------------------------
+EXAMPLE 3.1.3
+----------------------------------------------------------------------
+
+Solve the following maximization problem graphically. Maximize P = 10x + 15y
+(in words: P equals ten x plus fifteen y), subject to: x + y ≥ 1 (x plus y
+is greater than or equal to one); x + 2y ≤ 6; 2x + y ≤ 6; x ≥ 0; y ≥ 0.
+
+Solution.
+
+The graph is shown below.
+
+Figure for Example 3.1.3 (source figure file Example3.1.3.png). The printed
+figure shows the lines labeled "2x + y = 6", "x + 2y = 6", and "x + y = 1",
+with the shaded feasibility region and the labeled corners (0, 3), (2, 2),
+(0, 1), (1, 0), and (3, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on every labeled corner and line.
+
+GRAPH READING (computed exactly from the constraints):
+Print page 89.
+Figure 3.3. Example 3.1.3. Feasible region for the mixed-constraints problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is greater than or equal to one. Its boundary line crosses the x-axis at one and crosses the y-axis at one. The line falls as x increases. Constraint four: x plus two y is less than or equal to six. Its boundary line crosses the x-axis at six and crosses the y-axis at three. The line falls as x increases. Constraint five: two x plus y is less than or equal to six. Its boundary line crosses the x-axis at three and crosses the y-axis at six. The line falls as x increases. The feasible region is a pentagon. Its corner points, going around the boundary, are (zero, one), (one, zero), (three, zero), (two, two), (zero, three). The region is bounded; it closes completely. The objective, P equals ten x plus fifteen y, takes these values at the corners: at (zero, one) it equals fifteen; at (one, zero) it equals ten; at (three, zero) it equals thirty; at (two, two) it equals fifty; at (zero, three) it equals forty-five. The objective is maximized at the corner (two, two), where it equals fifty.
+
+The five critical points are listed in the above figure. The reader should
+observe that the first constraint x + y ≥ 1 requires that the feasibility
+region must be bounded below by the line x + y = 1; the test point (0, 0)
+does not satisfy x + y ≥ 1, so we shade the region on the opposite side of
+the line from the test point (0, 0).
+
+Print page 90.
+Table for Example 3.1.3. Column headings: Critical point; Income.
+Row 1: (1, 0); 10(1) + 15(0) = $10.
+Row 2: (3, 0); 10(3) + 15(0) = $30.
+Row 3: (2, 2); 10(2) + 15(2) = $50.
+Row 4: (0, 3); 10(0) + 15(3) = $45.
+Row 5: (0, 1); 10(0) + 15(1) = $15.
+
+Clearly, the point (2, 2) maximizes the objective function to a maximum
+value of 50.
+
+It is important to observe that if the point (0, 0) lies on the line for a
+constraint, then (0, 0) could not be used as a test point. We would need to
+select any other point we want that does not lie on the line to use as a
+test point in that situation.
+
+Finally, we address an important question. Is it possible to determine the
+point that gives the maximum value without calculating the value at each
+critical point? The answer is yes.
+
+For Example 3.1.2, we substituted the points (0, 0), (0, 6), (2, 5), (5, 2),
+and (6, 0), in the objective function P = 20x + 30y, and we got the values
+$0, $180, $190, $160, $120, respectively.
+
+Sometimes that is not the most efficient way of finding the optimum
+solution. Instead we could find the optimal value by also graphing the
+objective function. To determine the largest P, we graph P = 20x + 30y for
+any value P of our choice. Let us say, we choose P = 60. We graph
+20x + 30y = 60 (twenty x plus thirty y equals sixty).
+
+Now we move the line parallel to itself, that is, keeping the same slope at
+all times. Since we are moving the line parallel to itself, the slope is
+kept the same, and the only thing that is changing is the P. As we move
+away from the origin, the value of P increases. The largest possible value
+of P is realized when the line touches the last corner point of the
+feasibility region.
+
+Figure (source figure file Section3.1.png): the figure shows the movements
+of the line, and the optimum solution is achieved at the point (2, 5). The
+printed figure shows the Example 3.1.2 feasibility region (lines labeled
+"2x + y = 12", "x + 2y = 12", "x + y = 7"; corners (0, 6), (2, 5), (5, 2),
+(6, 0)) with a family of parallel objective lines drawn across it; the last
+corner the moving line touches is (2, 5). In maximization problems, as the
+line is being moved away from the origin, this optimum point is the
+farthest critical point. The underlying region is the Example 3.1.2 region,
+whose full computed reading appears with that example above.
+
+Print page 91.
+We summarize — The Maximization Linear Programming Problems:
+1. Write the objective function.
+2. Write the constraints. For the standard maximization linear programming
+   problems, constraints are of the form ax + by ≤ c. Since the variables
+   are non-negative, we include the constraints x ≥ 0; y ≥ 0.
+3. Graph the constraints.
+4. Shade the feasibility region.
+5. Find the corner points.
+6. Determine the corner point that gives the maximum value. This is done by
+   finding the value of the objective function at each corner point. This
+   can also be done by moving the line associated with the objective
+   function.
+
+======================================================================
+Print page 92.
+SECTION 3.1.1 — MAXIMIZATION APPLICATIONS (EXERCISES)
+======================================================================
+
+For the following maximization problems, choose your variables, write the
+objective function and the constraints, graph the constraints, shade the
+feasibility region, label all critical points, and determine the solution
+that optimizes the objective function.
+
+Exercise 1. A farmer has 100 acres of land on which she plans to grow wheat
+and corn. Each acre of wheat requires 4 hours of labor and $20 of capital,
+and each acre of corn requires 16 hours of labor and $40 of capital. The
+farmer has at most 800 hours of labor and $2400 of capital available. If the
+profit from an acre of wheat is $80 and from an acre of corn is $100, how
+many acres of each crop should she plant to maximize her profit?
+
+Exercise 2. Mr. Tran has $24,000 to invest, some in bonds and the rest in
+stocks. He has decided that the money invested in bonds must be at least
+twice as much as that in stocks. But the money invested in bonds must not
+be greater than $18,000. If the bonds earn 6%, and the stocks earn 8%, how
+much money should he invest in each to maximize profit?
+
+Exercise 3. A factory manufactures chairs and tables, each requiring the
+use of three operations: Cutting, Assembly, and Finishing. The first
+operation can be used at most 40 hours; the second at most 42 hours; and
+the third at most 25 hours. A chair requires 1 hour of cutting, 2 hours of
+assembly, and 1 hour of finishing; a table needs 2 hours of cutting, 1 hour
+of assembly, and 1 hour of finishing. If the profit is $20 per unit for a
+chair and $30 for a table, how many units of each should be manufactured to
+maximize revenue?
+
+Exercise 4. The Silly Nut Company makes two mixtures of nuts: Mixture A and
+Mixture B. A pound of Mixture A contains 12 oz of peanuts, 3 oz of almonds
+and 1 oz of cashews and sells for $4. A pound of Mixture B contains 12 oz
+of peanuts, 2 oz of almonds and 2 oz of cashews and sells for $5. The
+company has 1080 lb. of peanuts, 240 lb. of almonds, 160 lb. of cashews.
+How many pounds of each of mixtures A and B should the company make to
+maximize profit? (Hint, as printed in the source: Use consistent units.
+Work the entire problem in pounds by converting all values given in ounces
+into fractions of pounds.)
+
+Exercise 5. Maximize Z = 4x + 10y (Z equals four x plus ten y), subject to:
+x + y ≤ 5; 2x + y ≤ 8; x + 2y ≤ 8; x ≥ 0, y ≥ 0.
+
+Exercise 6. This maximization linear programming problem is not in
+"standard" form. It has mixed constraints, some involving ≤ inequalities
+and some involving ≥ inequalities. However with careful graphing, we can
+solve this using the techniques we have learned in this section. Maximize
+Z = 5x + 7y (Z equals five x plus seven y), subject to: x + y ≤ 30;
+2x + y ≤ 50; 4x + 3y ≥ 60; 2x ≥ y (two x is greater than or equal to y);
+x ≥ 0, y ≥ 0.
+
+======================================================================
+Print page 93.
+SECTION 3.2 — MINIMIZATION APPLICATIONS
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Formulate minimization linear programming problems.
+2. Graph feasibility regions for minimization linear programming problems.
+3. Determine optimal solutions for minimization linear programming problems.
+
+Minimization linear programming problems are solved in much the same way as
+the maximization problems.
+
+For the standard minimization linear program, the constraints are of the
+form ax + by ≥ c (a x plus b y is greater than or equal to c), as opposed to
+the form ax + by ≤ c for the standard maximization problem. As a result,
+the feasible solution extends indefinitely to the upper right of the first
+quadrant, and is unbounded. But that is not a concern, since in order to
+minimize the objective function, the line associated with the objective
+function is moved towards the origin, and the critical point that minimizes
+the function is closest to the origin.
+
+However, one should be aware that in the case of an unbounded feasibility
+region, the possibility of no optimal solution exists.
+
+----------------------------------------------------------------------
+EXAMPLE 3.2.1
+----------------------------------------------------------------------
+
+At a university, Professor Symons wishes to employ two people, John and
+Mary, to grade papers for his classes. John is a graduate student and can
+grade 20 papers per hour; John earns $15 per hour for grading papers. Mary
+is a post-doctoral associate and can grade 30 papers per hour; Mary earns
+$25 per hour for grading papers. Each must be employed at least one hour a
+week to justify their employment. If Prof. Symons has at least 110 papers
+to be graded each week, how many hours per week should he employ each
+person to minimize the cost?
+
+Solution.
+
+We choose the variables as follows:
+Let x (x) = the number of hours per week John is employed.
+And y (y) = the number of hours per week Mary is employed.
+
+The objective function is C equals fifteen x plus twenty-five y
+(C = 15x + 25y).
+
+The fact that each must work at least one hour each week results in the
+following two constraints: x ≥ 1 (x is greater than or equal to one);
+y ≥ 1 (y is greater than or equal to one).
+
+Since John can grade 20 papers per hour and Mary 30 papers per hour, and
+there are at least 110 papers to be graded per week, we get twenty x plus
+thirty y is greater than or equal to one hundred ten (20x + 30y ≥ 110).
+
+The fact that x and y are non-negative, we get x ≥ 0, and y ≥ 0.
+
+The problem has been formulated as follows. Minimize C = 15x + 25y, subject
+to: x ≥ 1; y ≥ 1; 20x + 30y ≥ 110; x ≥ 0; y ≥ 0.
+
+Print page 94.
+To solve the problem, we graph the constraints as follows: again, we have
+shaded the feasibility region, where all constraints are satisfied.
+
+Figure for Example 3.2.1 (source figure file Example3.2.1.png). The printed
+figure shows the lines labeled "x = 1", "y = 1", and "20x + 30y = 110", with
+the shaded unbounded feasibility region extending up and to the right, and
+the labeled corners (1, 3) and (4, 1). The computed reading of the same constraint system follows; it agrees with the printed figure on every
+labeled corner and line, and it also states what the picture shows but the
+text does not say in so many words: the non-negativity constraints x ≥ 0
+and y ≥ 0 are redundant here, because x ≥ 1 and y ≥ 1 are stronger.
+
+GRAPH READING (computed exactly from the constraints):
+Figure 3.4. Example 3.2.1. Feasible region for the paper-grading cost problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. The constraint x is greater than or equal to zero does not cut the region any further; no corner lies on its boundary line, so it is redundant. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. The constraint y is greater than or equal to zero does not cut the region any further; no corner lies on its boundary line, so it is redundant. Constraint three: x is greater than or equal to one. Its boundary line is vertical; it crosses the x-axis at one and does not cross the y-axis. Constraint four: y is greater than or equal to one. Its boundary line is horizontal; it crosses the y-axis at one and does not cross the x-axis. Constraint five: twenty x plus thirty y is greater than or equal to one hundred ten. Its boundary line crosses the x-axis at eleven halves and crosses the y-axis at eleven thirds. The line falls as x increases. The feasible region is unbounded, with two corner points. Its corner points, going along the boundary, are (one, three), (four, one). From the corner (one, three), the boundary runs straight up, with x staying the same and y increasing without end. From the corner (four, one), the boundary runs straight to the right, with y staying the same and x increasing without end. The region is unbounded; it does not close completely. The objective, C equals fifteen x plus twenty-five y, takes these values at the corners: at (one, three) it equals ninety; at (four, one) it equals eighty-five. The objective is minimized at the corner (four, one), where it equals eighty-five.
+
+If we used test point (0, 0) that does not lie on any of the constraints,
+we observe that (0, 0) does not satisfy any of the constraints x ≥ 1, y ≥ 1,
+20x + 30y ≥ 110. Thus all the shading for the feasibility region lies on the
+opposite side of the constraint lines from the point (0, 0).
+
+Alternatively we could use test point (4, 6), which also does not lie on
+any of the constraint lines. We'd find that (4, 6) does satisfy all of the
+inequality constraints. Consequently all the shading for the feasibility
+region lies on the same side of the constraint lines as the point (4, 6).
+
+Since the extreme value of the objective function always takes place at the
+vertices of the feasibility region, we identify the two critical points,
+(1, 3) and (4, 1). To minimize cost, we will substitute these points in the
+objective function to see which point gives us the minimum cost each week.
+The results are listed below.
+
+Table for Example 3.2.1. Column headings as printed: Critical points;
+Income. (Editorial note: the values in this table are costs, not income —
+the heading is carried as printed and flagged in the source-defect list.)
+Row 1: (1, 3); 15(1) + 25(3) = $90 (fifteen times one plus twenty-five times
+three equals ninety dollars).
+Row 2: (4, 1); 15(4) + 25(1) = $85 (fifteen times four plus twenty-five
+times one equals eighty-five dollars).
+
+The point (4, 1) gives the least cost, and that cost is $85. Therefore, we
+conclude that in order to minimize grading costs, Professor Symons should
+employ John 4 hours a week, and Mary 1 hour a week at a cost of $85 per
+week.
+
+----------------------------------------------------------------------
+EXAMPLE 3.2.2
+----------------------------------------------------------------------
+
+(The source numbers this "Example 2" of Section 3.2; its figure file is
+named Example3.2.3.png. Both facts are carried as printed.)
+
+Professor Hamer is on a low cholesterol diet. During lunch at the college
+cafeteria, he always chooses between two meals, Pasta or Tofu. The table
+below lists the amount of protein, carbohydrates, and vitamins each meal
+provides along with the amount of cholesterol he is trying to minimize.
+Mr. Hamer needs at least 200 grams of protein, 960 grams of carbohydrates,
+and 40 grams of vitamins for lunch each month. Over this time period, how
+many days should he have the Pasta meal, and how many days the Tofu meal so
+that he gets the adequate amount of protein, carbohydrates, and vitamins
+and at the same time minimizes his cholesterol intake?
+
+Data table for Example 3.2.2. Column headings: (first column blank);
+PASTA; TOFU.
+Print page 95.
+Row 1: PROTEIN; Pasta 8g (eight grams); Tofu 16g (sixteen grams).
+Row 2: CARBOHYDRATES; Pasta 60g (sixty grams); Tofu 40g (forty grams).
+Row 3: VITAMIN C; Pasta 2g (two grams); Tofu 2g (two grams).
+Row 4: CHOLESTEROL; Pasta 60mg (sixty milligrams); Tofu 50mg (fifty
+milligrams).
+
+Solution.
+
+We choose the variables as follows.
+Let x (x) = the number of days Mr. Hamer eats Pasta.
+And y (y) = the number of days Mr. Hamer eats Tofu.
+
+Since he is trying to minimize his cholesterol intake, our objective
+function represents the total amount of cholesterol C provided by both
+meals: C equals sixty x plus fifty y (C = 60x + 50y).
+
+The constraint associated with the total amount of protein provided by both
+meals is eight x plus sixteen y is greater than or equal to two hundred
+(8x + 16y ≥ 200).
+
+Similarly, the two constraints associated with the total amount of
+carbohydrates and vitamins are obtained, and they are: sixty x plus forty y
+is greater than or equal to nine hundred sixty (60x + 40y ≥ 960); and two x
+plus two y is greater than or equal to forty (2x + 2y ≥ 40).
+
+The constraints that state that x and y are non-negative are x ≥ 0, and
+y ≥ 0.
+
+We summarize all information as follows: Minimize C = 60x + 50y, subject to:
+8x + 16y ≥ 200; 60x + 40y ≥ 960; 2x + 2y ≥ 40; x ≥ 0; y ≥ 0.
+
+To solve the problem, we graph the constraints and shade the feasibility
+region. We have shaded the unbounded feasibility region, where all
+constraints are satisfied.
+
+Figure for Example 3.2.2 (source figure file Example3.2.3.png). The printed
+figure shows the lines labeled "60x + 40y = 960", "2x + 2y = 40", and
+"x + 2y = 25" — the last is the protein line 8x + 16y = 200 divided through
+by 8, the same line — with the shaded unbounded feasibility region and the
+labeled corners (0, 24), (8, 12), (15, 5), and (25, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on
+every labeled corner and line.
+
+GRAPH READING (computed exactly from the constraints):
+Figure 3.5. Example 3.2.2. Feasible region for the pasta and tofu diet problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: eight x plus sixteen y is greater than or equal to two hundred. Its boundary line crosses the x-axis at twenty-five and crosses the y-axis at twenty-five halves. The line falls as x increases. Constraint four: sixty x plus forty y is greater than or equal to nine hundred sixty. Its boundary line crosses the x-axis at sixteen and crosses the y-axis at twenty-four. The line falls as x increases. Constraint five: two x plus two y is greater than or equal to forty. Its boundary line crosses the x-axis at twenty and crosses the y-axis at twenty. The line falls as x increases. The feasible region is unbounded, with four corner points. Its corner points, going along the boundary, are (zero, twenty-four), (eight, twelve), (fifteen, five), (twenty-five, zero). From the corner (zero, twenty-four), the boundary runs straight up, with x staying the same and y increasing without end. From the corner (twenty-five, zero), the boundary runs straight to the right, with y staying the same and x increasing without end. The region is unbounded; it does not close completely. The objective, C equals sixty x plus fifty y, takes these values at the corners: at (zero, twenty-four) it equals one thousand two hundred; at (eight, twelve) it equals one thousand eighty; at (fifteen, five) it equals one thousand one hundred fifty; at (twenty-five, zero) it equals one thousand five hundred. The objective is minimized at the corner (eight, twelve), where it equals one thousand eighty.
+
+Print page 96.
+To minimize the objective function, we find the vertices of the feasibility
+region. These vertices are (0, 24), (8, 12), (15, 5) and (25, 0). To
+minimize cholesterol, we will substitute these points in the objective
+function to see which point gives us the smallest value. The results are
+listed below.
+
+Table for Example 3.2.2. Column headings as printed: Critical points;
+Income. (Editorial note: the values in this table are cholesterol amounts
+in milligrams, not income, and they are printed without a dollar sign —
+the heading is carried as printed and flagged in the source-defect list.)
+Row 1: (0, 24); 60(0) + 50(24) = 1200 (sixty times zero plus fifty times
+twenty-four equals one thousand two hundred).
+Row 2: (8, 12); 60(8) + 50(12) = 1080 (sixty times eight plus fifty times
+twelve equals one thousand eighty).
+Row 3: (15, 5); 60(15) + 50(5) = 1150 (sixty times fifteen plus fifty times
+five equals one thousand one hundred fifty).
+Row 4: (25, 0); 60(25) + 50(0) = 1500 (sixty times twenty-five plus fifty
+times zero equals one thousand five hundred).
+
+The point (8, 12) gives the least cholesterol, which is 1080 mg. This
+states that for every 20 meals, Professor Hamer should eat Pasta 8 days,
+and Tofu 12 days.
+
+We must be aware that in some cases, a linear program may not have an
+optimal solution.
+- A linear program can fail to have an optimal solution if there is not a
+  feasibility region. If the inequality constraints are not compatible,
+  there may not be a region in the graph that satisfies all the constraints.
+  If the linear program does not have a feasible solution satisfying all
+  constraints, then it cannot have an optimal solution.
+- A linear program can fail to have an optimal solution if the feasibility
+  region is unbounded. The two minimization linear programs we examined had
+  unbounded feasibility regions. The feasibility region was bounded by
+  constraints on some sides but was not entirely enclosed by the
+  constraints. Both of the minimization problems had optimal solutions.
+  However, if we were to consider a maximization problem with a similar
+  unbounded feasibility region, the linear program would have no optimal
+  solution. No matter what values of x and y were selected, we could always
+  find other values of x and y that would produce a higher value for the
+  objective function. In other words, if the value of the objective
+  function can be increased without bound in a linear program with an
+  unbounded feasible region, there is no optimal maximum solution.
+(The source's third bullet repeats the second bullet's content; it is
+carried once here in full and the duplication is flagged in the
+source-defect list.)
+
+Although the method of solving minimization problems is similar to that of
+the maximization problems, we still feel that we should summarize the steps
+involved — Minimization Linear Programming Problems:
+1. Write the objective function.
+2. Write the constraints. For standard minimization linear programming
+   problems, constraints are of the form ax + by ≥ c. Since the variables
+   are non-negative, include the constraints x ≥ 0; y ≥ 0.
+3. Graph the constraints.
+4. Shade the feasibility region.
+5. Find the corner points.
+6. Determine the corner point that gives the minimum value. This can be
+   done by finding the value of the objective function at each corner
+   point. This can also be done by moving the line associated with the
+   objective function. There is the possibility that the problem has no
+   solution.
+
+======================================================================
+Print page 97.
+SECTION 3.2.1 — MINIMIZATION APPLICATIONS (EXERCISES)
+======================================================================
+
+For each of the following minimization problems, choose your variables,
+write the objective function and the constraints, graph the constraints,
+shade the feasibility region, label all critical points, and determine the
+solution that optimizes the objective function.
+
+Exercise 1. A diet is to contain at least 2400 units of vitamins, 1800
+units of minerals, and 1200 calories. Two foods, Food A and Food B are to
+be purchased. Each unit of Food A provides 50 units of vitamins, 30 units
+of minerals, and 10 calories. Each unit of Food B provides 20 units of
+vitamins, 20 units of minerals, and 40 calories. Food A costs $2 per unit
+and Food B costs $1 per unit. How many units of each food should be
+purchased to keep costs at a minimum?
+
+Exercise 2. A computer store sells two types of computers, laptops and
+desktops. The supplier demands that at least 150 computers be sold a month.
+Experience shows that most consumers prefer laptops, but some business
+customers require desktops. The result is that the number of laptops sold
+is at least twice of the number of desktops. The store pays its sales staff
+a $60 commission for each laptop, and a $40 commission for each desktop.
+Let x = the number of laptops and y = the number of desktop computers. How
+many of each type must be sold to minimize commission to its sales people?
+What is the minimum commission?
+
+Exercise 3. An oil company has two refineries. Each day, Refinery A
+produces 200 barrels of high-grade oil, 300 barrels of medium-grade oil,
+and 200 barrels of low-grade oil and costs $12,000 to operate. Each day,
+Refinery B produces 100 barrels of high-grade oil, 100 barrels of
+medium-grade oil, and 200 barrels of low-grade oil and costs $10,000 to
+operate. The company must produce at least 800 barrels of high-grade oil,
+900 barrels of medium-grade oil, and 1,000 barrels of low-grade oil. How
+many days should each refinery be operated to meet the goals at a minimum
+cost?
+
+Exercise 4. A print shop at a community college in Cupertino, California,
+employs two different contractors to maintain its copying machines. The
+print shop needs to have 12 IBM, 18 Xerox, and 20 Canon copying machines
+serviced. Contractor A can repair 2 IBM, 1 Xerox, and 2 Canon machines at a
+cost of $800 per month, while Contractor B can repair 1 IBM, 3 Xerox, and
+2 Canon machines at a cost of $1000 per month. How many months should each
+of the two contractors be employed to minimize the cost?
+
+======================================================================
+Print page 98.
+SECTION 3.3 — CHAPTER REVIEW
+======================================================================
+
+Solve the following linear programming problems by the graphical method.
+
+Review Exercise 1. Mr. Shoemacher has $20,000 to invest in two types of
+mutual funds: a High-Yield Fund and an Equity Fund. The High-Yield fund has
+an annual yield of 12%, while the Equity fund earns 8%. He would like to
+invest at least $3000 in the High-Yield fund and at least $4000 in the
+Equity fund. How much should he invest in each to maximize his annual
+yield, and what is the maximum yield?
+
+Review Exercise 2. Dr. Lum teaches part-time at two community colleges,
+Hilltop College and Serra College. Dr. Lum can teach up to 5 classes per
+semester. For every class he teaches at Hilltop College, he needs to spend
+3 hours per week preparing lessons and grading papers. For each class at
+Serra College, he must do 4 hours of work per week. He has determined that
+he cannot spend more than 18 hours per week preparing lessons and grading
+papers. If he earns $6,000 per class at Hilltop College and $7,500 per class
+at Serra College, how many classes should he teach at each college to
+maximize his income, and what will be his income?
+
+Review Exercise 3. Mr. Shamir employs two part-time typists, Inna and Jim,
+for his typing needs. Inna charges $15 an hour and can type 6 pages an
+hour, while Jim charges $18 an hour and can type 8 pages per hour. Each
+typist must be employed at least 8 hours per week to keep them on the
+payroll. If Mr. Shamir has at least 208 pages to be typed, how many hours
+per week should he employ each typist to minimize his typing costs, and
+what will be the total cost?
+
+Review Exercise 4. Mr. Boutros wants to invest up to $20,000 in two stocks,
+Cal Computers and Texas Tools. The Cal Computers stock is expected to yield
+a 16% annual return, while the Texas Tools stock promises a 12% yield.
+Mr. Boutros would like to earn at least $2,880 this year. According to
+Value Line Magazine's safety index (1 highest to 5 lowest), Cal Computers
+has a safety number of 3 and Texas Tools has a safety number of 2. How much
+money should he invest in each to minimize the safety number? Note: A lower
+safety number means less risk.
+
+Review Exercise 5. A store sells two types of copy machines: compact (low
+capacity) and standard (which takes more space). The store can sell up to
+90 copiers a month. A maximum of 1080 cubic feet of storage space is
+available. A compact copier requires 6 cu. ft. of storage space, and a
+standard copier requires 18 cu. ft. The compact and standard copy machines
+take, respectively, 1 and 1.5 sales hours of labor. A maximum of 99 hours
+of labor is available. The profit from each of these copiers is $60 and $80,
+respectively; how many of each type should be sold to maximize profit, and
+what is the maximum profit?
+
+Review Exercise 6. A company manufactures two types of cell phones, a Basic
+model and a Pro model. The Basic model generates a profit of $100 per phone
+and the Pro model has a profit of $150 per phone. On the assembly line the
+Basic phone requires 7 hours, while the Pro model takes 11 hours. The
+Basic phone requires one hour and the Pro phone needs 3 hours for
+finishing, which includes loading software. Both phones require one hour
+for testing. On a particular production run the company has available 1,540
+work hours on the assembly line, 360 work hours for finishing, and 200 work
+hours in the testing department. How many cell phones of each type should
+be produced to maximize profit, and what is that maximum profit?
+
+Review Exercise 7. John wishes to choose a combination of two types of
+cereals for breakfast — Cereal A and Cereal B. A small box (one serving) of
+Cereal A costs $0.50 and contains 10 units of vitamins, 5 units of minerals,
+and 15 calories. A small box (one serving) of Cereal B costs $0.40 and
+contains 5 units of vitamins, 10 units of minerals, and 15 calories. John
+wants to buy enough boxes to have at least 500 units of vitamins, 600 units
+of minerals, and 1200 calories. How many boxes of each food should he buy
+to minimize his cost, and what is the minimum cost?
+
+Review Exercise 8. Jessica needs at least 60 units of vitamin A, 40 units
+of vitamin B, and 140 units of vitamin C each week. She can choose between
+Costless brand or Savemore brand tablets. A Costless tablet costs 5 cents
+and contains 3 units of vitamin A, 1 unit of vitamin B, and 2 units of
+vitamin C. A Savemore tablet costs 7 cents and contains 1 unit of A, 1 of B,
+and 5 of C. How many tablets of each kind should she buy to minimize cost,
+and what is the minimum cost?
+
+Review Exercise 9. A small company manufactures two products: A and B. Each
+product requires three operations: Assembly, Finishing and Testing.
+Product A requires 1 hour of Assembly, 3 hours of Finishing, and 1 hour of
+Testing. Product B requires 3 hours of Assembly, 1 hour of Finishing, and
+1 hour of Testing. The total work-hours available per week in the Assembly
+division is 60, in Finishing is 60, and in Testing is 24. Each item of
+product A has a profit of $50, and each item of Product B has a profit of
+$75. How many of each should be made to maximize profit? What is the maximum
+profit?
+
+Print page 99.
+Review Exercise 10. A factory manufactures two products, A and B. Each
+product requires the use of three machines, Machine I, Machine II, and
+Machine III. The time requirements and total hours available on each
+machine are listed below.
+Table for Review Exercise 10. Column headings: (first column blank);
+Machine I; Machine II; Machine III.
+Row 1: Product A; 1; 2; 4.
+Row 2: Product B; 2; 2; 2.
+Row 3: Total hours; 70; 90; 160.
+If product A generates a profit of $60 per unit and product B a profit of
+$50 per unit, how many units of each product should be manufactured to
+maximize profit, and what is the maximum profit?
+
+Review Exercise 11. A company produces three types of shoes, formal,
+casual, and athletic, at its two factories, Factory I and Factory II. The
+company must produce at least 6000 pairs of formal shoes, 8000 pairs of
+casual shoes, and 9000 pairs of athletic shoes. Daily production of each
+factory for each type of shoe is:
+Table for Review Exercise 11. Column headings: (first column blank);
+Factory I; Factory II.
+Row 1: Formal; 100; 100.
+Row 2: Casual; 100; 200.
+Row 3: Athletic; 300; 100.
+Operating Factory I costs $1500 per day and it costs $2000 per day to
+operate Factory II. How many days should each factory operate to complete
+the order at a minimum cost, and what is the minimum cost?
+
+Review Exercise 12. A professor gives two types of quizzes, objective and
+recall. He plans to give at least 15 quizzes this quarter. The student
+preparation time for an objective quiz is 15 minutes and for a recall quiz
+30 minutes. The professor would like a student to spend at least 5 hours
+(300 minutes) preparing for these quizzes above and beyond the normal study
+time. The average score on an objective quiz is 7, and on a recall type 5,
+and the professor would like the students to score at least 85 points on
+all quizzes. It takes the professor one minute to grade an objective quiz,
+and 1.5 minutes to grade a recall type quiz. How many of each type should
+he give in order to minimize his grading time?
+
+Review Exercise 13. A company makes two mixtures of nuts: Mixture A and
+Mixture B. Mixture A contains 30% peanuts, 30% almonds and 40% cashews and
+sells for $5 per pound. Mixture B contains 30% peanuts, 60% almonds and 10%
+cashews and sells for $3 a pound. The company has 540 pounds of peanuts, 900
+pounds of almonds, 480 pounds of cashews. How many pounds of each of
+mixtures A and B should the company make to maximize profit, and what is
+the maximum profit?
+
+======================================================================
+KEY TERMS AND DEFINITIONS (glossary for this chapter)
+======================================================================
+
+The source chapter has no separate glossary page; the terms below are the
+chapter's key terms as defined in its own text (definitions are the book's
+wording, gathered from the sections where each term is introduced).
+
+- Linear programming: the subject of problems that consist of finding an
+  extreme value of a linear function subject to certain constraints.
+- Objective function: the function we are trying to optimize (maximize or
+  minimize).
+- Constraints: the conditions that must be satisfied.
+- Optimization problem: a linear programming problem classified by whether
+  its objective function is to be maximized or minimized.
+- Feasibility region (also called the feasibility polygon): the shaded
+  region where all conditions (all the inequality constraints) are
+  satisfied.
+- Fundamental Theorem of Linear Programming: the maximum (or minimum) value
+  of the objective function always takes place at the vertices of the
+  feasibility region.
+- Critical points: the vertices (corner points) of the feasibility region.
+- Standard maximization problem: a maximization problem in which the
+  objective function is to be maximized, all constraints are of the form
+  ax + by ≤ c, and all variables are constrained to be non-negative.
+- Mixed constraints: a problem in which some of the inequality constraints
+  are of the form ax + by ≤ c and some are of the form ax + by ≥ c.
+- Standard minimization linear program: a minimization problem whose
+  constraints are of the form ax + by ≥ c, with the variables non-negative;
+  its feasible region extends indefinitely to the upper right of the first
+  quadrant and is unbounded.
+
+======================================================================
+ANSWERS TO ALL EXERCISES (separated from the statements, as required)
+======================================================================
+
+The source publishes no answer key for any exercise in this chapter. Every
+answer below was computed for this edition by solving the linear program exactly (rational arithmetic), and every optimum was independently checked by a second, independent computation; all 23 agree. Each answer is therefore marked
+"(computed)". Each answer states the corner points of the feasibility
+region with the objective value at each corner, then the optimal point and
+the optimal value.
+
+
+Section 3.1.1, Exercise 1 (farmer) (computed)
+Let x = acres of wheat, y = acres of corn. Maximize P = 80x + 100y subject to x + y ≤ 100 (land), 4x + 16y ≤ 800 (labor), 20x + 40y ≤ 2400 (capital), x ≥ 0, y ≥ 0. Objective values at the corners, in dollars:
+(0, 0) -> 0; (100, 0) -> 8,000; (80, 20) -> 8,400; (40, 40) -> 7,200; (0, 50) -> 5,000.
+Answer: Plant 80 acres of wheat and 20 acres of corn; maximum profit $8,400.
+
+Section 3.1.1, Exercise 2 (Mr. Tran) (computed)
+Let x = dollars in bonds, y = dollars in stocks. Maximize return R = 0.06x + 0.08y subject to x + y ≤ 24,000, x ≥ 2y (bonds at least twice stocks), x ≤ 18,000, x ≥ 0, y ≥ 0. Values below are 100 × R (the scaled objective 6x + 8y), in cents-per-dollar units:
+(0, 0) -> 0; (18,000, 0) -> 108,000; (18,000, 6,000) -> 156,000; (16,000, 8,000) -> 160,000.
+Divide each value by 100 to get dollars of return. Answer: Invest $16,000 in bonds and $8,000 in stocks; maximum return $1,600.
+
+Section 3.1.1, Exercise 3 (chairs and tables) (computed)
+Let x = chairs, y = tables. Maximize P = 20x + 30y subject to x + 2y ≤ 40 (cutting), 2x + y ≤ 42 (assembly), x + y ≤ 25 (finishing), x ≥ 0, y ≥ 0. Objective values at the corners, in dollars:
+(0, 0) -> 0; (21, 0) -> 420; (17, 8) -> 580; (10, 15) -> 650; (0, 20) -> 600.
+Answer: Manufacture 10 chairs and 15 tables; maximum profit $650. (The statement says 'revenue'; the $20 and $30 figures are given as profit, and the optimized amount is $650 either way.)
+
+Section 3.1.1, Exercise 4 (Silly Nut Company) (computed)
+Let x = pounds of Mixture A, y = pounds of Mixture B. Working in pounds per the book's hint: each pound of either mixture uses 3/4 lb of peanuts; Mixture A uses 3/16 lb almonds and 1/16 lb cashews per pound, Mixture B uses 1/8 lb almonds and 1/8 lb cashews per pound. Maximize revenue R = 4x + 5y subject to (3/4)x + (3/4)y ≤ 1080 (peanuts), (3/16)x + (1/8)y ≤ 240 (almonds), (1/16)x + (1/8)y ≤ 160 (cashews), x ≥ 0, y ≥ 0. Objective values at the corners, in dollars:
+(0, 0) -> 0; (1,280, 0) -> 5,120; (960, 480) -> 6,240; (320, 1,120) -> 6,880; (0, 1,280) -> 6,400.
+Answer: Make 320 lb of Mixture A and 1,120 lb of Mixture B; maximum revenue $6,880.
+
+Section 3.1.1, Exercise 5 (algebraic) (computed)
+Maximize Z = 4x + 10y subject to x + y ≤ 5, 2x + y ≤ 8, x + 2y ≤ 8, x ≥ 0, y ≥ 0. Values of Z at the corners:
+(0, 0) -> 0; (4, 0) -> 16; (3, 2) -> 32; (2, 3) -> 38; (0, 4) -> 40.
+Answer: Maximum Z = 40 at (0, 4).
+
+Section 3.1.1, Exercise 6 (mixed constraints) (computed)
+Maximize Z = 5x + 7y subject to x + y ≤ 30, 2x + y ≤ 50, 4x + 3y ≥ 60, 2x ≥ y, x ≥ 0, y ≥ 0. Values of Z at the corners:
+(15, 0) -> 75; (25, 0) -> 125; (20, 10) -> 170; (10, 20) -> 190; (6, 12) -> 114.
+Answer: Maximum Z = 190 at (10, 20).
+
+Section 3.2.1, Exercise 1 (diet) (computed)
+Let x = units of Food A, y = units of Food B. Minimize cost C = 2x + y (dollars) subject to 50x + 20y ≥ 2400 (vitamins), 30x + 20y ≥ 1800 (minerals), 10x + 40y ≥ 1200 (calories), x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(0, 120) -> 120; (30, 45) -> 105; (48, 18) -> 114; (120, 0) -> 240.
+Answer: Buy 30 units of Food A and 45 units of Food B; minimum cost $105.
+
+Section 3.2.1, Exercise 2 (computer store) (computed)
+x = laptops, y = desktops (variables as given in the source). Minimize commission C = 60x + 40y subject to x + y ≥ 150, x ≥ 2y, x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(100, 50) -> 8,000; (150, 0) -> 9,000.
+Answer: Sell 100 laptops and 50 desktops; minimum commission $8,000.
+
+Section 3.2.1, Exercise 3 (oil refineries) (computed)
+Let x = days Refinery A operates, y = days Refinery B operates. Minimize cost C = 12,000x + 10,000y subject to 200x + 100y ≥ 800 (high-grade), 300x + 100y ≥ 900 (medium-grade), 200x + 200y ≥ 1000 (low-grade), x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(0, 9) -> 90,000; (1, 6) -> 72,000; (3, 2) -> 56,000; (5, 0) -> 60,000.
+Answer: Operate Refinery A for 3 days and Refinery B for 2 days; minimum cost $56,000.
+
+Section 3.2.1, Exercise 4 (print shop) (computed)
+Let x = months Contractor A is employed, y = months Contractor B is employed. Minimize cost C = 800x + 1000y subject to 2x + y ≥ 12 (IBM), x + 3y ≥ 18 (Xerox), 2x + 2y ≥ 20 (Canon), x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(0, 12) -> 12,000; (2, 8) -> 9,600; (6, 4) -> 8,800; (18, 0) -> 14,400.
+Answer: Employ Contractor A for 6 months and Contractor B for 4 months; minimum cost $8,800.
+
+Chapter Review, Exercise 1 (Shoemacher) (computed)
+Let x = dollars in the High-Yield Fund, y = dollars in the Equity Fund. Maximize yield Y = 0.12x + 0.08y subject to x + y ≤ 20,000, x ≥ 3000, y ≥ 4000. Values below are 100 × Y:
+(3,000, 4,000) -> 68,000; (16,000, 4,000) -> 224,000; (3,000, 17,000) -> 172,000.
+Divide each value by 100 to get dollars of yield. Answer: Invest $16,000 in the High-Yield Fund and $4,000 in the Equity Fund; maximum annual yield $2,240.
+
+Chapter Review, Exercise 2 (Dr. Lum) (computed)
+Let x = classes at Hilltop, y = classes at Serra. Maximize income I = 6000x + 7500y subject to x + y ≤ 5, 3x + 4y ≤ 18, x ≥ 0, y ≥ 0. Values of I at the corners, in dollars (the corner (0, 9/2) is the point (0, 4.5)):
+(0, 0) -> 0; (5, 0) -> 30,000; (2, 3) -> 34,500; (0, 9/2 (4.5)) -> 33,750.
+Answer: Teach 2 classes at Hilltop and 3 classes at Serra; maximum income $34,500.
+
+Chapter Review, Exercise 3 (typists) (computed)
+Let x = hours for Inna, y = hours for Jim. Minimize cost C = 15x + 18y subject to x ≥ 8, y ≥ 8, 6x + 8y ≥ 208, x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(8, 20) -> 480; (24, 8) -> 504.
+Answer: Employ Inna 8 hours and Jim 20 hours per week; minimum total cost $480.
+
+Chapter Review, Exercise 4 (Boutros) (computed)
+Let x = dollars in Cal Computers, y = dollars in Texas Tools. Minimize the safety-weighted total S = 3x + 2y subject to x + y ≤ 20,000 and 0.16x + 0.12y ≥ 2880 (equivalently 4x + 3y ≥ 72,000), x ≥ 0, y ≥ 0. Values of S at the corners:
+(18,000, 0) -> 54,000; (20,000, 0) -> 60,000; (12,000, 8,000) -> 52,000.
+The minimum value of S is 52,000, a safety-weighted total; the corresponding weighted-average safety number is 52,000 / 20,000 = 2.6. Answer: Invest $12,000 in Cal Computers and $8,000 in Texas Tools; this earns exactly $2,880 (0.16 × 12,000 + 0.12 × 8,000 = 1,920 + 960) and minimizes the safety number.
+
+Chapter Review, Exercise 5 (copy machines) (computed)
+Let x = compact copiers, y = standard copiers. Maximize profit P = 60x + 80y subject to x + y ≤ 90 (sales), 6x + 18y ≤ 1080 (storage), x + 1.5y ≤ 99 (labor; scaled form 2x + 3y ≤ 198), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+(0, 0) -> 0; (90, 0) -> 5,400; (72, 18) -> 5,760; (18, 54) -> 5,400; (0, 60) -> 4,800.
+Answer: Sell 72 compact and 18 standard copiers; maximum profit $5,760.
+
+Chapter Review, Exercise 6 (cell phones) (computed)
+Let x = Basic phones, y = Pro phones. Maximize profit P = 100x + 150y subject to 7x + 11y ≤ 1540 (assembly), x + 3y ≤ 360 (finishing), x + y ≤ 200 (testing), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+(0, 0) -> 0; (200, 0) -> 20,000; (165, 35) -> 21,750; (66, 98) -> 21,300; (0, 120) -> 18,000.
+Answer: Produce 165 Basic and 35 Pro phones; maximum profit $21,750.
+
+Chapter Review, Exercise 7 (cereals) (computed)
+Let x = boxes of Cereal A, y = boxes of Cereal B. Minimize cost C = 0.50x + 0.40y subject to 10x + 5y ≥ 500 (vitamins), 5x + 10y ≥ 600 (minerals), 15x + 15y ≥ 1200 (calories), x ≥ 0, y ≥ 0. The region is unbounded; values below are 10 × C (the scaled objective 5x + 4y):
+(0, 100) -> 400; (20, 60) -> 340; (40, 40) -> 360; (120, 0) -> 600.
+Divide each value by 10 to get dollars. Answer: Buy 20 boxes of Cereal A and 60 boxes of Cereal B; minimum cost $34.00.
+
+Chapter Review, Exercise 8 (Jessica's vitamins) (computed)
+Let x = Costless tablets, y = Savemore tablets. Minimize cost C = 5x + 7y (cents) subject to 3x + y ≥ 60 (vitamin A), x + y ≥ 40 (vitamin B), 2x + 5y ≥ 140 (vitamin C), x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in cents:
+(0, 60) -> 420; (10, 30) -> 260; (20, 20) -> 240; (70, 0) -> 350.
+Answer: Buy 20 Costless and 20 Savemore tablets; minimum cost 240 cents, that is, $2.40.
+
+Chapter Review, Exercise 9 (products A and B) (computed)
+Let x = units of Product A, y = units of Product B. Maximize profit P = 50x + 75y subject to x + 3y ≤ 60 (Assembly), 3x + y ≤ 60 (Finishing), x + y ≤ 24 (Testing), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+(0, 0) -> 0; (20, 0) -> 1,000; (18, 6) -> 1,350; (6, 18) -> 1,650; (0, 20) -> 1,500.
+Answer: Make 6 units of Product A and 18 units of Product B; maximum profit $1,650.
+
+Chapter Review, Exercise 10 (factory, three machines) (computed)
+Let x = units of Product A, y = units of Product B. Maximize profit P = 60x + 50y subject to x + 2y ≤ 70 (Machine I), 2x + 2y ≤ 90 (Machine II), 4x + 2y ≤ 160 (Machine III), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+(0, 0) -> 0; (40, 0) -> 2,400; (35, 10) -> 2,600; (20, 25) -> 2,450; (0, 35) -> 1,750.
+Answer: Manufacture 35 units of Product A and 10 units of Product B; maximum profit $2,600.
+
+Chapter Review, Exercise 11 (shoe factories) (computed)
+Let x = days Factory I operates, y = days Factory II operates. Minimize cost C = 1500x + 2000y subject to 100x + 100y ≥ 6000 (formal), 100x + 200y ≥ 8000 (casual), 300x + 100y ≥ 9000 (athletic), x ≥ 0, y ≥ 0. The region is unbounded; values of C at the corners, in dollars:
+(0, 90) -> 180,000; (15, 45) -> 112,500; (40, 20) -> 100,000; (80, 0) -> 120,000.
+Answer: Operate Factory I for 40 days and Factory II for 20 days; minimum cost $100,000.
+
+Chapter Review, Exercise 12 (quizzes) (computed)
+Let x = objective quizzes, y = recall quizzes. Minimize grading time G = x + 1.5y (minutes) subject to x + y ≥ 15 (number of quizzes), 15x + 30y ≥ 300 (student preparation minutes), 7x + 5y ≥ 85 (score), x ≥ 0, y ≥ 0. The region is unbounded; values below are 2 × G (the scaled objective 2x + 3y):
+(0, 17) -> 51; (5, 10) -> 40; (10, 5) -> 35; (20, 0) -> 40.
+Divide each value by 2 to get grading minutes. Answer: Give 10 objective quizzes and 5 recall quizzes; minimum grading time 17.5 minutes.
+
+Chapter Review, Exercise 13 (nut mixtures) (computed)
+Let x = pounds of Mixture A, y = pounds of Mixture B. Maximize profit P = 5x + 3y subject to 0.3x + 0.3y ≤ 540 (peanuts), 0.3x + 0.6y ≤ 900 (almonds), 0.4x + 0.1y ≤ 480 (cashews), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+(0, 0) -> 0; (1,200, 0) -> 6,000; (1,000, 800) -> 7,400; (600, 1,200) -> 6,600; (0, 1,500) -> 4,500.
+Answer: Make 1,000 lb of Mixture A and 800 lb of Mixture B; maximum profit $7,400.
+
+======================================================================
+SOURCE DEFECTS FOUND (resolved by computation and flagged in place;
+nothing was silently fixed)
+======================================================================
+
+D-1. Example 3.1.1 spells the worker's name "Niki" in the first sentence
+and "Nikki" in the pay sentence. Spelling inconsistency in the source;
+both spellings are carried as printed.
+D-2. Example 3.2.1's results table is headed "Critical points | Income",
+but the values are costs ($90, $85). Heading carried as printed and
+flagged at the table.
+D-3. Example 3.2.2's results table is headed "Critical points | Income",
+but the values are cholesterol amounts in milligrams (1200, 1080, 1150,
+1500), printed without dollar signs. Heading carried as printed and
+flagged at the table.
+D-4. Verification of the book's mathematics: every printed vertex list and
+every printed objective value in all five worked examples was recomputed
+exactly. All are correct: Example 3.1.1 corners (0, 0), (0, 12), (4, 8),
+(8, 0), optimum $400 at (4, 8); Example 3.1.2 corners (0, 0), (0, 6),
+(2, 5), (5, 2), (6, 0), optimum $190 at (2, 5); Example 3.1.3 corners
+(1, 0), (3, 0), (2, 2), (0, 3), (0, 1), optimum 50 at (2, 2); Example 3.2.1
+corners (1, 3), (4, 1), optimum $85 at (4, 1); Example 3.2.2 corners
+(0, 24), (8, 12), (15, 5), (25, 0), optimum 1080 at (8, 12). No
+mathematical defect was found in the worked examples.
+D-5. Section 3.2's closing "no optimal solution" list has three bullets in
+the source, of which the third repeats the second's content (a duplication
+in the LibreTexts rendering). The content is carried once in full in this
+edition and the duplication is noted at that place.
+D-6. Section 3.2's second worked example is numbered "Example 2" in the
+text, but its figure file is named Example3.2.3.png. Both facts are carried
+as printed. (In this edition it is headed Example 3.2.2, its position in
+the section.)
+D-7. Exercise 3.1.1 #3 asks to "maximize revenue" while giving the $20 and
+$30 figures as profit. The wording is carried as printed in the statement;
+the answer notes the point. The optimized amount is the same either way.
+D-8. In the printed figure for Example 3.2.2, the protein boundary line is
+labeled "x + 2y = 25" — the equation 8x + 16y = 200 divided through by 8.
+It is the same line, not a different constraint; noted at the figure so no
+reader thinks a constraint is missing.
+
+======================================================================
+DISCLOSURES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, AND WHAT
+COULD NOT BE TRANSFERRED (written last, as required)
+======================================================================
+
+Carried in full: the chapter introduction and its two learning objectives;
+Section 3.1 with its four learning objectives, all introductory prose, all
+three worked examples with every printed step, all three critical-point
+tables row by row, the standard-maximization definition, the
+mixed-constraints discussion, the objective-line movement method, and the
+section's summary box; Section 3.1.1's group instruction and all six
+exercises including the printed hint on Exercise 4; Section 3.2 with its
+three learning objectives, all introductory prose, both worked examples
+with every printed step, the data table and both results tables row by row,
+the no-optimal-solution discussion, and the summary box; Section 3.2.1's
+group instruction and all four exercises; Section 3.3's group instruction
+and all thirteen review exercises including both data tables row by row;
+and a key-terms glossary gathered from the chapter's own definitions.
+Answers to all 23 exercises are at the end, separated from the statements;
+the source publishes no exercise answer key, so every exercise answer is
+computed exactly for this edition, each one checked by an independent second computation, and marked "(computed)". The source publishes
+the worked examples' results in place; those are carried as printed and
+were all verified correct (see D-4).
+
+Graphs: all six content figures in the chapter are feasibility-region
+graphs of constraint systems stated in the text, so every one is read in full where it occurs (boundary lines with intercepts, shape, corner points in boundary order, bounded or unbounded with its rays, and the objective value at every corner). Each reading was checked against the printed figure; every labeled line and corner in every figure agrees with the computed reading. The chapter-opening
+thumbnail is a schematic illustration; its printed caption is carried in
+full, and the schematic itself has no data to compute — that is the one
+figure whose content is carried by its caption and a description rather than by a computed reading.
+
+Not carried, and why:
+- The exact visual shading, line weights, and pixel geometry of the
+  printed figures. These carry no information beyond the constraint data,
+  which is carried exactly; the computed readings state everything the shading encodes (which side of each line, the region, its corners, and
+  whether it is bounded).
+- The LibreTexts page furniture (navigation links, "Was this article
+  helpful?", license footers, and the page's LaTeX macro preamble). This is
+  website chrome, not book content.
+- Nothing else. No exercise, example, table row, prose paragraph, or
+  summary step in the source was omitted.
+
+Verification of this edition: every reading was computed twice, by independent means, with identical results, and checked against the book's printed corners and values, hand-computed intercepts, exact feasibility re-checks, and an independent second solution of each problem — all checks pass. Every graph reading also exists as a verified audio file.
+
+End of Chapter 3 accessible edition.

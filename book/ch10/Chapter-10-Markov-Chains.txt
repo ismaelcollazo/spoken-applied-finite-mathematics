@@ -1,0 +1,2221 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+
+CHAPTER 10 — MARKOV CHAINS
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of
+Chapter 10. Matrices are read row by row, in the state order
+named at each matrix. Every worked example is carried step by
+step, and the complete exercise sets are included with all
+answers separated to the end of the edition. The source
+publishes no answer key for this chapter; every exercise answer
+was computed independently for this edition in exact rational
+arithmetic and is marked "(computed)".
+
+THE IMAGE-ONLY MATRICES. Many of this chapter's transition
+matrices exist in the source only as images. At conversion, each such matrix was read from the PRINT PDF page image, the reading was recorded in the chapter's work files (matrix as read, with its printed folio cited), and the answer was then computed exactly from the recorded reading; each such reading is also stated in words at
+its site in this edition, so no answer depends on anything the
+listener cannot hear. All 18 image-dependent problems were
+legible in the print; none is unavailable. The two maze
+diagrams were read the same way, and their door lists are
+carried at the problems, so the maze problems can be worked
+from this edition alone. No figure in this chapter is a
+function-backed graph, so no graph narration is used;
+every figure is described in place from its recorded reading or
+from the values the prose itself states.
+
+One count correction is registered at the end (D10-1): the print numbers fourteen worked examples in this chapter (10.1.1-10.1.6, 10.3.1-10.3.2, 10.4.1-10.4.6); the web source's heading count found thirteen. All fourteen are carried.
+
+Print-page markers ("Print page N.", the book's printed folio
+numbers, aligned against the print PDF) stand at every
+print-page boundary in this chapter (folios 327-364).
+Disclosures about anything not carried, and the register of
+source defects, appear in place and at the very end.
+
+======================================================================
+
+Print page 327.
+
+CHAPTER INTRODUCTION
+
+Learning Objectives
+
+In this chapter, you will learn to:
+
+1. Write transition matrices for Markov Chain problems.
+2. Explore some ways in which Markov Chains models are used in
+business, finance, public health and other fields of application.
+3. Find the long term trend for a Regular Markov Chain.
+4. Solve and interpret Absorbing Markov Chains.
+
+Chapter contents: 10.1 Introduction to Markov Chains; 10.2
+Applications of Markov Chains; 10.3 Regular Markov Chains; 10.4
+Absorbing Markov Chains; 10.5 Chapter Review.
+
+(The chapter landing page's thumbnail — a diagram of a two-state
+Markov process with states E and A, the probability of changing
+from A to E given as 0.4 and of remaining in A as 0.6, CC BY-SA
+3.0, Joxemai4 via Wikipedia — is decorative and is not carried
+beyond this note.)
+
+Print page 328.
+
+SECTION 10.1 — INTRODUCTION TO MARKOV CHAINS
+
+Learning Objectives
+
+In this section, you will learn to:
+
+1. Write transition matrices for Markov Chain problems.
+2. Use the transition matrix and the initial state vector to
+find the state vector that gives the distribution after a
+specified number of transitions.
+
+We will now study stochastic processes, experiments in which the
+outcomes of events depend on the previous outcomes; stochastic
+processes involve random outcomes that can be described by
+probabilities. Such a process or experiment is called a Markov
+Chain or Markov process. The process was first studied by a
+Russian mathematician named Andrei A. Markov in the early 1900s.
+
+About 600 cities worldwide have bike share programs. Typically a
+person pays a fee to join the program and can borrow a bicycle
+from any bike share station and then can return it to the same
+or another system. Each day, the distribution of bikes at the
+stations changes, as the bikes get returned to different
+stations from where they are borrowed.
+
+For simplicity, let's consider a very simple bike share program
+with only 3 stations: A, B, C. Suppose that all bicycles must be
+returned to the station at the end of the day, so that each day
+there is a time, let's say midnight, that all bikes are at some
+station, and we can examine all the stations at this time of
+day, every day. We want to model the movement of bikes from
+midnight of a given day to midnight of the next day. We find
+that over a 1 day period,
+
+- of the bikes borrowed from station A, 30% are returned to
+station A, 50% end up at station B, and 20% end up at station C.
+- of the bikes borrowed from station B, 10% end up at station A,
+60% have been returned to station B, and 30% end up at station C.
+- of the bikes borrowed from station C, 10% end up at station A,
+10% end up at station B, and 80% are returned to station C.
+
+We can draw an arrow diagram to show this. The arrows indicate
+the station where the bicycle was started, called its initial
+state, and the stations at which it might be located one day
+later, called the terminal states. The numbers on the arrows
+show the probability for being in each of the indicated
+terminal states.
+
+Figure 10.1. The bike-share arrow diagram (described in place;
+the diagram carries no information beyond the bullets above):
+from A, arrows to A with probability 0.30, to B with 0.50, and
+to C with 0.20; from B, arrows to A with 0.10, to B with 0.60,
+and to C with 0.30; from C, arrows to A with 0.10, to B with
+0.10, and to C with 0.80.
+
+Because our bike share example is simple and has only 3
+stations, the arrow diagram, also called a directed graph,
+helps us visualize the information. But if we had an example
+with 10, or 20, or more bike share stations, the diagram would
+become so complicated that it would be difficult to understand
+the information in the diagram.
+
+We can use a transition matrix to organize the information.
+
+Print page 329.
+
+Each row in the matrix represents an initial state. Each column
+represents a terminal state. We will assign the rows in order
+to stations A, B, C, and the columns in the same order to
+stations A, B, C. Therefore the matrix must be a square matrix,
+with the same number of rows as columns. The entry in row 2
+column 3, for example, would show the probability that a bike
+that is initially at station B will be at station C one day
+later: that entry is 0.30, which is the probability in the
+diagram for the arrow that points from B to C. We use the
+letter T for transition matrix.
+
+The transition matrix T for the bike share program, rows and
+columns in the order A, B, C: row A: 0.3, 0.5, 0.2. Row B: 0.1,
+0.6, 0.3. Row C: 0.1, 0.1, 0.8.
+
+Looking at the first row that represents bikes initially at
+station A, we see that 30% of the bikes borrowed from station A
+are returned to station A, 50% end up at station B, and 20% end
+up at station C, after one day.
+
+We note some properties of the transition matrix:
+
+- t_ij represents the entry in row i column j.
+- t_ij = the probability of moving from the state represented
+by row i to the state represented by row j in a single
+transition. (So written in the source; the destination state is
+the one in column j.)
+- t_ij is a conditional probability which we can write as:
+t_ij = P(next state is the state in column j, given the current
+state is the state in row i).
+- Each row adds to 1.
+- All entries are between 0 and 1, inclusive, because they are
+probabilities.
+- The transition matrix represents change over one transition
+period; in this example one transition is a fixed unit of time
+of one day.
+
+------ EXAMPLE 10.1.1 ------
+
+A city is served by two cable TV companies, BestTV and
+CableCast.
+
+- Due to their aggressive sales tactics, each year 40% of
+BestTV customers switch to CableCast; the other 60% of BestTV
+customers stay with BestTV.
+- On the other hand, 30% of the CableCast customers switch to
+Best TV. (The remaining 70% stay with CableCast.)
+
+The two states in this example are BestTV and CableCast.
+Express the information above as a transition matrix which
+displays the probabilities of going from one state into another
+state.
+
+Solution
+
+The transition matrix is, with rows and columns in the order
+BestTV, CableCast: row BestTV: 0.60, 0.40. Row CableCast: 0.30,
+0.70.
+
+As previously noted, the reader should observe that a
+transition matrix is always a square matrix because all
+possible states must have both rows and columns. All entries in
+a transition matrix are non-negative as they represent
+probabilities. And, since all possible outcomes are considered
+in the Markov process, the sum of the row entries is always 1.
+
+Print page 330.
+
+With a larger transition matrix, the ideas in Example 10.1.1
+could be expanded to represent a market with more than 2 cable
+TV companies. The concepts of brand loyalty and switching
+between brands demonstrated in the cable TV example apply to
+many types of products, such as cell phone carriers, brands of
+regular purchases such as food or laundry detergent, brands of
+major purchases such as cars or appliances, airlines that
+travelers choose when booking flights, or hotel chains that
+travelers choose to stay in.
+
+The transition matrix shows the probabilities for transitions
+between states at two consecutive times. We need a way to
+represent the distribution among the states at a particular
+point in time. To do this we use a row matrix called a state
+vector. The state vector is a row matrix that has only one row;
+it has one column for each state. The entries show the
+distribution by state at a given point in time. All entries are
+between 0 and 1 inclusive, and the sum of the entries is 1.
+
+For the bike share example with 3 bike share stations, the
+state vector is a 1 by 3 matrix with 1 row and 3 columns.
+Suppose that when we start observing our bike share program,
+30% of the bikes are at station A, 45% of the bikes are at
+station B, and 25% are at station C. The initial state vector
+is V0 = [0.30, 0.45, 0.25]. The subscript 0 indicates that this
+is the initial distribution, before any transitions occur.
+
+If we want to determine the distribution after one transition,
+we'll need to find a new state vector that we'll call V1. The
+subscript 1 indicates this is the distribution after 1
+transition has occurred.
+
+We find V1 by multiplying V0 by the transition matrix T, as
+follows:
+
+V1 = V0 T = [0.30, 0.45, 0.25] times the matrix with rows
+[0.3, 0.5, 0.2], [0.1, 0.6, 0.3], [0.1, 0.1, 0.8]
+= [0.30(0.3) + 0.45(0.1) + 0.25(0.1), 0.30(0.5) + 0.45(0.6) +
+0.25(0.1), 0.30(0.2) + 0.45(0.3) + 0.25(0.8)]
+= [0.16, 0.445, 0.395].
+
+After 1 day (1 transition), 16% of the bikes are at station A,
+44.5% are at station B and 39.5% are at station C.
+
+We showed the step by step work for the matrix multiplication
+above. In the future we'll generally use technology, such as
+the matrix capabilities of our calculator, to perform any
+necessary matrix multiplications, rather than showing the step
+by step work.
+
+Suppose now that we want to know the distribution of bicycles
+at the stations after two days. We need to find V2, the state
+vector after two transitions. To find V2, we multiply the state
+vector after one transition V1 by the transition matrix T.
+
+V2 = V1 T = [0.16, 0.445, 0.395] times T = [0.132, 0.3865,
+0.4815].
+
+We note that V1 = V0 T, so V2 = V1 T = (V0 T) T = V0 T^2.
+
+This gives an equivalent method to calculate the distribution
+of bicycles on day 2:
+
+V2 = V0 T^2 = [0.30, 0.45, 0.25] times T^2, where T^2 has rows
+[0.16, 0.47, 0.37], [0.12, 0.44, 0.44], [0.12, 0.19, 0.69],
+giving V2 = [0.132, 0.3865, 0.4815].
+
+Print page 331.
+
+After 2 days (2 transitions), 13.2% of the bikes are at station
+A, 38.65% are at station B and 48.15% are at station C.
+
+We need to examine the following: What is the meaning of the
+entries in the matrix T^2?
+
+T^2 = T T = the matrix with rows [0.3, 0.5, 0.2], [0.1, 0.6,
+0.3], [0.1, 0.1, 0.8] times itself = the matrix with rows
+[0.16, 0.47, 0.37], [0.12, 0.44, 0.44], [0.12, 0.19, 0.69].
+
+The entries in T^2 tell us the probability of a bike being at a
+particular station after two transitions, given its initial
+station.
+
+- Entry t13 in row 1 column 3 tells us that a bike that is
+initially borrowed from station A has a probability of 0.37 of
+being in station C after two transitions.
+- Entry t32 in row 3 column 2 tells us that a bike that is
+initially borrowed from station C has a probability of 0.19 of
+being in station B after two transitions.
+
+Similarly, if we raise transition matrix T to the nth power,
+the entries in T^n tell us the probability of a bike being at a
+particular station after n transitions, given its initial
+station.
+
+And if we multiply the initial state vector V0 by T^n, the
+resulting row matrix Vn = V0 T^n is the distribution of
+bicycles after n transitions.
+
+------ EXAMPLE 10.1.2 ------
+
+Refer to Example 10.1.1 for the transition matrix for market
+shares for subscribers to two cable TV companies.
+
+a. Suppose that today 1/4 of customers subscribe to BestTV and
+3/4 of customers subscribe to CableCast. After 1 year, what
+percent subscribe to each company?
+b. Suppose instead that today 80% of customers subscribe to
+BestTV and 20% subscribe to CableCast. After 1 year, what
+percent subscribe to each company?
+
+Solution
+
+a. The initial distribution given by the initial state vector
+is a 1 by 2 matrix, V0 = [1/4, 3/4] = [0.25, 0.75], and the
+transition matrix is T with rows [0.60, 0.40], [0.30, 0.70].
+After 1 year, the distribution of customers is
+
+V1 = V0 T = [0.25, 0.75] times T = [0.375, 0.625].
+
+After 1 year, 37.5% of customers subscribe to BestTV and 62.5%
+to CableCast.
+
+b. The initial distribution is given by the initial state
+vector V0 = [0.8, 0.2]. Then
+
+V1 = V0 T = [0.8, 0.2] times T = [0.54, 0.46].
+
+In this case, after 1 year, 54% of customers subscribe to
+BestTV and 46% to CableCast.
+
+Note that the distribution after one transition depends on the
+initial distribution; the distributions in parts (a) and (b)
+are different because of the different initial state vectors.
+
+Print page 332.
+
+------ EXAMPLE 10.1.3 ------
+
+Professor Symons either walks to school, or he rides his
+bicycle. If he walks to school one day, then the next day, he
+will walk or cycle with equal probability. But if he bicycles
+one day, then the probability that he will walk the next day is
+1/4. Express this information in a transition matrix.
+
+Solution
+
+We obtain the following transition matrix by properly placing
+the row and column entries. Note that if, for example,
+Professor Symons bicycles one day, then the probability that he
+will walk the next day is 1/4, and therefore, the probability
+that he will bicycle the next day is 3/4.
+
+The transition matrix, rows and columns in the order Walk,
+Bicycle: row Walk: 1/2, 1/2. Row Bicycle: 1/4, 3/4.
+
+------ EXAMPLE 10.1.4 ------
+
+In Example 10.1.3, if it is assumed that the initial day is
+Monday, write a matrix that gives probabilities of a transition
+from Monday to Wednesday.
+
+Solution
+
+If today is Monday, then Wednesday is two days from now,
+representing two transitions. We need to find the square, T^2,
+of the original transition matrix T, using matrix
+multiplication.
+
+T has rows [1/2, 1/2], [1/4, 3/4].
+
+T^2 = T times T = the matrix with rows
+[1/4 + 1/8, 1/4 + 3/8], [1/8 + 3/16, 1/8 + 9/16]
+= the matrix with rows [3/8, 5/8], [5/16, 11/16].
+
+Recall that we do not obtain T^2 by squaring each entry in
+matrix T, but obtain T^2 by multiplying matrix T by itself
+using matrix multiplication.
+
+We represent the results in the following matrix: T^2, rows and
+columns in the order Walk, Bicycle: row Walk: 3/8, 5/8. Row
+Bicycle: 5/16, 11/16.
+
+We interpret the probabilities from the matrix T^2 as follows:
+
+Print page 333.
+
+- P(Walked Wednesday, given Walked Monday) = 3/8.
+- P(Bicycled Wednesday, given Walked Monday) = 5/8.
+- P(Walked Wednesday, given Bicycled Monday) = 5/16.
+- P(Bicycled Wednesday, given Bicycled Monday) = 11/16.
+
+------ EXAMPLE 10.1.5 ------
+
+The transition matrix for Example 10.1.3 is given below: rows
+and columns in the order Walk, Bicycle: row Walk: 1/2, 1/2. Row
+Bicycle: 1/4, 3/4.
+
+Write the transition matrix from
+
+a. Monday to Thursday
+b. Monday to Friday.
+
+Solution
+
+a. In writing a transition matrix from Monday to Thursday, we
+are moving from one state to another in three steps. That is,
+we need to compute T^3.
+
+T^3 = the matrix with rows [11/32, 21/32], [21/64, 43/64].
+
+b. To find the transition matrix from Monday to Friday, we are
+moving from one state to another in 4 steps. Therefore, we
+compute T^4.
+
+T^4 = the matrix with rows [43/128, 85/128], [85/256, 171/256].
+
+It is important that the student is able to interpret the above
+matrix correctly. For example, the entry 85/128 states that if
+Professor Symons walked to school on Monday, then there is
+85/128 probability that he will bicycle to school on Friday.
+
+There are certain Markov chains that tend to stabilize in the
+long run. We will examine these more deeply later in this
+chapter. The transition matrix we have used in the above
+example is just such a Markov chain. The next example deals
+with the long term trend or steady-state situation for that
+matrix.
+
+------ EXAMPLE 10.1.6 ------
+
+Suppose Professor Symons continues to walk and bicycle
+according to the transition matrix given in Example 10.1.3. In
+the long run, how often will he walk to school, and how often
+will he bicycle?
+
+Solution
+
+If we examine higher powers of the transition matrix T, we will
+find that it stabilizes.
+
+T^5 = the matrix with rows [0.333984, 0.666016], [0.333007,
+0.666992]. (The source prints the first row's second entry as
+"666015" with no decimal point; read as 0.666016 — see defect
+D10-2.) T^10 = the matrix with rows [0.33333397, 0.66666603],
+[0.33333301, 0.66666698]. (The source prints the second row's
+first entry as ".333333301", one digit longer than its
+companions; carried as printed — see defect D10-2.)
+
+And T^20 = the matrix with rows [1/3, 2/3], [1/3, 2/3], and
+T^n = the same matrix for n greater than 20.
+
+Print page 334.
+
+The matrix shows that in the long run, Professor Symons will
+walk to school 1/3 of the time and bicycle 2/3 of the time.
+
+When this happens, we say that the system is in steady-state or
+state of equilibrium. In this situation, all row vectors are
+equal. If the original matrix is an n by n matrix, we get n row
+vectors that are all the same. We call this vector a fixed
+probability vector or the equilibrium vector E. In the above
+problem, the fixed probability vector E is [1/3, 2/3].
+Furthermore, if the equilibrium vector E is multiplied by the
+original matrix T, the result is the equilibrium vector E. That
+is, E T = E, or [1/3, 2/3] times the matrix with rows [1/2,
+1/2], [1/4, 3/4] = [1/3, 2/3].
+
+Print page 335.
+
+SECTION 10.1 PROBLEM SET: INTRODUCTION TO MARKOV CHAINS
+
+1. Is the matrix given below a transition matrix for a Markov
+chain? Explain.
+a. The matrix with rows [0.2, 0.3, 0.5], [0.3, -0.2, 0.9],
+[0.3, 0.3, 0.5].
+b. The matrix with rows [0.3, 0.3, 0.4], [0.3, 0.4, 0.4],
+[0, 0, 0].
+
+2. A survey of American car buyers indicates that if a person
+buys a Ford, there is a 60% chance that their next purchase
+will be a Ford, while owners of a GM will buy a GM again with a
+probability of 0.80. The buying habits of these consumers are
+represented in the transition matrix below (rows and columns in
+the order Ford, GM: row Ford: 3/5, 2/5; row GM: 1/5, 4/5).
+Find the following probabilities:
+a. The probability that a present owner of a Ford will buy a GM
+as his next car.
+b. The probability that a present owner of a GM will buy a GM
+as his next car.
+c. The probability that a present owner of a Ford will buy a GM
+as his third car.
+d. The probability that a present owner of a GM will buy a GM
+as his fourth car.
+
+3. Professor Hay has breakfast at Hogee's every morning. He
+either orders an Egg Scramble, or a Tofu Scramble. He never
+orders Eggs on two consecutive days, but if he does order Tofu
+one day, then the next day he can order Tofu or Eggs with equal
+probability.
+a. Write a transition matrix for this problem.
+b. If Professor Hay has Tofu on Monday, what is the probability
+he will have Tofu on Tuesday?
+c. If Professor Hay has Eggs on Monday, find the probability he
+will have Tofu on Wednesday.
+d. If Professor Hay has Eggs on Monday, what is the probability
+he will have Tofu on Thursday?
+
+4. A professional tennis player always hits cross-court or down
+the line. In order to give himself a tactical edge, he never
+hits down the line two consecutive times, but if he hits
+cross-court on one shot, on the next shot he can hit
+cross-court with 0.75 probability and down the line with 0.25
+probability.
+
+Print page 336.
+
+a. Write a transition matrix for this problem.
+b. If the player hit the first shot cross-court, what is the
+probability that he will hit the third shot down the line?
+
+5. The transition matrix for people voting for candidates from
+various political parties in an election year is given below.
+If a person votes for the candidate from one party in an
+election, that person may vote for the same party in the next
+election or may switch to vote for a candidate from another
+party in the next election. Democrats, Republicans, and
+Independents are denoted by the letters D, R, and I. (The
+matrix is printed as an image in the source; read from the
+printed page, folio 336, and recorded: rows and columns in the
+order D, R, I — row D: 0.6, 0.3, 0.1; row R: 0.3, 0.6, 0.1; row
+I: 0.2, 0.2, 0.6.)
+Assume there is an election every year so that the transition
+period is 1 year.
+a. Find the probability that a person who votes Democratic in
+the current election will vote Republican in the next election.
+b. Find the probability that a person who votes Democratic in
+the current election will vote Republican in the election two
+years from now.
+c. Find the probability that a person who votes Republican in
+the current election will vote Independent in the election two
+years from now.
+d. Find the probability that a person who votes Democratic in
+the current election will vote Independent in the election
+three years from now.
+
+Print page 337.
+
+SECTION 10.2 — APPLICATIONS OF MARKOV CHAINS
+
+Learning Objectives
+
+In this section you will examine some ways in which Markov
+Chains models are used in business, finance, public health and
+other fields of application. (The section's objectives heading
+carries no list in the source; the sentence above is the
+section's own statement of its purpose.)
+
+In the previous section, we examined several applications of
+Markov chains. Before we proceed further in our investigations
+of the mathematics of Markov chains in the next sections, we
+take the time in this section to examine how Markov chains are
+used in real world applications.
+
+In our bike share program example, we modeled the distribution
+of the locations of bicycles at bike share stations using a
+Markov chain. Markov chains have been proposed to model
+locations of cars distributed among multiple car rental
+locations for a car rental company, and locations of cars in
+car share programs. Markov chains models analyze package
+delivery schedules when packages are transported between several
+intermediate transport and storage locations on their way to
+their final destination. In these situations, Markov chains are
+often one part of larger mathematical models using a combination
+of other techniques, such as optimization to maximize profit or
+revenue or minimize cost using linear programming.
+
+In our cable TV example, we modeled market share in a simple
+example of two cable TV providers. Markov chains can be
+similarly used in market research studies for many types of
+products and services, to model brand loyalty and brand
+transitions as we did in the cable TV model. In the field of
+finance, Markov chains can model investment return and risk for
+various types of investments.
+
+Markov chains can model the probabilities of claims for
+insurance, such as life insurance and disability insurance, and
+for pensions and annuities. For example, for disability
+insurance, a much simplified model might include states of
+healthy, temporarily disabled, permanently disabled, recovered,
+and deceased; additional refinements could distinguish between
+disabled policyholders still in the waiting period before
+collecting benefits and claims actively collecting benefits.
+
+Markov chains have been used in the fields of public health and
+medicine. Markov chains models of HIV and AIDS include states
+to model HIV transmission, progression to AIDS, and survival
+(living with HIV or AIDS) versus death due to AIDS. Comparing
+Markov chain models of HIV transmission and AIDS progression
+for various risk groups and ethnic groups can guide public
+health organizations in developing strategies for reducing risk
+and managing care for these various groups of people. In
+general, modeling transmission of various infectious diseases
+with Markov chains can help in determination of appropriate
+public health responses to monitor and slow or halt the
+transmission of these diseases and to determine the most
+efficient ways to approach treating the disease.
+
+Markov chains have many health applications besides modeling
+spread and progression of infectious diseases. When analyzing
+infertility treatments, Markov chains can model the probability
+of successful pregnancy as a result of a sequence of
+infertility treatments. Another medical application is analysis
+of medical risk, such as the role of risk in patient condition
+following surgery; the Markov chain model quantifies the
+probabilities of patients progressing between various states of
+health.
+
+Markov chains are used in ranking of websites in web searches.
+Markov chains model the probabilities of linking to a list of
+sites from other sites on that list; a link represents a
+transition. The Markov chain is analyzed to determine if there
+is a steady state distribution, or equilibrium, after many
+transitions. Once equilibrium is identified, the pages with the
+probabilities in the equilibrium distribution determine the
+ranking of the webpages. This is a very simplified description
+of how Google uses Markov chains and matrices to determine
+"Page rankings" as part of their search algorithms.
+
+Of course, a real world use of such a model by Google would
+involve immense matrices with thousands of rows and columns.
+The size of such matrices requires some modifications and use
+of more sophisticated techniques than we study for Markov
+chains in this course. However the methods we study form the
+underlying basis for this concept. It is interesting to note
+that the term Page ranking does not refer to the fact that
+webpages are ranked, but instead is named after Google founder
+Larry Page, who was instrumental in developing this application
+of Markov chains in the area of web page search and rankings.
+
+Print page 338.
+
+Markov chains are also used in quality analysis of cell phone
+and other communications transmissions. Transition matrices
+model the probabilities of certain types of signals being
+transmitted in sequence. Certain sequences of signals are more
+common and expected, having higher probabilities; on the other
+hand, other sequences of signals are rare and have low
+probabilities of occurrence. If certain sequences of signals
+that are unlikely to occur actually do occur, that might be an
+indication of errors in transmissions; Markov chains help
+identify the sequences that represent likely transmission
+errors.
+
+Print page 339.
+
+SECTION 10.2 PROBLEM SET: APPLICATIONS OF MARKOV CHAINS
+
+Questions 1-2 refer to the following:
+
+Reference: Bart Sinclair, Machine Repair Model. OpenStax CNX.
+Jun 9, 2005, Creative Commons Attribution License 1.0. Download
+for free at http://cnx.org/contents/56f1bed0-bd34-4c28-a2ec-4a3f9ded8e18@3.
+This material has been modified by Roberta Bloom, as permitted
+under that license.
+
+A Markov chain can be used to model the status of equipment,
+such as a machine used in a manufacturing process. Suppose that
+the possible states for the machine are
+
+Idle and awaiting work (I); Working on a job/task (W); Broken
+(B); In Repair (R).
+
+The machine is monitored at regular intervals to determine its
+status; for ease of interpretation in this problem, we assume
+the status is monitored every hour. The transition matrix is
+shown below. (Printed as an image in the source; read from the
+printed page, folio 339, and recorded: rows and columns in the
+order I, W, B, R — row I: 0.05, 0.93, 0.02, 0; row W: 0.10,
+0.86, 0.04, 0; row B: 0, 0, 0.80, 0.20; row R: 0.5, 0.1, 0,
+0.4.)
+
+1. Use the transition matrix to identify the following
+probabilities concerning the state of the machine one hour from
+now.
+a. Find the probability that the machine is working on a job
+one hour from now if the machine is idle now.
+b. Find the probability that the machine is idle one hour from
+now if the machine is working on a job now.
+c. Find the probability that the machine is working on a job
+one hour from now if the machine is being repaired now.
+d. Find the probability that the machine is being repaired in
+one hour if it is broken now.
+
+2. Perform the appropriate calculations using the transition
+matrix to find the following probabilities concerning the state
+of the machine three hours from now.
+a. Find the probability that the machine is working on a job
+three hours from now if the machine is idle now.
+b. Find the probability that the machine is idle three hours
+from now if the machine is working on a job now.
+c. Find the probability that the machine is working on a job
+three hours from now if the machine is being repaired now.
+d. Find the probability that the machine is being repaired in
+three hours if it is broken now.
+
+Questions 3-4 refer to the following description of how a
+Markov chain might be used to "train" a computer to generate
+music.
+
+Teaching a computer music theory so that it can create music
+would be an extremely tedious task. You would have to teach
+chord structure, different musical styles, and so on. What if
+you could give the program examples of pieces you considered to
+be music and ask it, "write something like that for me." This
+is essentially how our Markov chain would work. The principle
+behind Markov chains in music is to generate a probability
+table to determine what note should come next. By feeding the
+program an example piece of music, the program can analyze the
+piece and create a probability table to determine which notes
+are more likely follow a given note. With the probability
+transition matrix one can generate random notes that still has
+some musical structure to it. By constructing a similar matrix
+for beats or note durations, one can complete a Markov chain
+
+Print page 340.
+
+model for music generation.
+
+Source: copyright Dec 18, 2008 Frank Chen. Textbook content
+produced by Frank Chen is licensed under a Creative Commons
+Attribution License 2.0 license. Download for free at
+http://cnx.org/contents/62219fba-96df-418a-b9aa-14fddd7c30fa@2.
+Modified by Roberta Bloom, as permitted under this license.
+
+The transition matrix below provides an example. The states are
+the notes A, A-sharp, B, C, D, E, F, G, G-sharp. The matrix
+shows the probability of the next note (column state), given
+the current note (row state).
+
+To generate computer created music, a computer program would
+randomly select the next note based on the previous note and
+the probabilities given in the transition matrix.
+
+(The music transition matrix is printed as an image in the
+source; read from the printed page, folio 340, and recorded:
+rows and columns in the order A, A-sharp, B, C, D, E, F, G,
+G-sharp —
+row A: 0.2, 0, 0.1, 0, 0.1, 0.1, 0, 0.3, 0.2.
+Row A-sharp: 1, 0, 0, 0, 0, 0, 0, 0, 0.
+Row B: 0.5, 0, 0.1, 0.3, 0, 0.1, 0, 0, 0.
+Row C: 0, 0, 0.4, 0.2, 0.4, 0, 0, 0, 0.
+Row D: 0, 0, 0, 0.25, 0.25, 0.5, 0, 0, 0.
+Row E: 0.2, 0.1, 0, 0.1, 0, 0.2, 0.2, 0.1, 0.1.
+Row F: 0, 0, 0.2, 0, 0, 0.2, 0, 0.6, 0.
+Row G: 0.2, 0, 0.2, 0.4, 0, 0, 0, 0.2, 0.
+Row G-sharp: 0, 0, 0.75, 0, 0, 0.25, 0, 0, 0.)
+
+3. Find the probability for the next note, given the current
+note.
+a. P(next note is A, given current note is G) = ______
+b. P(next note is G, given current note is A) = ______
+c. P(next note is C, given current note is F) = ______
+d. P(next note is E, given current note is D) = ______
+
+4a. If the current note is A-sharp, what does the transition
+matrix tell us about the next note?
+4b. If the next note is F, what do we know about the current
+note?
+
+Question 5 refers to the following:
+
+Markov chains play an important role in online search.
+
+"PageRank is an algorithm used by Google Search to rank
+websites in their search engine results. PageRank was named
+after Larry Page, one of the founders of Google. PageRank is a
+way of measuring the importance of website pages." Source:
+https://en.wikipedia.org/wiki/PageRank under the Creative
+Commons Attribution-ShareAlike License.
+
+The theory behind PageRank is that pages that are linked to
+more often are more important and useful; identifying those
+that are linked to more often about a topic helps identify the
+pages that should be presented as most pertinent in a search.
+
+In real world search, there are thousands or millions of pages
+linking together, resulting in huge transition matrices.
+Because of the size and other properties of these matrices, the
+mathematics behind PageRank is more sophisticated than the
+small example we examine here with only four websites. However
+our example is adequate to convey the main concept of PageRank
+and its use in search algorithms.
+
+Print page 341.
+
+It should be noted that real world search algorithms, PageRank
+or similar Markov chain ranking schemes, are only one of a
+variety of methods used.
+
+Suppose we have 4 webpages that contain links to each other. We
+call the pages A, B, C, D.
+
+- From page A, 30% of people link to page B, 50% link to page
+C, and 20% link to page D.
+- From page B, 50% of people link to page A and 50% link to
+page D.
+- From page C, 10% of people link to page B, 70% link to page
+C, and 20% link to page D.
+- From page D, 20% of people link to page A, 40% link to page
+B, 10% link to page C, and 30% link to page D.
+
+(In this example, when a page links to itself, it means that a
+person viewing the page stays at that page and does not link to
+another page.)
+
+a. Write the transition matrix T.
+b. Find the probability that a person viewing page C will link
+to page D next.
+c. Find the probability that a person viewing page C will view
+page D after two links.
+d. Find the probability that a person viewing page C will view
+page D after three links.
+e. Find the probability that a person viewing page C will stay
+at page C and not link to any other page next.
+f. Find the probability that a person viewing page C will view
+page A next.
+
+Print page 342.
+
+SECTION 10.3 — REGULAR MARKOV CHAINS
+
+Learning Objectives
+
+In this section, you will learn to:
+
+1. Identify Regular Markov Chains, which have an equilibrium or
+steady state in the long run.
+2. Find the long term equilibrium for a Regular Markov Chain.
+
+At the end of Section 10.1, we examined the transition matrix T
+for Professor Symons walking and biking to work. As we
+calculated higher and higher powers of T, the matrix started to
+stabilize, and finally it reached its steady-state or state of
+equilibrium. When that happened, all the row vectors became the
+same, and we called one such row vector a fixed probability
+vector or an equilibrium vector E. Furthermore, we discovered
+that E T = E.
+
+In this section, we wish to answer the following four questions.
+
+1. Does every Markov chain reach a state of equilibrium? Is
+there a way to determine if a Markov chain reaches a state of
+equilibrium?
+2. Does the product of an equilibrium vector and its transition
+matrix always equal the equilibrium vector? That is, does
+E T = E?
+3. Can the equilibrium vector E be found without raising the
+matrix to higher powers?
+4. Does the long term market share distribution for a Markov
+chain depend on the initial market share?
+
+------ EXERCISE 10.3.1 (in-text) ------
+
+Does every Markov chain reach the state of equilibrium?
+
+Answer
+
+No. Some Markov chains reach a state of equilibrium but some do
+not. Some Markov chains' transitions do not settle down to a
+fixed or equilibrium pattern. Therefore we'd like to have a way
+to identify Markov chains that do reach a state of equilibrium.
+
+One type of Markov chains that do reach a state of equilibrium
+are called regular Markov chains. A Markov chain is said to be
+a regular Markov chain if some power of its transition matrix T
+has only positive entries.
+
+To determine if a Markov chain is regular, we examine its
+transition matrix T and powers T^n of the transition matrix. If
+we find any power n for which T^n has only positive entries (no
+zero entries), then we know the Markov chain is regular and is
+guaranteed to reach a state of equilibrium in the long run.
+
+Fortunately, we don't have to examine too many powers of the
+transition matrix T to determine if a Markov chain is regular;
+we use technology, calculators or computers, to do the
+calculations. There is a theorem that says that if an n by n
+transition matrix represents n states, then we need only
+examine powers T^m up to m = (n-1)^2 + 1. If some power of the
+transition matrix T^m is going to have only positive entries,
+then that will occur for some power m at most (n-1)^2 + 1.
+
+For example, if T is a 3 by 3 transition matrix, then m =
+(n-1)^2 + 1 = (3-1)^2 + 1 = 5.
+
+- If we examine T, T^2, T^3, T^4 and T^5, and find that any of
+those matrices has only positive entries, then we know T is
+regular.
+- If however, T, T^2, T^3, T^4 and T^5 all have at least one
+zero entry and none of them have all positive entries, then we
+can stop checking. All higher powers of T will also have at
+least one zero entry, and T will not be regular.
+
+------ EXAMPLE 10.3.1 ------
+
+Determine whether the following Markov chains are regular.
+
+a. A = the matrix with rows [0, 1], [0.4, 0.6].
+b. B = the matrix with rows [1, 0], [0.3, 0.7]. (The source's
+extract prints B's second row as "3, 7"; the printed page reads
+0.3, 0.7, as its own B^2 computation confirms — see defect
+D10-3.)
+
+Solution
+
+a. The transition matrix A does not have all positive entries.
+But it is a regular Markov chain because
+
+A^2 = the matrix with rows [0.40, 0.60], [0.24, 0.76]
+
+has only positive entries.
+
+b. The matrix B is not a regular Markov chain because every
+power of B has an entry 0 in the first row, second column
+position.
+
+B = the matrix with rows [1, 0], [0.3, 0.7], and B^2 = B times
+B = the matrix with rows [1, 0], [0.51, 0.49].
+
+Print page 343.
+
+Since B is a 2 by 2 matrix, m = (2-1)^2 + 1 = 2. We've examined
+B and B^2, and discovered that neither has all positive
+entries. We don't need to examine any higher powers of B; B is
+not a regular Markov chain.
+
+In fact, we can show that all 2 by 2 matrices that have a zero
+in the first row, second column position are not regular.
+Consider the following matrix M.
+
+M = the matrix with rows [a, 0], [b, c]. M^2 = M times M = the
+matrix with rows [a times a + 0 times b, a times 0 + 0 times
+c], [b times a + c times b, b times 0 + c times c].
+
+Observe that the first row, second column entry, a times 0 + 0
+times c, will always be zero, regardless of what power we raise
+the matrix to.
+
+------ EXERCISE 10.3.2 (in-text) ------
+
+Does the product of an equilibrium vector and its transition
+matrix always equal the equilibrium vector? That is, does
+E T = E?
+
+Answer
+
+At this point, the reader may have already guessed that the
+answer is yes if the transition matrix is a regular Markov
+chain. We try to illustrate with the following example from
+Section 10.1.
+
+A city is served by two cable TV companies, BestTV and
+CableCast. Due to their aggressive sales tactics, each year 40%
+of BestTV customers switch to CableCast; the other 60% of
+BestTV customers stay with BestTV. On the other hand, 30% of
+the CableCast customers switch to BestTV and 70% of CableCast
+customers stay with CableCast. (The source extract prints "Best
+RV" for BestTV once; the printed page reads BestTV — see defect
+D10-3.)
+
+The transition matrix is given below: rows and columns in the
+order BestTV, CableCast: row BestTV: 0.60, 0.40. Row CableCast:
+0.30, 0.70.
+
+If the initial market share for BestTV is 20% and for CableCast
+is 80%, we'd like to know the long term market share for each
+company.
+
+Let matrix T denote the transition matrix for this Markov
+chain, and V0 denote the matrix that represents the initial
+market share. Then V0 = [0.20, 0.80] and T = the matrix with
+rows [0.60, 0.40], [0.30, 0.70].
+
+Since each year people switch according to the transition
+matrix T, after one year the distribution for each company is
+as follows:
+
+V1 = V0 T = [0.20, 0.80] times T = [0.36, 0.64].
+
+After two years, the market share for each company is
+
+V2 = V1 T = [0.36, 0.64] times T = [0.408, 0.592].
+
+After three years the distribution is
+
+V3 = V2 T = [0.408, 0.592] times T = [0.4224, 0.5776].
+
+After 20 years the market shares are given by V20 = V0 T^20 =
+[3/7, 4/7].
+
+After 21 years, V21 = V0 T^21 = [3/7, 4/7]; market shares are
+stable and did not change.
+
+The market share after 20 years has stabilized to [3/7, 4/7].
+This means that
+
+[3/7, 4/7] times the matrix with rows [0.60, 0.40], [0.30,
+0.70] = [3/7, 4/7].
+
+Once the market share reaches an equilibrium state, it stays
+the same, that is, E T = E.
+
+This helps us answer the next question.
+
+Print page 344.
+
+------ EXAMPLE 10.3.2 (print-only — carried from the printed
+page, folio 344; see D10-1) ------
+
+Three companies, A, B, and C, compete against each other. The
+transition matrix T for people switching each month among them
+is given by the following transition matrix: rows and columns
+in the order Company A, Company B, Company C — row A: 0.1, 0.3,
+0.6; row B: 0.6, 0.2, 0.2; row C: 0.1, 0.3, 0.6.
+
+If the initial market share for the companies A, B, and C is
+[0.25, 0.35, 0.40], what is the long term distribution?
+
+Solution
+
+Since the long term market share does not depend on the initial
+market share, we can simply raise the transition matrix to a
+large power and get the distribution.
+
+T^20 has every row [13/55, 3/11, 27/55]. (The source prints the
+result as "T^20 = [13/55, 3/11, 27/55]", a single row; the
+equilibrium vector is meant — verified by exact recomputation
+for this edition: [13/55, 3/11, 27/55] times T = itself.)
+
+In the long term, Company A has 13/55 (about 23.64%) of the
+market share, Company B has 3/11 (about 27.27%) of the market
+share, and Company C has 27/55 (about 49.09%) of the market
+share.
+
+We summarize as follows:
+
+REGULAR MARKOV CHAINS (summary box)
+
+A Markov chain is said to be a Regular Markov chain if some
+power of it has only positive entries.
+
+Let T be a transition matrix for a regular Markov chain.
+
+1. As we take higher powers of T, T^n, as n becomes large,
+approaches a state of equilibrium.
+2. If V0 is any distribution vector, and E an equilibrium
+vector, then V0 T^n = E. (So printed; the limit as n grows is
+meant.)
+3. Each row of the equilibrium matrix T^n is a unique
+equilibrium vector E such that E T = E.
+4. The equilibrium distribution vector E can be found by
+letting E T = E.
+
+(Placement note: in the print, Example 10.3.2 and the summary
+box stand on page 344, before the in-text Exercises 10.3.3 and
+10.3.4 (pages 345-346); this edition keeps that order. Print
+page 345 opens with the closing bullets of Exercise 10.3.1's
+answer, which this edition carries at that answer in the web
+source's order; the marker for 345 therefore stands at the
+nearest following content break, before Exercise 10.3.3. Both
+points are recorded in the chapter's marker record.)
+
+Print page 345.
+
+------ EXERCISE 10.3.3 (in-text; print-only — carried from the
+printed page, folio 345; see D10-1) ------
+
+Can the equilibrium vector E be found without raising the
+matrix to higher powers?
+
+Answer
+
+The answer to the second question provides us with a way to
+find the equilibrium vector E. The answer lies in the fact that
+E T = E. Since we have the matrix T, we can determine E from
+the statement E T = E.
+
+Suppose E = [e, 1 - e], then E T = E gives us
+
+[e, 1 - e] times the matrix with rows [0.60, 0.40], [0.30,
+0.70] = [e, 1 - e],
+that is, [0.60 e + 0.30(1 - e), 0.40 e + 0.70(1 - e)] = [e,
+1 - e],
+that is, [0.30 e + 0.30, -0.30 e + 0.70] = [e, 1 - e].
+
+From the first entry: 0.30 e + 0.30 = e, giving e = 3/7.
+
+Therefore, E = [3/7, 4/7].
+
+------ EXERCISE 10.3.4 (in-text; print-only — carried from the
+printed pages, folios 345-346; see D10-1) ------
+
+Does the long term market share distribution for a Markov chain
+depend on the initial market share?
+
+Answer
+
+We will show that the final market share distribution for a
+Markov chain does not depend upon the initial market share. In
+fact, one does not even need to know the initial market share
+distribution to find the long term distribution. Furthermore,
+the final market share distribution can be found by simply
+raising the transition matrix to higher powers.
+
+Consider the initial market share V0 = [0.20, 0.80], and the
+transition matrix T = the matrix with rows [0.60, 0.40], [0.30,
+0.70] for BestTV and CableCast in the above example.
+
+Recall we found T^n, for very large n, to be the matrix with
+both rows [3/7, 4/7].
+
+Using our calculators, we can easily verify that for
+sufficiently large n (we used n = 30),
+
+Print page 346.
+
+V0 T^n = [0.20, 0.80] times the matrix with both rows [3/7,
+4/7] = [3/7, 4/7].
+
+No matter what the initial market share, the product is [3/7,
+4/7]. If instead the initial share is W0 = [0.10, 0.90], then
+for sufficiently large n,
+
+W0 T^n = [0.10, 0.90] times the matrix with both rows [3/7,
+4/7] = [3/7, 4/7].
+
+For any distribution A = [a, 1 - a], for example,
+
+[a, 1 - a] times the matrix with both rows [3/7, 4/7]
+= [3/7 (a) + 3/7 (1 - a), 4/7 (a) + 4/7 (1 - a)]
+= [3/7, 4/7].
+
+It makes sense; the entry 3/7 (a) + 3/7 (1 - a), for example,
+will always equal 3/7.
+
+Print page 347.
+
+SECTION 10.3 PROBLEM SET: REGULAR MARKOV CHAINS
+
+1. Determine whether the following matrices are regular Markov
+chains.
+a. The matrix with rows [1, 0], [0.5, 0.5].
+b. The matrix with rows [0.6, 0.4], [0, 1].
+c. The matrix with rows [0.6, 0, 0.4], [0.2, 0.4, 0.4],
+[0, 0, 0].
+d. The matrix with rows [0.2, 0.4, 0.4], [0.6, 0.4, 0],
+[0.3, 0.2, 0.5].
+
+2. Company I and Company II compete against each other, and
+the transition matrix for people switching from Company I to
+Company II is given below. (Printed as an image in the source;
+read from the printed page, folio 347, and recorded: rows and
+columns in the order Company I, Company II — row I: 0.3, 0.7;
+row II: 0.8, 0.2.)
+a. If the initial market share is 40% for Company I and 60% for
+Company II, what will the market share be after 3 transitions?
+b. If this trend continues, what is the long range expectation
+for the market?
+
+3. Suppose the transition matrix for a tennis player is as
+follows, where C denotes the cross-court shots and D denotes
+down-the-line shots. (Printed as an image in the source; read
+from the printed page, folio 347, and recorded: rows and
+columns in the order C, D — row C: 0.9, 0.1; row D: 0.7, 0.3.)
+a. If the player hit the first shot cross-court, what is the
+probability he will hit the fourth shot cross-court?
+b. Determine the long term shot distribution.
+
+4. Professor Hay never orders eggs two days in a row, but if he
+orders tofu one day, then there is an equal probability that he
+will order tofu or eggs the next day.
+Find the following:
+
+Print page 348.
+
+a. If Professor Hay had eggs on Monday, what is the probability
+that he will have tofu on Friday?
+b. Find the long term distribution for breakfast choices for
+Professor Hay.
+
+5. In a bikeshare program with 3 bike stations, A, B, and C,
+people can borrow a bicycle at one station and return it to the
+same station or either of the other two stations. The
+transition matrix is: (printed as an image in the source; read
+from the printed page, folio 348, and recorded: rows and
+columns in the order A, B, C — row A: 0.3, 0.5, 0.2; row B:
+0.1, 0.6, 0.3; row C: 0.1, 0.1, 0.8 — the Section 10.1 bike
+matrix).
+Find the following:
+a. If a bicycle is initially at station A, what is the
+probability it will be at station C after 5 days?
+b. If the initial distribution of bicycles is 50% at station A,
+20% at station B, and 30% at station C, what will be the
+distribution after 2 days? After 5 days?
+c. What will be the eventual long term distribution of bicycles
+at the stations?
+d. If initially the distribution of bicycles at the stations
+was evenly distributed with one third of the bicycles at each
+station, will the eventual long term distribution be different
+than if the initial distribution is as given in part (c)? (So
+printed; the comparison intended is with the initial
+distribution in part (b).)
+
+6. Suppose that a country has 3 political parties: the
+Conservative (C), Liberal (L), and National (N) parties. If a
+person votes for the candidate from one party in an election,
+that person may decide to vote for the same party in the next
+election or may switch to vote for a candidate from another
+party in the next election. The transition matrix is: (printed
+as an image in the source; read from the printed page, folio
+348, and recorded: rows and columns in the order C, L, N — row
+C: 0.5, 0.4, 0.1; row L: 0.3, 0.4, 0.3; row N: 0.2, 0.2, 0.6).
+Assume there is an election every year, so the transition time
+is one year. Find the following.
+a. If a person voted for the Liberal party in this election,
+find the probability that the person votes for the National
+party in the next election.
+b. If a person voted for the National party in this election,
+find the probability that the person votes for the Conservative
+party in the election two years from now.
+c. If in this election Conservatives received 25% of the votes,
+Liberals 30% of the votes, and Nationals the remaining 45% of
+the votes, what is the predicted distribution for the next
+election?
+d. Assuming the current distribution from part (c), what will
+the distribution be in the election two years from now?
+
+Print page 349.
+
+e. Assuming the current distribution from part (c), what will
+the distribution be in the election three years from now?
+f. Determine the long term distribution.
+
+7. Question 7 refers to the following:
+
+Markov chains play an important role in online search.
+
+"PageRank is an algorithm used by Google Search to rank
+websites in their search engine results. PageRank was named
+after Larry Page, one of the founders of Google. PageRank is a
+way of measuring the importance of website pages." Source:
+https://en.wikipedia.org/wiki/PageRank under the Creative
+Commons Attribution-ShareAlike License.
+
+The theory behind PageRank is that pages that are linked to
+more often are more important and useful; identifying those
+that are linked to more often about a topic helps identify the
+pages that should be presented as most pertinent in a search.
+
+In real world search, there are thousands or millions of pages
+linking together, resulting in huge transition matrices.
+Because of the size and other properties of these matrices, the
+mathematics behind PageRank is more sophisticated than the
+small example we examine here with only four websites. However
+our example is adequate to convey the main concept of PageRank
+and its use in search algorithms.
+
+It should be noted that real world search algorithms, PageRank
+or similar Markov chain ranking schemes, are only one of a
+variety of methods used.
+
+Suppose we have 4 webpages that contain links to each other. We
+call the pages A, B, C, D.
+
+- From page A, 30% of people link to page B, 50% link to page
+C, and 20% link to page D.
+- From page B, 50% of people link to page A and 50% link to
+page D.
+- From page C, 10% of people link to page B, 70% link to page
+C, and 20% link to page D.
+- From page D, 20% of people link to page A, 40% link to page
+B, 10% link to page C, and 30% link to page D.
+
+(In this example, when a page links to itself, it means that a
+person viewing the page stays at that page and does not link to
+another page.)
+
+a. Write the transition matrix.
+b. T is a 4 by 4 matrix, with n = 4 states. Use the formula m =
+(n-1)^2 + 1 to find the highest power m that we need to check
+to determine if T is a regular Markov chain.
+c. Is this a regular Markov chain? Explain how you determined
+that.
+d. Find the equilibrium vector and write a sentence summarizing
+the long term distribution of visits to these sites based on
+this model.
+e. In the equilibrium vector, the state with the highest
+probability has the highest "Page-rank" and as the probabilities
+decrease, the ranking decreases. Indicate the order of the
+ranking, from highest Page rank to lowest Page rank, of these 4
+pages.
+
+Print page 350.
+
+SECTION 10.4 — ABSORBING MARKOV CHAINS
+
+Learning Objectives
+
+In this section, you will learn to:
+
+1. Identify absorbing states and absorbing Markov chains.
+2. Solve and interpret absorbing Markov chains.
+
+In this section, we will study a type of Markov chain in which
+when a certain state is reached, it is impossible to leave that
+state. Such states are called absorbing states, and a Markov
+Chain that has at least one such state is called an Absorbing
+Markov chain.
+
+Suppose you have the following transition matrix. (Printed as
+an image in the source; read from the printed page, folio 350,
+and recorded: rows and columns in the order S1, S2, S3 — row
+S1: 0.1, 0.3, 0.6; row S2: 0, 1, 0; row S3: 0.3, 0.2, 0.5.)
+
+The state S2 is an absorbing state, because the probability of
+moving from state S2 to state S2 is 1. Which is another way of
+saying that if you are in state S2, you will remain in state
+S2.
+
+In fact, this is the way to identify an absorbing state. If the
+probability in row i and column i, p_ii, is 1, then state Si is
+an absorbing state.
+
+------ EXAMPLE 10.4.1 ------
+
+Consider transition matrices A, B, C for Markov chains shown
+below. Which of the following Markov chains have an absorbing
+state?
+
+A = the matrix with rows [0.3, 0.7, 0], [0, 1, 0], [0.2, 0.3,
+0.5].
+B = the matrix with rows [0, 1, 0], [0, 0, 1], [1, 0, 0].
+C = the matrix with rows [0.1, 0.3, 0.4, 0.2], [0, 0.2, 0.1,
+0.7], [0, 0, 1, 0], [0, 0, 0, 1].
+
+Solution
+
+Matrix A has S2 as an absorbing state. If we are in state S2,
+we can not leave it. From state S2, we can not transition to
+state S1 or S3; the probabilities are 0. The probability of
+transition from state S2 to state S2 is 1.
+
+Print page 351.
+
+Matrix B does not have any absorbing states. From state S1, we
+always transition to state S2. From state S2 we always
+transition to state S3. From state S3 we always transition to
+state S1. In this matrix, it is never possible to stay in the
+same state during a transition.
+
+Matrix C has two absorbing states, S3 and S4. From state S3,
+you can only remain in state S3, and never transition to any
+other states. Similarly from state S4, you can only remain in
+state S4, and never transition to any other states.
+
+We summarize how to identify absorbing states.
+
+Summary
+
+A state S is an absorbing state in a Markov chain in the
+transition matrix if
+
+- The row for state S has one 1 and all other entries are 0,
+AND
+- The entry that is 1 is on the main diagonal (row = column for
+that entry), indicating that we can never leave that state once
+it is entered.
+
+Next we define an absorbing Markov Chain.
+
+Absorbing Markov Chain
+
+A Markov chain is an absorbing Markov Chain if
+
+- It has at least one absorbing state, AND
+- From any non-absorbing state in the Markov chain, it is
+possible to eventually move to some absorbing state (in one or
+more transitions).
+
+Print page 352.
+
+------ EXAMPLE 10.4.2 ------
+
+Consider transition matrices C and D for Markov chains shown
+below. Which of the following Markov chains is an absorbing
+Markov Chain?
+
+C = the matrix with rows [0.1, 0.3, 0.4, 0.2], [0, 0.2, 0.1,
+0.7], [0, 0, 1, 0], [0, 0, 0, 1].
+D = the matrix with rows [1, 0, 0, 0, 0], [0, 1, 0, 0, 0],
+[0.2, 0.2, 0.2, 0.2, 0.2], [0, 0, 0, 0.3, 0.7], [0, 0, 0, 0.6,
+0.4].
+
+Solution
+
+C is an absorbing Markov Chain but D is not an absorbing Markov
+chain.
+
+Matrix C has two absorbing states, S3 and S4, and it is
+possible to get to state S3 and S4 from S1 and S2.
+
+Matrix D is not an absorbing Markov chain. It has two absorbing
+states, S1 and S2, but it is never possible to get to either of
+those absorbing states from either S4 or S5. If you are in
+state S4 or S5, you always remain transitioning between states
+S4 or S5 and can never get absorbed into either state S1 or S2.
+(The source extract prints "S5m" once; the printed page reads
+S5 — see defect D10-3.)
+
+In the remainder of this section, we'll examine absorbing
+Markov chains with two classic problems: the random drunkard's
+walk problem and the gambler's ruin problem. And finally we'll
+conclude with an absorbing Markov model applied to a real world
+situation.
+
+DRUNKARD'S RANDOM WALK
+
+In this example we briefly examine the basic ideas concerning
+absorbing Markov chains.
+
+------ EXAMPLE 10.4.3 ------
+
+A man walks along a three block portion of Main St. His house
+is at one end of the three block section. A bar is at the other
+end of the three block section. Each time he reaches a corner
+he randomly either goes forward one block or turns around and
+goes back one block. If he reaches home or the bar, he stays
+there. The four states are Home (H), Corner 1 (C1), Corner 2
+(C2) and Bar (B).
+
+Write the transition matrix and identify the absorbing states.
+Find the probabilities of ending up in each absorbing state
+depending on the initial state.
+
+Solution
+
+The transition matrix is written below: rows and columns in the
+order H, C1, C2, B — row H: 1, 0, 0, 0; row C1: 0.5, 0, 0.5, 0;
+row C2: 0, 0.5, 0, 0.5; row B: 0, 0, 0, 1. (Read from the
+printed page, folio 352.)
+
+Print page 353.
+
+Home and the Bar are absorbing states. If the man arrives home,
+he does not leave. If the man arrives at the bar, he does not
+leave. Since it is possible to reach home or the bar from each
+of the other two corners on his walk, this is an absorbing
+Markov chain.
+
+We can raise the transition matrix T to a high power, n. Once
+we find a power T^n that remains stable, it will tell us the
+probability of ending up in each absorbing state depending on
+the initial state.
+
+T^90 and T^91 are equal, both the matrix with rows, in the
+order H, C1, C2, B: row H: 1, 0, 0, 0; row C1: 2/3, 0, 0, 1/3;
+row C2: 1/3, 0, 0, 2/3; row B: 0, 0, 0, 1. (Read from the
+printed page, folio 353.) T^91 = T^90; the matrix does not
+change as we continue to examine higher powers. We see that in
+the long-run, the Markov chain must end up in an absorbing
+state. In the long run, the man must eventually end up at
+either his home or the bar.
+
+The second row tells us that if the man is at corner C1, then
+there is a 2/3 chance he will end up at home and a 1/3 chance
+he will end up at the bar.
+
+The third row tells us that if the man is at corner C2, then
+there is a 1/3 chance he will end up at home and a 2/3 chance
+he will end up at the bar.
+
+Once he reaches home or the bar, he never leaves that absorbing
+state.
+
+Note that while the matrix T^n for sufficiently large n has
+become stable and is not changing, it does not represent an
+equilibrium matrix. The rows are not all identical, as we found
+in the regular Markov chains that reached an equilibrium.
+
+We can write a smaller "solution matrix" by retaining only rows
+that relate to the non-absorbing states and retaining only the
+columns that relate to the absorbing states.
+
+Then the solution matrix will have rows C1 and C2, and columns
+H and B. The solution matrix is: row C1: 2/3, 1/3; row C2: 1/3,
+2/3.
+
+The first row of the solution matrix shows that if the man is
+at corner C1, then there is a 2/3 chance he will end up at home
+and a 1/3 chance he will end up at the bar.
+
+The second row of the solution matrix shows that if the man is
+at corner C2, then there is a 1/3 chance he will end up at home
+and a 2/3 chance he will end up at the bar.
+
+The solution matrix does not show that eventually there is 0
+probability of ending up in C1 or C2, or that if you start in
+an absorbing state H or B, you stay there. The smaller solution
+matrix assumes that we understand these outcomes and does not
+include that information.
+
+The next example is another classic example of an absorbing
+Markov chain. In the next example we examine more of the
+mathematical details behind the concept of the solution matrix.
+
+Print page 354.
+
+GAMBLER'S RUIN PROBLEM
+
+------ EXAMPLE 10.4.4 ------
+
+A gambler has $3,000, and she decides to gamble $1,000 at a
+time at a Black Jack table in a casino in Las Vegas. She has
+told herself that she will continue playing until she goes
+broke or has $5,000. Her probability of winning at Black Jack
+is 0.40. Write the transition matrix, identify the absorbing
+states, find the solution matrix, and determine the probability
+that the gambler will be financially ruined at a stage when she
+has $2,000.
+
+Solution
+
+The transition matrix is written below: rows and columns in the
+order 0, 1K, 2K, 3K, 4K, 5K — row 0: 1, 0, 0, 0, 0, 0; row 1K:
+0.60, 0, 0.40, 0, 0, 0; row 2K: 0, 0.60, 0, 0.40, 0, 0; row 3K:
+0, 0, 0.60, 0, 0.40, 0; row 4K: 0, 0, 0, 0.60, 0, 0.40; row 5K:
+0, 0, 0, 0, 0, 1. (Read from the printed page, folio 354.)
+Clearly the state 0 and state 5K are the absorbing states. This
+makes sense because as soon as the gambler reaches 0, she is
+financially ruined and the game is over. Similarly, if the
+gambler reaches $5,000, she has promised herself to quit and,
+again, the game is over. The reader should note that p_00 = 1,
+and p_55 = 1.
+
+Further observe that since the gambler bets only $1,000 at a
+time, she can raise or lower her money only by $1,000 at a
+time. In other words, if she has $2,000 now, after the next bet
+she can have $3,000 with a probability of 0.40 and $1,000 with
+a probability of 0.60.
+
+To determine the long term trend, we raise the matrix to higher
+powers until all the non-absorbing states are absorbed. This is
+called the solution matrix: in full form, the matrix with rows
+0: 1, 0, 0, 0, 0, 0; 1K: 195/211, 0, 0, 0, 0, 16/211; 2K:
+171/211, 0, 0, 0, 0, 40/211; 3K: 135/211, 0, 0, 0, 0, 76/211;
+4K: 81/211, 0, 0, 0, 0, 130/211; 5K: 0, 0, 0, 0, 0, 1. (Read
+from the printed page, folio 354.)
+
+The solution matrix is often written in the following form,
+where the non-absorbing states are written as rows on the side,
+and the absorbing states as columns on the top: columns 0 and
+5K — row 1K: 195/211, 16/211; row 2K: 171/211, 40/211; row 3K:
+135/211, 76/211; row 4K: 81/211, 130/211.
+
+Print page 355.
+
+The table lists the probabilities of getting absorbed in state
+0 or state 5K starting from any of the four non-absorbing
+states. For example, if at any instance the gambler has $3,000,
+then her probability of financial ruin is 135/211 and her
+probability reaching 5K is 76/211.
+
+So, answering the question asked: with $2,000, her probability
+of financial ruin is 171/211.
+
+------ EXAMPLE 10.4.5 ------
+
+Solve the Gambler's Ruin Problem of Example 10.4.4 without
+raising the matrix to higher powers, and determine the number
+of bets the gambler makes before the game is over.
+
+Solution
+
+In solving absorbing states, it is often convenient to
+rearrange the matrix so that the rows and columns corresponding
+to the absorbing states are listed first. This is called the
+Canonical form. The transition matrix of Example 10.4.4 (the
+source extract says "Example 1"; the gambler's ruin matrix of
+Example 10.4.4 is meant — see defect D10-3) in the canonical
+form is listed below: rows and columns in the order 0, 5K, 1K,
+2K, 3K, 4K — row 0: 1, 0, then 0, 0, 0, 0; row 5K: 0, 1, then
+0, 0, 0, 0; row 1K: 0.60, 0, then 0, 0.40, 0, 0; row 2K: 0, 0,
+then 0.60, 0, 0.40, 0; row 3K: 0, 0, then 0, 0.60, 0, 0.40; row
+4K: 0, 0.40, then 0, 0, 0.60, 0. (Read from the printed page,
+folio 355.)
+
+The canonical form divides the transition matrix into four
+sub-matrices as listed below: the top-left block, for absorbing
+states by absorbing states, is the identity matrix I_n; the
+top-right block is a matrix O of all zeros; the bottom-left
+block, non-absorbing by absorbing, is called A; the bottom-right
+block, non-absorbing by non-absorbing, is called B.
+
+The matrix F = (I_n - B)^{-1} is called the fundamental matrix
+for the absorbing Markov chain, where I_n is an identity matrix
+of the same size as B. The i, j-th entry of this matrix tells
+us the average number of times the process is in the
+non-absorbing state j before absorption if it started in the
+non-absorbing state i.
+
+The matrix F = (I_n - B)^{-1} for our problem is listed below:
+rows and columns in the order 1K, 2K, 3K, 4K — row 1K: 1.54,
+0.90, 0.47, 0.19; row 2K: 1.35, 2.25, 1.18, 0.47; row 3K: 1.07,
+1.78, 2.25, 0.90; row 4K: 0.64, 1.07, 1.35, 1.54. (As printed,
+to two decimal places, in the FA display below.)
+
+Print page 356.
+
+You can use your calculator, or a computer, to calculate matrix
+F.
+
+The Fundamental matrix F helps us determine the average number
+of games played before absorption.
+
+According to the matrix, the entry 1.78 in the row 3, column 2
+position says that the gambler will play the game 1.78 times
+before she goes from $3K to $2K. The entry 2.25 in row 3,
+column 3 says that if the gambler now has $3K, she will have
+$3K on the average 2.25 times before the game is over.
+
+We now address the question of how many bets will she have to
+make before she is absorbed, if the gambler begins with $3K?
+
+If we add the number of games the gambler plays in each
+non-absorbing state, we get the average number of games before
+absorption from that state. Therefore, if the gambler starts
+with $3K, the average number of Black Jack games she will play
+before absorption is
+
+1.07 + 1.78 + 2.25 + 0.90 = 6.0.
+
+That is, we expect the gambler will either have $5,000 or
+nothing on the 7th bet.
+
+Lastly, we find the solution matrix without raising the
+transition matrix to higher powers. The matrix F A gives us the
+solution matrix:
+
+F A = the matrix with rows [1.54, 0.90, 0.47, 0.19], [1.35,
+2.25, 1.18, 0.47], [1.07, 1.78, 2.25, 0.90], [0.64, 1.07, 1.35,
+1.54] times the matrix with rows [0.6, 0], [0, 0], [0, 0],
+[0, 0.4] = the matrix with rows [0.92, 0.08], [0.81, 0.19],
+[0.64, 0.36], [0.38, 0.62],
+
+which is the same as the matrix we obtained by raising the
+transition matrix to higher powers (the /211 solution matrix of
+Example 10.4.4, in decimal form).
+
+Print page 357.
+
+------ EXAMPLE 10.4.6 ------
+
+At a professional school, students need to take and pass an
+English writing/speech class in order to get their professional
+degree. Students must take the class during the first quarter
+that they enroll. If they do not pass the class they take it
+again in the second semester. If they fail twice, they are not
+permitted to retake it again, and so would be unable to earn
+their degree.
+
+Students can be in one of 4 states: passed the class (P),
+enrolled in the class for the first time (C), retaking the
+class (R) or failed twice and can not retake (F). Experience
+shows 70% of students taking the class for the first time pass
+and 80% of students taking the class for the second time pass.
+
+Write the transition matrix and identify the absorbing states.
+Find the probability of being absorbed eventually in each of
+the absorbing states.
+
+Solution
+
+The absorbing states are P (pass) and F (fail repeatedly and
+can not retake). The transition matrix T is shown below: rows
+and columns in the order P, C, R, F — row P: 1, 0, 0, 0; row C:
+0.7, 0, 0.3, 0; row R: 0.8, 0, 0, 0.2; row F: 0, 0, 0, 1. (Read
+from the printed page, folio 357.)
+
+If we raise the transition matrix T to a high power, we find
+that it remains stable and gives us the long-term probabilities
+of ending up in each of the absorbing states: T^30 = the matrix
+with rows P: 1, 0, 0, 0; C: 0.94, 0, 0, 0.06; R: 0.8, 0, 0,
+0.2; F: 0, 0, 0, 1. (Read from the printed page, folio 357.)
+
+Of students currently taking the class for the first time, 94%
+will eventually pass. 6% will eventually fail twice and be
+unable to earn their degree.
+
+Of students currently taking the class for the second time,
+80% will eventually pass. 20% will eventually fail twice and be
+unable to earn their degree.
+
+The solution matrix contains the same information in abbreviated
+form: rows C and R, columns P and F — row C: 0.94, 0.06; row R:
+0.80, 0.20.
+
+Note that in this particular problem, we don't need to raise T
+to a "very high" power. If we find T^2, we see that it is
+actually equal to T^n for higher powers n. T^n becomes stable
+after two transitions; this makes sense in this problem because
+after taking the class twice, the student must have passed or
+is not permitted to retake it any longer. Therefore the
+probabilities should not change any more after two transitions;
+by the end of two transitions, every student has reached an
+absorbing state.
+
+Print page 358.
+
+ABSORBING MARKOV CHAINS (section summary)
+
+- A Markov chain is an absorbing Markov chain if it has at
+least one absorbing state. A state i is an absorbing state if
+once the system reaches state i, it stays in that state; that
+is, p_ii = 1.
+- If a transition matrix T for an absorbing Markov chain is
+raised to higher powers, it reaches an absorbing state called
+the solution matrix and stays there. The i, j-th entry of this
+matrix gives the probability of absorption in state j while
+starting in state i.
+- Alternately, the solution matrix can be found in the
+following manner.
+- Express the transition matrix in the canonical form as below:
+T = the block matrix with top-left I_n, top-right 0, bottom-left
+A, bottom-right B, where I_n is an identity matrix, and 0 is a
+matrix of all zeros.
+- The fundamental matrix F = (I - B)^{-1}. The fundamental
+matrix helps us find the number of games played before
+absorption.
+- F A is the solution matrix, whose i, j-th entry gives the
+probability of absorption in state j while starting in state i.
+- The sum of the entries of a row of the fundamental matrix
+gives us the expected number of steps before absorption for the
+non-absorbing state associated with that row.
+
+Print page 359.
+
+SECTION 10.4 PROBLEM SET: ABSORBING MARKOV CHAINS
+
+1. Given the following absorbing Markov chain. (Printed as an
+image in the source; read from the printed page, folio 359, and
+recorded: rows and columns in the order S1, S2, S3, S4 — row
+S1: 1, 0, 0, 0; row S2: 0.1, 0.4, 0.2, 0.3; row S3: 0, 0, 1, 0;
+row S4: 0.4, 0, 0.2, 0.4.)
+a. Identify the absorbing states.
+b. Write the solution matrix.
+c. Starting from state 4, what is the probability of eventual
+absorption in state 1?
+d. Starting from state 2, what is the probability of eventual
+absorption in state 3?
+
+2. Two tennis players, Andre and Vijay, each with two dollars
+in their pocket, decide to bet each other $1 for every game
+they play. They continue playing until one of them is broke.
+a. Write the transition matrix for Andre.
+b. Identify the absorbing states.
+c. Write the solution matrix.
+d. At a given stage if Andre has $1, what is the chance that he
+will eventually lose it all?
+
+3. Repeat the previous problem, if the chance of winning for
+Andre is 0.4 and for Vijay 0.6.
+a. Write the transition matrix for Andre.
+b. Identify the absorbing states.
+c. If Andre has $3, what is the probability that he will
+eventually be ruined?
+d. If Vijay has $1, what is the probability that he will
+eventually triumph?
+
+4. Repeat problem 2, if initially Andre has $3 and Vijay has
+$2.
+a. Write the transition matrix.
+b. Identify the absorbing states.
+c. Write the solution matrix.
+d. If Andre has $4, what is the probability that he will
+eventually be ruined?
+
+Print page 360.
+
+5. The non-tenured professors at a community college are
+regularly evaluated. After an evaluation they are classified as
+good, bad, or improvable. The "improvable" are given a set of
+recommendations and are re-evaluated the following semester. At
+the next evaluation, 60% of the improvable turn out to be good,
+20% bad, and 20% improvable. These percentages never change and
+the process continues.
+a. Write the transition matrix.
+b. Identify the absorbing states.
+c. Write the solution matrix.
+d. What is the probability that a professor who is improvable
+will eventually become good?
+
+Questions 6-11 refer to the following: In a professional
+certification program students take classes and then participate
+in internships. There are 4 states: taking classes (C),
+internship (I), drop out (D), and graduate (G). If a student
+drops out they are never readmitted to the program.
+
+Of those students currently taking classes, 70% have an
+internship the next year, 20% are still taking classes the next
+year, and 10% have dropped out by the next year. Of the students
+who are currently doing an internship, 65% graduate by the next
+year; 20% drop out by the next year, and 15% are still
+completing their internship the next year.
+
+6. Write the transition matrix and indicate which are the
+absorbing states.
+7. If a student is taking classes now:
+a. find the probability that the student will graduate in 2
+years;
+b. find the probability that the student will be in the
+internship in 2 years;
+c. find the probability that the student will have dropped out
+by 2 years from now.
+8. Find the probability that a student currently doing an
+internship will eventually drop out.
+9. Find the probability that a student taking classes now will
+eventually graduate.
+10. If 40% of students are currently taking classes and 60% of
+current students are doing internships, what is the eventual
+long term distribution of students for graduating versus
+dropping out?
+11. If 70% of students are currently taking classes and 30% of
+current students are doing internships, what is the eventual
+long term distribution of students for graduating versus
+dropping out?
+
+12. A mouse is placed in the maze shown below, and it moves
+from room to room randomly. From any room, the mouse will
+choose a door to the next room with equal probabilities. Once
+the mouse reaches room 1, it finds food and never leaves that
+room. And when it reaches room 5, it is trapped and cannot
+leave that room. What is the probability the mouse will end up
+in room 5 if it was initially placed in room 3?
+(The maze is printed as an image in the source; described here
+from the printed page, folio 360, so the problem can be worked
+from this edition alone: the maze has five rooms — room 1,
+labeled Food, at the top left; room 2 at the top right; room 3
+at the bottom left; room 4 at the bottom middle; room 5,
+labeled Trap, at the bottom right. Reading the gaps in the
+walls as doors, the doors are: between rooms 1 and 2, 1 and 3,
+1 and 4, 2 and 4, 2 and 5, 3 and 4, and 4 and 5. So room 1 has
+3 doors, room 2 has 3 doors, room 3 has 2 doors, room 4 has 4
+doors, and room 5 has 2 doors.)
+
+Print page 361.
+
+13. In problem 12, what is the probability the mouse will end
+up in room 1 if initially placed in room 2?
+
+Print page 362.
+
+SECTION 10.5 PROBLEM SET: CHAPTER REVIEW
+
+1. Is the matrix given below a transition matrix for a Markov
+chain? Explain.
+a. The matrix with rows [0.1, 0.4, 0.5], [0.5, -0.3, 0.8],
+[0.3, 0.4, 0.3].
+b. The matrix with rows [0.2, 0.6, 0.2], [0, 0, 0], [0.3, 0.4,
+0.3]. (The source extract prints the third row as [0.3, 0.4,
+0.5]; the printed page reads [0.3, 0.4, 0.3] — either way the
+verdict is unchanged; see defect D10-3.)
+
+2. A survey of computer buyers indicates that if a person buys
+an Apple computer, there is an 80% chance that their next
+purchase will be an Apple, while owners of a Windows computer
+will buy a Windows computer again with a probability of 0.70.
+The buying habits of these consumers are represented in the
+transition matrix below (rows and columns in the order Apple,
+Windows: row Apple: 0.80, 0.20; row Windows: 0.30, 0.70).
+a. Find the probability that a present owner of an Apple
+computer will buy a Windows computer as his next computer.
+b. Find the probability that a present owner of an Apple
+computer will buy a Windows computer as his third computer.
+c. Find the probability that a present owner of a Windows
+computer will buy a Windows computer as his fourth computer.
+
+3. Professor Trayer either teaches Finite Math or Statistics
+each quarter. She never teaches Finite Math two consecutive
+quarters, but if she teaches Statistics one quarter, then the
+next quarter she will teach Statistics with a 1/3 probability.
+a. Write a transition matrix for this problem.
+b. If Professor Trayer teaches Finite Math in the Fall quarter,
+what is the probability that she will teach Statistics in the
+Winter quarter?
+c. If Professor Trayer teaches Finite Math in the Fall quarter,
+what is the probability that she will teach Statistics in the
+Spring quarter?
+
+4. Determine whether the following matrices are regular Markov
+chains.
+a. The matrix with rows [1, 0], [0.3, 0.7].
+b. The matrix with rows [0.2, 0.4, 0.4], [0.6, 0.4, 0],
+[0.3, 0.2, 0.5].
+
+5. The transition matrix for switching academic majors each
+quarter by students at a university is given below, where
+Science, Business, and Liberal Arts majors are denoted by S, B,
+and A, respectively. (Printed as an image in the source; read
+from the printed page, folio 362, and recorded: rows and
+columns in the order S, B, A — row S: 0.6, 0.3, 0.1; row B:
+0.1, 0.7, 0.2; row A: 0.1, 0.1, 0.8.)
+a. Find the probability of a science major switching to a
+business major during their first quarter.
+b. Find the probability of a business major switching to a
+Liberal Arts during their second quarter.
+c. Find the probability of a science major switching to Liberal
+Arts during their third quarter. (The source prints "Artsr" in
+part (c); read as Arts — see defect D10-3.)
+
+6. John Elway, the football quarterback for the Denver Broncos,
+called his own plays. At every play he had to decide to either
+
+Print page 363.
+
+pass the ball or hand it off. The transition matrix for his
+plays is given in the following table, where P represents a
+pass and H a handoff. (Read from the printed page, folio 363,
+and recorded: rows and columns in the order P, H — row P: 0.6,
+0.4; row H: 0.8, 0.2.)
+a. If John Elway threw a pass on the initial play, what is the
+probability that he handed off on the two plays later? (So
+printed; read as "that he hands off two plays later.")
+b. Determine the long term play distribution.
+
+7. Company I, Company II, and Company III compete against each
+other, and the transition matrix for people switching from
+company to company each year is given below. (Printed as an
+image in the source; read from the printed page, folio 363, and
+recorded: rows and columns in the order I, II, III — row I:
+0.6, 0.2, 0.2; row II: 0.3, 0.5, 0.2; row III: 0.3, 0.3, 0.4.)
+a. If the initial market share is 20% for Company I, 30% for
+Company II and 50% for Company III, what will the market share
+be after the next year?
+b. If this trend continues, what is the long range expectation
+for the market?
+
+8. Given the following absorbing Markov chain. (Printed as an
+image in the source; read from the printed page, folio 363, and
+recorded: rows and columns in the order S1, S2, S3, S4 — row
+S1: 1, 0, 0, 0; row S2: 0, 1, 0, 0; row S3: 0.2, 0.3, 0.4, 0.1;
+row S4: 0.4, 0.1, 0.1, 0.4.)
+a. Identify the absorbing states.
+b. Write the solution matrix.
+c. Starting from state 4, what is the probability of eventual
+absorption in state 1?
+d. Starting from state 3, what is the probability of eventual
+absorption in state 2?
+
+9. A mouse placed in the maze moves from room to room randomly.
+From any room, the mouse will choose a door to the next room
+with equal probabilities. Once it reaches room 1, it finds food
+and never leaves that room. And when it reaches room 6, it is
+trapped and cannot leave that room. What is the probability
+that the mouse will end up in room 1 if it was initially placed
+in room 3?
+(The maze is printed as an image in the source; described here
+from the printed page, folio 363, so the problem can be worked
+from this edition alone: the maze has six rooms in two rows of
+three — room 1, labeled Food, at the top left; room 2 at the
+top middle; room 3 at the top right; room 4 at the bottom left;
+room 5 at the bottom middle; room 6, labeled Trap, at the
+bottom right. Reading the gaps in the walls as doors, there is
+a door at every pair of rooms that share a wall: between rooms
+1 and 2, 2 and 3, 1 and 4, 2 and 5, 3 and 6, 4 and 5, and 5 and
+6. So room 1 has 2 doors, room 2 has 3 doors, room 3 has 2
+doors, room 4 has 2 doors, room 5 has 3 doors, and room 6 has 2
+doors.)
+
+Print page 364.
+
+10. What is the probability that the mouse will end up in room
+6 if it was initially in room 2?
+
+======================================================================
+
+ANSWERS — CHAPTER 10 (separated from the problem statements)
+
+Every answer below was computed independently for this edition
+in exact rational arithmetic and is marked "(computed)". The
+source publishes no answer key for this chapter. Answers for
+the 18 problems whose matrices exist only as images were
+computed from the recorded readings of the printed pages (folio cited at each problem statement and in the
+chapter's work files); a sample of the remaining answers was
+spot-recomputed at placement and agreed exactly.
+
+SECTION 10.1
+
+1. (computed) a. NOT a transition matrix: the entry -0.2 is
+negative. b. NOT a transition matrix: row 2 sums to 1.1 and
+row 3 sums to 0; every row of a transition matrix must sum
+to 1.
+2. (computed) The transition matrix is the one stated at the
+problem. a. 2/5. b. 4/5. c. 14/25 (the Ford-to-GM entry of
+T^2). d. 86/125 (the GM-to-GM entry of T^3).
+3. (computed) a. Rows and columns in the order Eggs, Tofu: row
+Eggs: 0, 1; row Tofu: 1/2, 1/2. b. 1/2. c. 1/2. d. 3/4.
+4. (computed) a. Rows and columns in the order Cross-court,
+Down-the-line: row Cross-court: 3/4, 1/4; row Down-the-line:
+1, 0. b. 3/16 (the cross-court-to-down-the-line entry of T^2).
+5. (computed; from the recorded reading, folio 336) With T^2
+having rows D: 47/100, 19/50, 3/20; R: 19/50, 47/100, 3/20; I:
+3/10, 3/10, 2/5 — a. 3/10. b. 19/50. c. 3/20. d. 7/40 (the
+Democrat-to-Independent entry of T^3).
+
+SECTION 10.2
+
+1. (computed; from the recorded reading, folio 339) a. 93/100
+(0.93). b. 1/10 (0.10). c. 1/10 (0.1). d. 1/5 (0.20).
+2. (computed; from the recorded reading, folio 339; entries of
+T^3) a. 817033/1000000 (about 0.8170). b. 9181/100000 (about
+0.0918). c. 74281/100000 (about 0.7428). d. 28/125 (0.224).
+3. (computed; from the recorded reading, folio 340) a. 1/5
+(0.2). b. 3/10 (0.3). c. 0. d. 1/2 (0.5).
+4. (computed; from the recorded reading, folio 340) a. The next
+note is A, with probability 1: the A-sharp row of the matrix is
+1 in the A column and 0 everywhere else. b. The current note
+must have been E: in the F column, the only nonzero entry is
+in row E (0.2), so F can only follow E.
+5. (computed) a. Rows and columns in the order A, B, C, D: row
+A: 0, 3/10, 1/2, 1/5; row B: 1/2, 0, 0, 1/2; row C: 0, 1/10,
+7/10, 1/5; row D: 1/5, 2/5, 1/10, 3/10. b. 1/5. c. 1/4. d.
+27/100. e. 7/10. f. 0.
+
+SECTION 10.3
+
+1. (computed) a. Not regular: the (1,2) entry is 0 in every
+power (state 1 is absorbing). b. Not regular: the (2,1) entry
+is 0 in every power (state 2 is absorbing). c. Not a transition
+matrix at all — its third row sums to 0 — so it is not a
+regular Markov chain. d. Regular: T^2 is the first power with
+only positive entries.
+2. (computed; from the recorded reading, folio 347) a. After 3
+transitions: Company I 11/20 (55%), Company II 9/20 (45%). b.
+Long range: Company I 8/15 (about 53.3%), Company II 7/15
+(about 46.7%).
+3. (computed; from the recorded reading, folio 347) a. 219/250
+(0.876), the cross-court entry of T^3. b. Long term: cross-court
+7/8, down-the-line 1/8.
+4. (computed) a. 5/8 (the Eggs-to-Tofu entry of T^4). b. Long
+term: Eggs 1/3, Tofu 2/3.
+5. (computed; from the recorded reading, folio 348) a.
+54801/100000 (about 0.5480), the A-to-C entry of T^5. b. After
+2 days: A 7/50, B 19/50, C 12/25 (0.14, 0.38, 0.48). After 5
+days: A 391/3125, B 15617/50000, C 28127/50000 (about 0.1251,
+0.3123, 0.5625). c. Long term: A 1/8, B 3/10, C 23/40 (0.125,
+0.30, 0.575). d. No: for a regular chain the long term
+distribution is the same whatever the initial distribution is.
+6. (computed; from the recorded reading, folio 348) a. 3/10.
+b. 7/25 (the National-to-Conservative entry of T^2). c. Next
+election: Conservative 61/200, Liberal 31/100, National 77/200
+(0.305, 0.31, 0.385). d. Two elections from now: 129/400,
+323/1000, 709/2000 (0.3225, 0.323, 0.3545). e. Three elections
+from now: 6581/20000, 3291/10000, 6837/20000 (about 0.3291,
+0.3291, 0.3419). f. Long term: 1/3, 1/3, 1/3.
+7. (computed) a. The transition matrix of Section 10.2 problem
+5. b. m = (4-1)^2 + 1 = 10. c. Yes, regular: T^2 already has
+only positive entries (the first all-positive power is 2, well
+under the bound of 10). d. Equilibrium vector: A 125/798, B
+79/399, C 5/14, D 115/399 (about 0.157, 0.198, 0.357, 0.288) —
+in the long term about 35.7% of visits are to page C, 28.8% to
+page D, 19.8% to page B, and 15.7% to page A. e. Page rank,
+highest to lowest: C, D, B, A.
+
+SECTION 10.4
+
+1. (computed; from the recorded reading, folio 359) a. S1 and
+S3 are absorbing. b. Solution matrix (rows S2 and S4, columns
+S1 and S3): row S2: 1/2, 1/2; row S4: 2/3, 1/3. (Fundamental
+matrix N: rows S2, S4: 5/3, 5/6; 0, 5/3.) c. 2/3. d. 1/2.
+2. (computed) a. States Andre's $0, $1, $2, $3, $4: row 0: 1,
+0, 0, 0, 0; row 1: 1/2, 0, 1/2, 0, 0; row 2: 0, 1/2, 0, 1/2, 0;
+row 3: 0, 0, 1/2, 0, 1/2; row 4: 0, 0, 0, 0, 1. b. $0 and $4 are
+absorbing. c. Solution matrix (rows $1, $2, $3; columns $0,
+$4): 3/4, 1/4; 1/2, 1/2; 1/4, 3/4. d. 3/4.
+3. (computed) a. As problem 2 with win probability 2/5: row 1:
+3/5, 0, 2/5, 0, 0; row 2: 0, 3/5, 0, 2/5, 0; row 3: 0, 0, 3/5,
+0, 2/5 (rows $0 and $4 as in problem 2). b. $0 and $4 are
+absorbing. c. 27/65. d. 27/65 (Vijay having $1 is Andre having
+$3; Vijay triumphs exactly when Andre is ruined).
+4. (computed) a. States Andre's $0 through $5, fair: transient
+rows $1-$4 each move down or up $1 with probability 1/2 each;
+$0 and $5 absorbing. b. $0 and $5 are absorbing. c. Solution
+matrix (rows $1, $2, $3, $4; columns $0, $5): 4/5, 1/5; 3/5,
+2/5; 2/5, 3/5; 1/5, 4/5. d. 1/5.
+5. (computed) a. Rows and columns in the order Good, Bad,
+Improvable: row Good: 1, 0, 0; row Bad: 0, 1, 0; row
+Improvable: 3/5, 1/5, 1/5. b. Good and Bad are absorbing. c.
+Solution matrix (row Improvable; columns Good, Bad): 3/4, 1/4.
+d. 3/4.
+6. (computed) Rows and columns in the order C, I, D, G: row C:
+1/5, 7/10, 1/10, 0; row I: 0, 3/20, 1/5, 13/20; row D: 0, 0, 1,
+0; row G: 0, 0, 0, 1. The absorbing states are D (drop out) and
+G (graduate).
+7. (computed) From classes now, after 2 years (the C row of
+T^2): a. graduate: 91/200. b. in internship: 49/200. c. dropped
+out: 13/50. (The remaining 1/25 is still taking classes.)
+8. (computed) 4/17.
+9. (computed) 91/136.
+10. (computed) Drop out 93/340 (about 27.4%), graduate 247/340
+(about 72.6%).
+11. (computed) Drop out 411/1360 (about 30.2%), graduate
+949/1360 (about 69.8%).
+12. (computed; from the recorded maze reading, folio 360) With
+transient rooms 2, 3, 4, the absorption matrix (columns room 1,
+room 5) is: row 2: 10/19, 9/19; row 3: 15/19, 4/19; row 4:
+11/19, 8/19. Starting in room 3, the probability of ending in
+room 5 (the trap) is 4/19.
+13. (computed; from the recorded maze reading, folio 360)
+Starting in room 2, the probability of ending in room 1 (the
+food) is 10/19.
+
+CHAPTER REVIEW
+
+1. (computed) a. NOT a transition matrix: the entry -0.3 is
+negative. b. NOT a transition matrix: row 2 is all zeros and
+sums to 0, not 1.
+2. (computed) a. 1/5. b. 3/10 (the Apple-to-Windows entry of
+T^2). c. 19/40 (the Windows-to-Windows entry of T^3).
+3. (computed) a. Rows and columns in the order Finite Math,
+Statistics: row Finite Math: 0, 1; row Statistics: 2/3, 1/3.
+b. 1. c. 1/3 (the Finite-Math-to-Statistics entry of T^2).
+4. (computed) a. Not regular: the (1,2) entry is 0 in every
+power. b. Regular: T^2 is the first power with only positive
+entries.
+5. (computed; from the recorded reading, folio 362) a. 3/10.
+b. 31/100 (the Business-to-Liberal-Arts entry of T^2). c. 7/25
+(the Science-to-Liberal-Arts entry of T^3).
+6. (computed; from the recorded reading, folio 363) a. 8/25
+(0.32), the pass-to-handoff entry of T^2. b. Long term: pass
+2/3, handoff 1/3.
+7. (computed; from the recorded reading, folio 363) a. After
+one year: Company I 9/25, Company II 17/50, Company III 3/10
+(0.36, 0.34, 0.30). b. Long range: Company I 3/7, Company II
+9/28, Company III 1/4 (about 42.9%, 32.1%, 25%).
+8. (computed; from the recorded reading, folio 363) a. S1 and
+S2 are absorbing. b. Solution matrix (rows S3 and S4, columns
+S1 and S2): row S3: 16/35, 19/35; row S4: 26/35, 9/35. c.
+26/35. d. 19/35.
+9. (computed; from the recorded maze reading, folio 363) With
+transient rooms 2, 3, 4, 5, the absorption matrix (columns room
+1, room 6) is: row 2: 4/7, 3/7; row 3: 2/7, 5/7; row 4: 5/7,
+2/7; row 5: 3/7, 4/7. Starting in room 3, the probability of
+ending in room 1 (the food) is 2/7.
+10. (computed; from the recorded maze reading, folio 363)
+Starting in room 2, the probability of ending in room 6 (the
+trap) is 3/7.
+
+======================================================================
+
+DEFECT REGISTER AND DISCLOSURES — CHAPTER 10
+
+D10-1 (count correction; print-only content). The print numbers fourteen worked examples in this chapter and carries four in-text exercises in Section 10.3 (10.3.1-10.3.4); the web source's headings show one numbered example for Section 10.3 and two of the in-text exercises, and the chapter's first count of 13 examples follows the web count.
+This edition carries all fourteen print-numbered examples and
+all four in-text exercises; the print-only pieces (Example
+10.3.2 and Exercises 10.3.3 and 10.3.4) were taken from the
+printed pages (folios 344-346) and are disclosed at their
+sites. The Section 10.3 summary box likewise stands in the
+print at folio 344 and is carried there.
+
+D10-2 (Example 10.1.6 printing slips). The source prints T^5's
+first row as [0.333984, "666015"] and T^10's second row first
+entry as ".333333301". The edition reads them as 0.666016 and
+0.33333301, the values the stabilizing pattern requires, and
+discloses both at the example.
+
+D10-3 (minor source typos, each resolved against the printed
+page and disclosed at its site). Example 10.3.1's matrix B is
+printed in the web extract with second row "3, 7"; the printed
+page reads 0.3, 0.7, as the book's own B^2 computation
+confirms. Exercise 10.3.2's "Best RV" is BestTV. Example
+10.4.2's "S5m" is S5. Review problem 1(b)'s third row reads
+[0.3, 0.4, 0.5] in the web extract and [0.3, 0.4, 0.3] on the
+printed page; the verdict is the same either way. Review
+problem 5(c)'s "Liberal Artsr" is Liberal Arts. Example
+10.4.5's "the transition matrix of Example 1" is the matrix of
+Example 10.4.4. Section 10.1's property list says t_ij is the
+probability of moving to "the state represented by row j"; the
+destination is the state in column j, as the book's own
+conditional-probability bullet states.
+
+D10-4 (Section 10.3 problem 5(d) wording). The part asks
+whether the long term distribution differs from the one "as
+given in part (c)"; part (c) asks for the long term
+distribution itself, and the comparison intended is with the
+initial distribution of part (b). Carried as printed with the
+note at the problem; the answer (no difference) is unaffected.
+
+D10-5 (loose statements carried as printed, with notes).
+Section 10.2's objectives heading carries no list (the section is prose by design — recorded in the chapter notes). The
+Section 10.3 summary box's second point, "V0 T^n = E", and
+Example 10.3.2's display "T^20 = [13/55, 3/11, 27/55]" are the
+book's shorthand for the limiting statements; both are carried
+as printed with a note at the site, and Example 10.3.2's
+equilibrium was verified by exact recomputation.
+
+D10-6 (Review problem 6(a) wording). "What is the probability
+that he handed handoff on the two plays later" is carried with
+its evident reading (hands off two plays later) noted at the
+problem.
+
+WHAT WAS CARRIED AND HOW IT WAS VERIFIED. All prose, all
+fourteen worked examples step by step, both in-text exercise
+answers in full, the Section 10.3 summary box, the Section 10.4
+summary list, every content table (the chapter's tables are its
+matrices, each read row by row), and all 40 exercises with
+answers separated above, each marked "(computed)". The 41
+figures are transition/state diagrams, matrix display images,
+and the two maze diagrams; none is a function-backed graph, so no graph narration was used, and each is described in place from its recorded reading or from values the prose states — the readings are recorded in the chapter notes with folios. Eighteen problems' matrices were read from the printed
+page images at conversion (all legible; none unavailable) and
+their answers computed exactly from the recorded readings; the remaining answers were computed in the initial pass and a sample of them was spot-recomputed at placement (5 of 5 agreed). What
+is NOT carried: the chapter landing page's decorative thumbnail
+(noted at the introduction) and the source pages' LibreTexts
+license footers. Nothing else was omitted, and no answer was
+guessed.

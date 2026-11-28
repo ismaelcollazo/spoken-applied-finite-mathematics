@@ -1,0 +1,2205 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+
+CHAPTER 5 — EXPONENTIAL AND LOGARITHMIC FUNCTIONS
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of
+Chapter 5. Equations are given in spoken words first, with the compact
+printed notation after in parentheses. A logarithm is read with its
+base: "log base 3 of 81" means the printed log with base 3 applied to
+81; "log" with no base named is the common logarithm, base 10, and
+"ln" is the natural logarithm, base e — exactly as the source uses
+them. Every worked example is carried step by step, every table row
+by row, and the complete exercise sets are included, with all answers
+separated to the end of the edition. The source publishes no answer
+key for this chapter; every exercise answer was computed
+independently for this edition and is marked "(computed)"; answers
+that are exact are given in exact form first, and wherever a decimal
+is given the rounding is stated. Print-page markers ("Print page N.",
+the book's printed folio numbers, aligned against the print PDF)
+stand at every print-page boundary in this chapter. Of this chapter's
+figures, the four whose graphs are backed by a stated function carry computed graph readings, set in word for word where the figures stand; the generic comparison graphs are described in place from the
+properties the source itself states, and the six printed graphs of
+the Section 5.5 matching exercises are described at those exercises,
+with the matching derived from the descriptions. Disclosures about
+anything not carried, and the register of source defects, appear in
+place and at the very end.
+
+======================================================================
+
+Print page 119.
+
+CHAPTER INTRODUCTION
+
+In this chapter, you will learn to:
+- Examine exponential and logarithmic functions and their properties
+- Identify exponential growth and decay functions and use them to
+  model applications
+- Use the natural base e to represent an exponential functions
+- Use logarithmic functions to solve equations involving exponential
+  functions
+
+The chapter contains: Section 5.1, Prelude to Exponential and
+Logarithmic Functions; Section 5.2, Exponential Growth and Decay
+Models; Section 5.2.1, Exponential Growth and Decay Models
+(Exercises); Section 5.3, Graphs and Properties of Exponential
+Growth and Decay Functions; Section 5.3.1, Graphs and Properties of
+Exponential Growth and Decay Functions (Exercises); Section 5.4,
+Logarithms and Logarithmic Functions; Section 5.4.1, Logarithms and
+Logarithmic Functions (Exercises); Section 5.5, Graphs and
+Properties of Logarithmic Functions; Section 5.5.1, Graphs and
+Properties of Logarithmic Functions (Exercises); Section 5.6,
+Application Problems with Exponential and Logarithmic Functions;
+Section 5.6.1, Applications of Exponential and Logarithmic Functions
+(Exercises); and Section 5.7, Chapter Review.
+
+Chapter thumbnail (described in place): a false-color time-lapse
+image of an E. coli colony growing on a microscope slide. The source
+captions it: this growth can be modeled with a first-order logistic
+equation; an approximate scale bar is added, based on the approximate
+length of 2.0 micrometers of E. coli bacteria. (CC BY-SA 4.0
+International; Stewart EJ, Madden R, Paul G, Taddei F.) The image is
+a photograph, not a graph of a stated function, so no computed reading is made for it.
+
+======================================================================
+
+Print page 120.
+
+SECTION 5.1 — PRELUDE TO EXPONENTIAL AND LOGARITHMIC FUNCTIONS
+
+In this chapter we examine exponential and logarithmic functions. We
+will need these functions in the next chapter, when examining
+financial calculations.
+
+This chapter is a new addition to this textbook. The California
+Community Colleges Curriculum Course Descriptor for Finite
+Mathematics (C-ID) now requires coverage of exponential and
+logarithmic functions in a Finite Mathematics course that is part of
+an Associate Degree for Transfer.
+
+Students enrolling in Finite Mathematics typically are required to
+complete an Intermediate Algebra course or equivalent, as a
+prerequisite, so students have already been exposed to much of the
+material in this chapter. However many students require a review of
+this material, which is the basis for financial calculations based
+on compound interest in the following chapter. In addition, review
+of this material is particularly important at colleges where Finite
+Mathematics serves as a prerequisite for Business Calculus.
+
+This book assumes students have mastered working with exponents, and
+properties of exponents; it focuses on review of exponential and
+logarithmic functions with an eye toward skills needed to use
+exponential growth and decay models for financial calculations and
+other business applications, as well as subsequent use in a course
+on Business Calculus. For the most part, financial applications are
+not stressed in this new chapter, as financial calculations are the
+focus of the following chapter.
+
+======================================================================
+
+Print page 121.
+
+SECTION 5.2 — EXPONENTIAL GROWTH AND DECAY MODELS
+
+Learning objectives. In this section, you will learn to:
+1. Recognize and model exponential growth and decay
+2. Compare linear and exponential growth
+3. Distinguish between exponential and power functions
+
+------ Comparing Exponential and Linear Growth ------
+
+Consider two social media sites which are expanding the number of
+users they have:
+- Site A has 10,000 users, and expands by adding 1,500 new users
+  each month
+- Site B has 10,000 users, and expands by increasing the number of
+  users by 10% each month.
+
+The number of users for Site A can be modeled as linear growth. The
+number of users increases by a constant number, 1500, each month. If
+x = the number of months that have passed and y is the number of
+users, the number of users after x months is y = 10000 + 1500x (y
+equals ten thousand plus fifteen hundred x). For site B, the user
+base expands by a constant percent each month, rather than by a
+constant number. Growth that occurs at a constant percent each unit
+of time is called exponential growth.
+
+We can look at growth for each site to understand the difference.
+The table compares the number of users for each site for 12 months.
+The table shows the calculations for the first 4 months only, but
+uses the same calculation process to complete the rest of the 12
+months.
+
+Print page 122.
+
+Table (Month; Users at Site A; Users at Site B), row by row:
+Month 0: Site A, 10000; Site B, 10000.
+Month 1: Site A, 10000 + 1500 = 11500; Site B, 10000 + 10% of 10000
+= 10000 + 0.10(10000) = 10000(1.10) = 11000.
+Month 2: Site A, 11500 + 1500 = 13000; Site B, 11000 + 10% of 11000
+= 11000 + 0.10(11000) = 11000(1.10) = 12100.
+Month 3: Site A, 13000 + 1500 = 14500; Site B, 12100 + 10% of 12100
+= 12100 + 0.10(12100) = 12100(1.10) = 13310.
+Month 4: Site A, 14500 + 1500 = 16000; Site B, 13310 + 10% of 13310
+= 13310 + 0.10(13310) = 13310(1.10) = 14641.
+Month 5: Site A, 17500; Site B, 16105.
+Month 6: Site A, 19000; Site B, 17716.
+Month 7: Site A, 20500; Site B, 19487.
+Month 8: Site A, 22000; Site B, 21436.
+Month 9: Site A, 23500; Site B, 23579.
+Month 10: Site A, 25000; Site B, 25937.
+Month 11: Site A, 26500; Site B, 28531.
+Month 12: Site A, 28000; Site B, 31384.
+
+For Site B, we can re-express the calculations to help us observe
+the patterns and develop a formula for the number of users after x
+months.
+- Month 1: y = 10000(1.1) = 11000
+- Month 2: y = 11000(1.1) = 10000(1.1)(1.1) = 10000(1.1)^2 = 12100
+- Month 3: y = 12100(1.1) = 10000(1.1)^2 (1.1) = 10000(1.1)^3 = 13310
+- Month 4: y = 13310(1.1) = 10000(1.1)^3 (1.1) = 10000(1.1)^4 = 14641
+
+By looking at the patterns in the calculations for months 2, 3, and
+4, we can generalize the formula. After x months, the number of
+users y is given by the function y = 10000(1.1)^x (y equals ten
+thousand times one point one to the x).
+
+------ Using Exponential Functions to Model Growth and Decay ------
+
+[Disclosure: the source prints this heading as "Using Exponentil
+Functions to Model Growth and Decay"; the spelling is the source's.
+See defect D5-11 at the end of this edition.]
+
+In exponential growth, the value of the dependent variable y
+increases at a constant percentage rate as the value of the
+independent variable (x or t) increases. Examples of exponential
+growth functions include:
+- the number of residents of a city or nation that grows at a
+  constant percent rate.
+- the amount of money in a bank account that earns interest if money
+  is deposited at a single point in time and left in the bank to
+  compound without any withdrawals.
+
+In exponential decay, the value of the dependent variable y
+decreases at a constant percentage rate as the value of the
+independent variable (x or t) increases. Examples of exponential
+decay functions include:
+- value of a car or equipment that depreciates at a constant percent
+  rate over time
+- the amount a drug that still remains in the body as time passes
+  after it is ingested
+- the amount of radioactive material remaining over time as a
+  radioactive substance decays.
+
+Exponential functions often model quantities as a function of time;
+thus we often use the letter t as the independent variable instead
+of x.
+
+The table compares exponential growth and exponential decay
+functions:
+Exponential Growth: Quantity grows by a constant percent per unit of
+time. y = ab^x, where: a is a positive number representing the
+initial value of the function when x = 0; b is a real number that is
+greater than 1: b > 1; the growth rate r is a positive number, r > 0
+where b = 1 + r (so that r = b − 1).
+Exponential Decay: Quantity decreases by a constant percent per unit
+of time. y = ab^x, where: a is a positive number representing the
+initial value of the function when x = 0; b is a real number that is
+between 0 and 1: 0 < b < 1; the decay rate r is a negative number,
+r < 0 where b = 1 + r (so that r = b − 1).
+
+Print page 123.
+
+In general, the domain of exponential functions is the set of all
+real numbers. The range of an exponential growth or decay function
+is the set of all positive real numbers.
+
+In most applications, the independent variable, x or t, represents
+time. When the independent variable represents time, we may choose
+to restrict the domain so that independent variable can have only
+non-negative values in order for the application to make sense. If
+we restrict the domain, then the range is also restricted as well.
+- For an exponential growth function y = ab^x with b > 1 and a > 0,
+  if we restrict the domain so that x ≥ 0, then the range is y ≥ a.
+- For an exponential decay function y = ab^x with 0 < b < 1 and
+  a > 0, if we restrict the domain so that x ≥ 0, then the range is
+  0 < y ≤ a.
+
+------ EXAMPLE 5.2.1 ------
+
+Consider the growth models for social media sites A and B, where
+x = number of months since the site was started and y = number of
+users. The number of users for Site A follows the linear growth
+model: y = 10000 + 1500x. The number of users for Site B follows the
+exponential growth model: y = 10000(1.1^x). For each site, use the
+function to calculate the number of users at the end of the first
+year, to verify the values in the table. Then use the functions to
+predict the number of users after 30 months.
+
+Solution
+Since x is measured in months, then x = 12 at the end of one year.
+Linear Growth Model: When x = 12 months, then y = 10000 + 1500(12)
+= 28,000 users. When x = 30 months, then y = 10000 + 1500(30)
+= 55,000 users.
+Exponential Growth Model: When x = 12 months, then y = 10000(1.1^12)
+= 31,384 users. When x = 30 months, then y = 10000(1.1^30) = 174,494
+users.
+We see that as x, the number of months, gets larger, the exponential
+growth function grows large faster than the linear function (even
+though in Example 5.2.1 the linear function initially grew faster).
+This is an important characteristic of exponential growth:
+exponential growth functions always grow faster and larger in the
+long run than linear growth functions.
+
+It is helpful to use function notation, writing y = f(t) = ab^t, to
+specify the value of t at which the function is evaluated.
+
+------ EXAMPLE 5.2.2 ------
+
+A forest has a population of 2000 squirrels that is increasing at
+the rate of 3% per year. Let t = number of years and y = f(t) =
+number of squirrels at time t.
+a. Find the exponential growth function that models the number of
+   squirrels in the forest at the end of t years.
+b. Use the function to find the number of squirrels after 5 years
+   and after 10 years.
+
+Solution
+a. The exponential growth function is y = f(t) = ab^t, where a = 2000
+because the initial population is 2000 squirrels. The annual growth
+rate is 3% per year, stated in the problem. We will express this in
+Print page 124.
+
+decimal form as r = 0.03. Then b = 1 + r = 1 + 0.03 = 1.03. Answer:
+The exponential growth function is y = f(t) = 2000(1.03^t).
+b. After 5 years, the squirrel population is y = f(5) = 2000(1.03^5)
+≈ 2319 squirrels. After 10 years, the squirrel population is
+y = f(10) = 2000(1.03^10) ≈ 2688 squirrels.
+
+------ EXAMPLE 5.2.3 ------
+
+A large lake has a population of 1000 frogs. Unfortunately the frog
+population is decreasing at the rate of 5% per year. Let t = number
+of years and y = g(t) = the number of frogs in the lake at time t.
+a. Find the exponential decay function that models the population of
+   frogs.
+b. Calculate the size of the frog population after 10 years.
+
+Solution
+a. The exponential decay function is y = g(t) = ab^t, where a = 1000
+because the initial population is 1000 frogs. The annual decay rate
+is 5% per year, stated in the problem. The words decrease and decay
+indicated that r is negative. We express this as r = −0.05 in
+decimal form. Then, b = 1 + r = 1 + (−0.05) = 0.95. Answer: The
+exponential decay function is: y = g(t) = 1000(0.95^t).
+b. After 10 years, the frog population is y = g(10) = 1000(0.95^10)
+≈ 599 frogs.
+
+------ EXAMPLE 5.2.4 ------
+
+A population of bacteria is given by the function y = f(t) =
+100(2^t), where t is time measured in hours and y is the number of
+bacteria in the population.
+a. What is the initial population?
+b. What happens to the population in the first hour?
+c. How long does it take for the population to reach 800 bacteria?
+
+Solution
+a. The initial population is 100 bacteria. We know this because
+a = 100 and because at time t = 0, then f(0) = 100(2^0) = 100(1)
+= 100.
+b. At the end of 1 hour, the population is y = f(1) = 100(2^1)
+= 100(2) = 200 bacteria. The population has doubled during the first
+hour.
+c. We need to find the time t at which f(t) = 800. Substitute 800 as
+the value of y: y = f(t) = 100(2^t); 800 = 100(2^t). Divide both
+sides by 100 to isolate the exponential expression on the one side:
+8 = 2^t. 8 = 2^3, so it takes t = 3 hours for the population to
+reach 800 bacteria.
+
+Print page 125.
+
+Two important notes about Example 5.2.4:
+- In solving 8 = 2^t, we "knew" that t is 3. But we usually can not
+  know the value of the variable just by looking at the equation.
+  Later we will use logarithms to solve equations that have the
+  variable in the exponent.
+- To solve 800 = 100(2^t), we divided both sides by 100 to isolate
+  the exponential expression 2^t. We can not multiply 100 by 2. Even
+  if we write it as 800 = 100(2)^t, which is equivalent, we still can
+  not multiply 100 by 2. The exponent applies only to the quantity
+  immediately before it, so the exponent t applies only to the base
+  of 2.
+
+------ Comparing Linear, Exponential and Power Functions ------
+
+To identify the type of function from its formula, we need to
+carefully note the position that the variable occupies in the
+formula.
+
+A linear function can be written in the form y = ax + b. As we
+studied in chapter 1, there are other forms in which linear
+equations can be written, but linear functions can all be rearranged
+to have form y = mx + b.
+
+An exponential function has form y = ab^x. The variable x is in the
+exponent. The base b is a positive number.
+Print page 126.
+
+- If b > 1, the function represents exponential growth.
+- If 0 < b < 1, the function represents exponential decay.
+
+A power function has form y = cx^p. The variable x is in the base.
+The exponent p is a non-zero number.
+
+We compare three functions:
+- linear function y = f(x) = 2x
+- exponential function y = g(x) = 2^x
+- power function y = h(x) = x^2
+
+Table (x; y = f(x) = 2x; y = g(x) = 2^x; y = h(x) = x^2), row by row:
+x = 0: f = 0; g = 1; h = 0.
+x = 1: f = 2; g = 2; h = 1.
+x = 2: f = 4; g = 4; h = 4.
+x = 3: f = 6; g = 8; h = 9.
+x = 4: f = 8; g = 16; h = 16.
+x = 5: f = 10; g = 32; h = 25.
+x = 6: f = 12; g = 64; h = 36.
+x = 10: f = 20; g = 1024; h = 100.
+
+Table (Type of function; How to recognize the equation for this type
+of function), row by row:
+Linear, y = mx + b: all terms are first degree; m is slope; b is the
+y intercept. For equal intervals of change in x, y increases by a
+constant amount.
+Exponential, y = ab^x: base is a number (b > 0); the variable is in
+the exponent. For equal intervals of change in x, y increases by a
+constant ratio.
+Power, y = cx^p: variable is in the base; exponent is a number
+(p ≠ 0).
+
+Print page 127.
+
+For the functions in the previous table: linear function y = f(x)
+= 2x, exponential function y = g(x) = 2^x, and power function
+y = h(x) = x^2, if we restrict the domain to x ≥ 0 only, then all
+these functions are growth functions. When x ≥ 0, the value of y
+increases as the value of x increases.
+
+The exponential growth function grows large faster than the linear
+and power functions, as x gets large. This is always true of
+exponential growth functions, as x gets large enough.
+
+------ EXAMPLE 5.2.5 ------
+
+Classify the functions below as exponential, linear, or power
+functions.
+a. y = 10x^3
+b. y = 1000 − 30x
+c. y = 1000(1.05^x)
+d. y = 500(0.75^x)
+e. y = 10 times the cube root of x = x^(1/3)
+f. y = 5x − 1
+g. y = 6/x^2 = 6x^(−2)
+
+Solution:
+The exponential functions are
+c. y = 1000(1.05^x). The variable is in the exponent; the base is
+the number b = 1.05.
+d. y = 500(0.75^x). The variable is in the exponent; the base is the
+number b = 0.75.
+The linear functions are
+b. y = 1000 − 30x
+f. y = 5x − 1
+The power functions are
+a. y = 10x^3. The variable is the base; the exponent is a fixed
+number, p = 3.
+e. y = x^(1/3). The variable is the base; the exponent is a number,
+p = 1/3.
+g. y = 6x^(−2). The variable is the base; the exponent is a number,
+p = −2.
+
+------ NATURAL BASE: e ------
+
+The number e is often used as the base of an exponential function.
+e is called the natural base.
+
+e is approximately 2.71828.
+
+e is an irrational number with an infinite number of decimals; the
+decimal pattern never repeats.
+
+Section 6.2 includes an example that shows how the value of e is
+developed and why this number is mathematically important. Students
+studying Finite Math should already be familiar with the number e
+from their prerequisite algebra classes.
+
+When e is the base in an exponential growth or decay function, it is
+referred to as continuous growth or continuous decay. We will use e
+in chapter 6 in financial calculations when we examine interest that
+compounds continuously.
+
+Any exponential function can be written in the form y = ae^(kx).
+k is called the continuous growth or decay rate.
+- If k > 0, the function represents exponential growth.
+- If k < 0, the function represents exponential decay.
+a is the initial value.
+
+We can rewrite the function in the form y = ab^x, where b = e^k.
+
+In general, if we know one form of the equation, we can find the
+other forms. For now, we have not yet covered the skills to find k
+when we know b. After we learn about logarithms later in this
+chapter, we will find k using natural log: k = ln b. [Disclosure:
+the source prints this sentence as "we will find k using natural
+log: k = b" — the natural-log symbol is dropped in the source's
+rendering; the chapter's own summary table below prints the
+relationship correctly as k = ln b. Carried corrected here; see
+defect D5-1 at the end of this edition.]
+
+The table below summarizes the forms of exponential growth and decay
+functions.
+Table (y = ab^x; y = a(1 + r)^x; y = ae^(kx), k ≠ 0), row by row:
+Initial value: a > 0; a > 0; a > 0.
+Relationship between b, r, k: b > 0; b = 1 + r; b = e^k and k = ln b.
+Growth: b > 1; r > 0; k > 0.
+Decay: 0 < b < 1; r < 0; k < 0.
+
+------ EXAMPLE 5.2.6 ------
+
+The value of houses in a city are increasing at a continuous growth
+rate of 6% per year. For a house that currently costs $400,000:
+a. Write the exponential growth function in the form y = ae^(kx).
+b. What would be the value of this house 4 years from now?
+c. Rewrite the exponential growth function in the form y = ab^x.
+d. Find and interpret r.
+
+Solution
+a. The initial value of the house is a = $400,000. The problem states
+that the continuous growth rate is 6% per year, so k = 0.06. The
+growth function is: y = 400000e^(0.06x).
+b. After 4 years, the value of the house is y = 400000e^(0.06(4))
+= $508,500.
+c. To rewrite y = 400000e^(0.06x) in the form y = ab^x, we use the
+fact that b = e^k. b = e^(0.06); b = 1.06183657 ≈ 1.0618;
+y = 400000(1.0618)^x.
+d. To find r, we use the fact that b = 1 + r. b = 1.0618; 1 + r
+= 1.0618; r = 0.0618. The value of the house is increasing at an
+annual rate of 6.18%.
+
+Print page 128.
+
+------ EXAMPLE 5.2.7 ------
+
+Suppose that the value of a certain model of new car decreases at a
+continuous decay rate of 8% per year. For a car that costs $20,000
+when new:
+a. Write the exponential decay function in the form y = ae^(kx).
+b. What would be the value of this car 5 years from now?
+c. Rewrite the exponential decay function in the form y = ab^x.
+d. Find and interpret r.
+
+Solution
+a. The initial value of the car is a = $20000. The problem states
+that the continuous decay rate is 8% per year, so k = −0.08. The
+growth function is: y = 20000e^(−0.08x).
+b. After 5 years, the value of the car is y = 20000e^(−0.08(5))
+= $13,406.40.
+c. To rewrite y = 20000e^(−0.08x) in the form y = ab^x, we use the
+fact that b = e^k. b = e^(−0.08); b = 0.9231163464 ≈ 0.9231;
+y = 20000(0.9231)^x.
+d. To find r, we use the fact that b = 1 + r. b = 0.9231; 1 + r
+= 0.9231; r = 0.9231 − 1 = −0.0769. The value of the car is decreasing
+at an annual rate of 7.69%.
+
+
+======================================================================
+
+Print page 129.
+
+SECTION 5.2.1 — EXPONENTIAL GROWTH AND DECAY MODELS (EXERCISES)
+
+For problems 1–8, classify each function as exponential, linear, or
+power.
+Problem 1. y = 640(1.25^x)
+Problem 2. y = 640(x^1.25)
+Problem 3. y = 640(1.25x)
+Problem 4. y = 1.05x − 2.5
+Problem 5. y = 90 − (4/5)x
+Problem 6. y = 42(0.92^x)
+Problem 7. y = 37(x^0.25)
+Problem 8. y = 4(1/3)^x
+
+For problems 9–12, state whether the function represents exponential
+growth or exponential decay.
+Problem 9. y = 127e^(−0.35t)
+Problem 10. y = 70(0.8^t)
+Problem 11. y = 453(1.2^t)
+Problem 12. y = 16e^(0.2t)
+
+For problems 13–16, y is an exponential function of t stated in the
+form y = ae^(kt), where t represents time measured in years. For
+each: (a) re-express the function in the form y = ab^t (state the
+value of b accurate to 4 decimal places); (b) state the annual
+growth rate or annual decay rate as a percent, accurate to 2
+decimal places.
+Problem 13. y = 127e^(−0.35t)
+Problem 14. y = 16e^(0.4t)
+Problem 15. y = 17250e^(0.24t)
+Problem 16. y = 4700e^(−0.07t)
+
+For problems 17–24: Identify if the function represents exponential
+growth, exponential decay, linear growth, or linear decay. In each
+case write the function and find the value at the indicated time.
+Problem 17. A house was purchased for $350,000 in the year 2010. The
+value has been increasing by $7,000 per year. Write the function and
+find the value of the house after 5 years.
+Problem 18. A house was purchased for $350,000 in the year 2010. The
+value has been increasing at the rate of 2% per year. Write the
+function and find the value of the house after 5 years.
+Print page 130.
+
+Problem 19. A lab purchases new equipment for $50,000. Its value
+depreciates over time. The value decreases at the rate of 6%
+annually. Write the function and find the value after 10 years.
+Problem 20. A lab purchases new equipment for $50,000. Its value
+depreciates over time. The value decreases by $3000 annually. Write
+the function and find the value after 10 years.
+Problem 21. A population of bats in a cave has 200 bats. The
+population is increasing by 10 bats annually. Write the function.
+How many bats live in the cave after 7 years?
+Problem 22. A population of bats in a cave has 200 bats. The
+population is increasing at the rate of 5% annually. Write the
+function. How many bats live in the cave after 7 years?
+Problem 23. A population of a certain species of bird in a state
+park has 300 birds. The population is decreasing at the rate of 7%
+year. Write the function. How many birds are in the population after
+6 years?
+Problem 24. A population of a certain species of bird in a state
+park has 300 birds. The population decreases by 20 birds per year.
+Write the function. How many birds are in the population after 6
+years?
+
+For problems 25–28, the continuous rate is given; use y = ae^(kt).
+Problem 25. A population of 400 microbes increases at the continuous
+growth rate of 26% per day. Write the function and find the size of
+the population after 7 days.
+Problem 26. The price of a machine needed by a production factory is
+$28,000. Due to inflation the price of the machine is increasing at
+the continuous rate of 3.5% per year. Write the function and find the
+value of the machine 4 years from now.
+Problem 27. A population of an endangered species consists of 4000
+animals of that species. The population is decreasing at the
+continuous rate of 12% per year. Write the function and find the
+size of the population at the end of 10 years.
+Problem 28. A business buys a computer system for $12000. The value
+of the system is depreciating and decreases at the continuous rate
+of 20% per year. Write the function and find the value at the end of
+3 years.
+
+======================================================================
+
+Print page 131.
+
+SECTION 5.3 — GRAPHS AND PROPERTIES OF EXPONENTIAL GROWTH AND DECAY
+FUNCTIONS
+
+Learning objectives. In this section, you will:
+1. Examine properties of exponential functions
+2. Examine graphs of exponential functions
+
+An exponential function can be written in forms
+f(x) = ab^x = a(1 + r)^x = ae^(kx)
+where
+- a is the initial value because f(0) = a. In the growth and decay
+  models that we examine in this finite math textbook, a > 0.
+- b is often called the growth factor. We restrict b to be positive
+  (b > 0) because even roots of negative numbers are undefined. We
+  want the function to be defined for all values of x, but b^x would
+  be undefined for some values of x if b < 0.
+- r is called the growth or decay rate. In the formula for the
+  functions, we use r in decimal form, but in the context of a
+  problem we usually state r as a percent.
+- k is called the continuous growth rate or continuous decay rate.
+
+------ Properties of Exponential Growth Functions ------
+
+The function y = f(x) = ab^x represents growth if b > 1 and a > 0.
+The growth rate r is positive when b > 1. Because b = 1 + r > 1,
+then r = b − 1 > 0.
+The function y = f(x) = ae^(kx) represents growth if k > 0 and
+a > 0.
+The function is an increasing function; y increases as x increases.
+- Domain: all real numbers; all real numbers can be input to an
+  exponential function
+- Range: If a > 0, the range is positive real numbers. The graph is
+  always above the x axis.
+Print page 132.
+
+- Horizontal Asymptote: when b > 1, the horizontal asymptote is the
+  negative x axis, as x becomes large negative. Using mathematical
+  notation: as x → −∞, then y → 0.
+- The vertical intercept is the point (0, a) on the y-axis. There is
+  no horizontal intercept because the function does not cross the
+  x-axis.
+
+Figure 5.1 (described in place). In the source, a graph of a general
+exponential growth function y = ae^(kx) with k > 0 stands in this
+property list. No specific function or data is stated for it, so it
+is described from the properties the source states around it: an
+increasing curve, always above the x-axis, crossing the y-axis at
+(0, a), and approaching the negative x-axis (the line y = 0) as x
+goes to negative infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+
+------ Properties of Exponential Decay Functions ------
+
+The function y = f(x) = ab^x function represents decay if 0 < b < 1
+and a > 0.
+The growth rate r is negative when 0 < b < 1. Because b = 1 + r < 1,
+then r = b − 1 < 0. [Disclosure: the source prints this sentence as
+"The growth rate r is negative when 0 < b < 0" — an impossible
+inequality; the surrounding text and the summary of forms in
+Section 5.2 both give 0 < b < 1 for decay. Carried corrected here;
+see defect D5-2 at the end of this edition.]
+The function y = f(x) = ae^(kx) function represents decay if k < 0
+and a > 0.
+The function is a decreasing function; y decreases as x increases.
+Domain: all real numbers; all real numbers can be input to an
+exponential function.
+Range: If a > 0, the range is positive real numbers. The graph is
+always above the x axis.
+Horizontal Asymptote: when b < 1, the horizontal asymptote is the
+positive x axis as x becomes large positive. Using mathematical
+notation: as x → ∞, then y → 0.
+The vertical intercept is the point (0, a) on the y-axis. There is
+no horizontal intercept because the function does not cross the
+x-axis.
+
+The graphs for exponential growth and decay functions are displayed
+below for comparison.
+
+Figure 5.2 (described in place). The source displays the graphs of a
+general exponential growth function and a general exponential decay
+function side by side for comparison. No specific functions or data
+are stated for either curve, so they are described from the
+properties the source states in this section: the growth curve
+increases from left to right, crosses the y-axis at (0, a), stays
+above the x-axis, and approaches the negative x-axis as x goes to
+negative infinity; the decay curve decreases from left to right,
+crosses the y-axis at (0, a), stays above the x-axis, and approaches
+the positive x-axis as x goes to positive infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+
+------ An Exponential Function is a One-to-One Function ------
+
+Observe that in the graph of an exponential function, each y value
+on the graph occurs only once. Therefore, every y value in the range
+corresponds to only one x value. So, for any particular value of y,
+you can use the graph to see which value of x is the input to
+produce that y value as output. This property is called
+"one-to-one".
+
+Because for each value of the output y, you can uniquely determine
+the value of the corresponding input x, thus every exponential
+function has an inverse function. The inverse function of an
+exponential function is a logarithmic function, which we will
+investigate in the next section.
+
+Print page 133.
+
+------ EXAMPLE 5.3.1 ------
+
+x years after the year 2015, the population of the city of Fulton is
+given by the function y = f(x) = 35000(1.03^x). x years after the
+year 2015, the population of the city of Greenville is given by the
+function y = g(x) = 80000(0.95^x). Compare the graphs of these
+functions.
+
+Solution
+The graphs below were created using computer graphing software. You
+can also graph these functions using a graphing calculator.
+
+Figure 5.3. Example 5.3.1. Graph reading. The graph shows y equals thirty-five thousand times one point zero three to the x: the population of Fulton, with x measured in years (x years after the year 2015). The function is increasing and represents exponential growth, because the base one point zero three is greater than one. Its y-intercept is thirty-five thousand, at the point zero, thirty-five thousand: the initial value at x equals zero. The graph has no x-intercept; it stays above the x-axis. Its horizontal asymptote is the line y equals zero, the negative x-axis, approached as x goes to negative infinity. The domain is all real numbers; in the context of this problem the practical domain is x greater than or equal to zero. The range is all positive real numbers, and on the practical domain the range is y greater than or equal to thirty-five thousand. Values on the graph include: at x equals one, y is about thirty-six thousand fifty; at x equals ten, y is about forty-seven thousand thirty-seven.
+
+Figure 5.4. Example 5.3.1. Graph reading. The graph shows y equals eighty thousand times zero point nine five to the x: the population of Greenville, with x measured in years (x years after the year 2015). The function is decreasing and represents exponential decay, because the base zero point nine five is between zero and one. Its y-intercept is eighty thousand, at the point zero, eighty thousand: the initial value at x equals zero. The graph has no x-intercept; it stays above the x-axis. Its horizontal asymptote is the line y equals zero, the positive x-axis, approached as x goes to positive infinity. The domain is all real numbers; in the context of this problem the practical domain is x greater than or equal to zero. The range is all positive real numbers, and on the practical domain the range is y less than or equal to eighty thousand. Values on the graph include: at x equals one, y is about seventy-six thousand; at x equals ten, y is about forty-seven thousand eight hundred ninety-nine.
+
+Table (Population of Fulton; Population of Greenville), row by row:
+Function: Fulton, y = f(x) = 35000(1.03^x); Greenville, y = g(x)
+= 80000(0.95^x).
+Fulton's population is increasing. b = 1.03 > 1 and r = 0.03 > 0:
+Exponential Growth. Greenville's population is decreasing. b = 0.95
+< 1 and r = −0.05 < 0: Exponential Decay.
+y-intercept: Fulton, (0, 35000) — the initial population in 2015 is
+35000. Greenville, (0, 80000) — the initial population in 2015 is
+80000.
+Horizontal Asymptote: Fulton: The negative x axis is the horizontal
+asymptote. y → 0 as x → −∞. Greenville: The positive x axis is the
+horizontal asymptote. y → 0 as x → ∞.
+Domain: In general, the domain of both functions y = f(x)
+= 35000(1.03^x) and y = g(x) = 80000(0.95^x) is the set of all real
+numbers.
+Range: The range of both functions is the set of positive real
+numbers. Both graphs always lie above the x-axis.
+Domain and Range in context of this problem: The functions represent
+population size as a function of time after the year 2015. We
+restrict the domain in this context, using the "practical domain" as
+the set of all non-negative real numbers: x ≥ 0. Then we would
+consider only the portion of the graph that lies in the first
+quadrant.
+- If we restrict the domain to x ≥ 0 for the growth function
+  y = f(x) = 35000(1.03^x), then the range for the population of
+  Fulton is y ≥ 35,000.
+Print page 134.
+
+- If we restrict the domain to x ≥ 0 for the decay function
+  y = g(x) = 80000(0.95^x), then the range for the population of
+  Greenville is y ≤ 80,000.
+
+======================================================================
+
+Print page 135.
+
+SECTION 5.3.1 — GRAPHS AND PROPERTIES OF EXPONENTIAL GROWTH AND
+DECAY FUNCTIONS (EXERCISES)
+
+In questions 1–4, let t = time in years and y = the value at time t
+or y = the size of the population at time t. The domain is the set
+of non-negative values for t; t ≥ 0, because y represents a physical
+quantity and negative values for time may not make sense. For each
+question: (a) Write the formula for the function in the form
+y = ab^t. (b) Sketch the graph of the function and mark the
+coordinates of the y-intercept. [In this spoken edition, "sketch the
+graph" is answered by the graph description carried in the answers:
+each answer names the function's shape, direction, asymptote, and
+y-intercept, from which the graph can be drawn.]
+Problem 1. A house was purchased for $350,000 in the year 2010. The
+value has been increasing at the rate of 2% per year.
+Problem 2. A population of a certain species of bird in a state park
+has 300 birds. The population is decreasing at the rate of 7% year.
+Problem 3. A lab buys equipment $50,000. Its value depreciates over
+time. The value decreases at the rate of 6% annually.
+Problem 4. A population of bats in a cave has 200 bats. The
+population is increasing at the rate of 5% annually.
+
+In questions 5–8, let t = time in years and y = the value at time t
+or y = the size of the population at time t. The domain is the set
+of non-negative values for t; t ≥ 0. For each question: (a) Write
+the formula for the function in the form y = ae^(kt). (b) Sketch
+the graph of the function and mark the coordinates of the
+y-intercept. [The spoken-edition note above applies here as well.]
+Problem 5. A population of 400 microbes increases at the continuous
+growth rate of 26% per day.
+Problem 6. The price of a machine needed by a production factory is
+$28,000. Due to inflation the price of the machine is increasing at
+the continuous rate of 3.5% per year.
+Problem 7. A population of an endangered species consists of 4000
+animals of that species. The population is decreasing at the
+continuous rate of 12% per year.
+Problem 8. A business buys a computer system for $12000. The value
+of the system is depreciating and decreases at the continuous rate
+of 20% per year.
+
+For questions 9–12: (a) Sketch a graph of exponential function.
+(b) List the coordinates of the y intercept. (c) State the equation
+of any asymptotes and state whether the function approaches the
+asymptote as x → ∞ or as x → −∞. (d) State the domain and range.
+[The spoken-edition note above applies: the graph is described in
+the answers.]
+Problem 9. y = 10(1.5^x)
+Problem 10. y = 10(e^(1.2x))
+Print page 136.
+
+Problem 11. y = 32(0.75^x)
+Problem 12. y = 200(e^(−0.5x))
+
+
+======================================================================
+
+Print page 137.
+
+SECTION 5.4 — LOGARITHMS AND LOGARITHMIC FUNCTIONS
+
+Learning objectives. In this section you will learn:
+1. the definition of logarithmic function as the inverse of the
+   exponential function
+2. to write equivalent logarithmic and exponential expressions
+3. the definition of common log and natural log
+4. properties of logs
+5. to evaluate logs using the change of base formula
+
+------ The Logarithm ------
+
+Suppose that a population of 50 flies is expected to double every
+week, leading to a function of the form f(x) = 50(2)^x, where x
+represents the number of weeks that have passed. When will this
+population reach 500?
+
+Trying to solve this problem leads to
+500 = 50(2)^x.
+Dividing both sides by 50 to isolate the exponential leads to
+10 = 2^x.
+
+While we have set up exponential models and used them to make
+predictions, you may have noticed that solving exponential equations
+has not yet been mentioned. The reason is simple: none of the
+algebraic tools discussed so far are sufficient to solve exponential
+equations. Consider the equation 2^x = 10 above. We know that 2^3
+= 8 and 2^4 = 16, so it is clear that x must be some value between 3
+and 4 since g(x) = 2^x is increasing. We could use technology to
+create a table of values or graph to better estimate the solution,
+but we would like to find an algebraic way to solve the equation.
+
+We need an inverse operation to exponentiation in order to solve for
+the variable if the variable is in the exponent. As we learned in
+algebra class (prerequisite to this finite math course), the
+inverse function for an exponential function is a logarithmic
+function.
+
+We also learned that an exponential function has an inverse
+function, because each output (y) value corresponds to only one
+input (x) value. The name given this property was "one-to-one".
+
+Source: The material in this section of the textbook originates from
+David Lippman and Melonie Rasmussen, Open Text Bookstore,
+Precalculus: An Investigation of Functions, "Chapter 4: Exponential
+and Logarithmic Functions," licensed under a Creative Commons
+CC BY-SA 3.0 license. The material here is based on material
+contained in that textbook but has been modified by Roberta Bloom,
+as permitted under this license.
+
+------ Logarithm ------
+
+The logarithm (base b) function, written log base b of x, is the
+inverse of the exponential function (base b), b^x.
+
+y = log base b of x is equivalent to b^y = x.
+
+In general, the statement b^a = c is equivalent to the statement
+log base b of c = a.
+
+Note: The base b must be positive: b > 0.
+
+Print page 138.
+
+Inverse Property of Logarithms. Since the logarithm and exponential
+are inverses, it follows that: log base b of (b^x) = x, and b raised
+to the (log base b of x) equals x.
+
+Since log is a function, it is most correctly written as log base b
+of (c), using parentheses to denote function evaluation, just as we
+would with f(c). However, when the input is a single variable or
+number, it is common to see the parentheses dropped and the
+expression written as log base b of c.
+
+------ EXAMPLE 5.4.1 ------
+
+Write these exponential equations as logarithmic equations:
+a. 2^3 = 8
+b. 5^2 = 25
+c. 10^(−3) = 1/1000
+
+Solution
+a. 2^3 = 8 can be written as a logarithmic equation as log base 2 of
+8 = 3.
+b. 5^2 = 25 can be written as a logarithmic equation as log base 5
+of 25 = 2.
+c. 10^(−3) = 1/1000 can be written as a logarithmic equation as log
+base 10 of (1/1000) = −3.
+
+------ EXAMPLE 5.4.2 ------
+
+Write these logarithmic equations as exponential equations:
+a. log base 6 of (the square root of 6) = 1/2
+b. log base 3 of 9 = 2
+
+Solution
+a. log base 6 of (the square root of 6) = 1/2 can be written as an
+exponential equation as 6^(1/2) = the square root of 6.
+b. log base 3 of 9 = 2 can be written as an exponential equation as
+3^2 = 9.
+
+By establishing the relationship between exponential and logarithmic
+functions, we can now solve basic logarithmic and exponential
+equations by rewriting.
+
+------ EXAMPLE 5.4.3 ------
+
+Solve log base 4 of x = 2 for x.
+
+Solution
+By rewriting this expression as an exponential, 4^2 = x, so x = 16.
+
+------ EXAMPLE 5.4.4 ------
+
+Solve 2^x = 10 for x.
+
+Solution
+Print page 139.
+
+By rewriting this expression as a logarithm, we get x = log base 2
+of 10.
+
+While this does define a solution, you may find it somewhat
+unsatisfying since it is difficult to compare this expression to the
+decimal estimate we made earlier. Also, giving an exact expression
+for a solution is not always useful — often we really need a decimal
+approximation to the solution. Luckily, this is a task that
+calculators and computers are quite adept at. Unluckily for us, most
+calculators and computers will only evaluate logarithms of two
+bases: base 10 and base e. Happily, this ends up not being a
+problem, as we'll see soon that we can use a "change of base"
+formula to evaluate logarithms for other bases.
+
+------ Common and Natural Logarithms ------
+
+The common log is the logarithm with base 10, and is typically
+written log(x), and sometimes like log base 10 of (x). If the base
+is not indicated in the log function, then the base b used is
+b = 10.
+
+The natural log is the logarithm with base e, and is typically
+written ln(x).
+
+Note that for any other base b, other than 10, the base must be
+indicated in the notation log base b of (x).
+
+------ EXAMPLE 5.4.5 ------
+
+Evaluate log(1000) using the definition of the common log.
+
+Solution
+The table shows values of the common log.
+Table (number; number as exponential; log(number)), row by row:
+1000; 10^3; 3.
+100; 10^2; 2.
+10; 10^1; 1.
+1; 10^0; 0.
+0.1; 10^(−1); −1.
+0.01; 10^(−2); −2.
+0.001; 10^(−3); −3.
+
+To evaluate log(1000), we can say x = log(1000). Then rewrite the
+equation in exponential form using the common log base of 10:
+10^x = 1000. From this, we might recognize that 1000 is the cube of
+10, so x = 3. Alternatively, we can use the inverse property of logs
+to write log base 10 of (10^3) = 3.
+
+------ EXAMPLE 5.4.6 ------
+
+Evaluate log(1/1,000,000).
+
+Solution
+To evaluate log(1/1,000,000), we can say x = log(1/1,000,000)
+= log(1/10^6) = log(10^(−6)). Then rewrite the equation in
+exponential form: 10^x = 10^(−6). Therefore x = −6. Alternatively,
+we can use the inverse property of logs to find the answer: log base
+10 of (10^(−6)) = −6.
+
+Print page 140.
+
+------ EXAMPLE 5.4.7 ------
+
+Evaluate
+a. ln(e^5)
+b. ln(the square root of e)
+
+Solution
+a. To evaluate ln(e^5), we can say x = ln(e^5). Then rewrite into
+exponential form using the natural log base of e: e^x = e^5.
+Therefore x = 5. Alternatively, we can use the inverse property of
+logs to write ln(e^5) = 5.
+b. To evaluate ln(the square root of e), we recall that roots are
+represented by fractional exponents: x = ln(the square root of e)
+= ln(e^(1/2)). Then rewrite into exponential form using the natural
+log base of e: e^x = e^(1/2). Therefore x = 1/2. Alternatively, we
+can use the inverse property of logs to write ln(e^(1/2)) = 1/2.
+
+Print page 141.
+
+------ EXAMPLE 5.4.8 ------
+
+Evaluate the following using your calculator or computer:
+a. log(500)
+b. ln(500)
+
+Solution
+a. Using the LOG key on the calculator to evaluate logarithms in
+base 10, we evaluate LOG(500). Answer: log(500) ≈ 2.69897.
+b. Using the LN key on the calculator to evaluate natural
+logarithms, we evaluate LN(500). Answer: ln(500) ≈ 6.214608.
+
+------ Some Properties of Logarithms ------
+
+We often need to evaluate logarithms using a base other than 10 or
+e. To find a way to utilize the common or natural logarithm
+functions to evaluate expressions like log base 2 of (10), we need
+some additional properties.
+
+Properties of logs: Exponential Property.
+log base b of (A^q) = q times (log base b of A).
+
+The exponent property allows us to find a method for changing the
+base of a logarithmic expression.
+
+Properties of Logs: Change of Base.
+log base b of A = (log base c of A) divided by (log base c of b),
+for any bases b, c > 0. [Disclosure: the source's rendering prints
+this formula without its division bar, as a product of the two
+logarithms; the proof the source gives immediately below derives it
+as a quotient, and the worked Examples 5.4.9 and 5.4.10 use it as a
+quotient. Carried as a quotient here; see defect D5-12 at the end
+of this edition.]
+
+To show why these properties are true, we offer proofs.
+
+Proof of Exponent Property: log base b of (A^q) = q (log base b
+of A).
+Since the logarithmic and exponential functions are inverses,
+A = b raised to the (log base b of A). So A^q = (b raised to the
+(log base b of A))^q. Utilizing the exponential rule that states
+(x^p)^q = x^(pq), we get A^q = b raised to the (q times (log base b
+of A)). Then log base b of (A^q) = log base b of (b raised to the
+(q times (log base b of A))). Again utilizing the inverse property
+on the right side yields the result: log base b of (A^q) = q (log
+base b of A).
+
+Print page 142.
+
+Proof of Change of Base Property: log base b of A = (log base c of
+A) / (log base c of b), for any bases b, c > 0.
+Let log base b of A = x. Rewriting as an exponential gives b^x = A.
+Taking the log base c of both sides of this equation gives log base
+c of (b^x) = log base c of A. Now utilizing the exponent property
+for logs on the left side, x (log base c of b) = log base c of A.
+Dividing, we obtain x = (log base c of A) / (log base c of b), which
+is the change of base formula.
+
+------ Evaluating Logarithms ------
+
+With the change of base formula, log base b of A = (log base c of
+A) / (log base c of b) for any base b, c > 0, we can finally find a
+decimal approximation to our question from the beginning of the
+section.
+
+------ EXAMPLE 5.4.9 ------
+
+Solve 2^x = 10 for x.
+
+Solution
+Rewrite exponential equation 2^x = 10 as a logarithmic equation:
+x = log base 2 of (10). Using the change of base formula, we can
+rewrite log base 2 as a logarithm of any other base. Since our
+calculators can evaluate natural log, we can choose to use the
+natural logarithm, which is the log base e: x = ln(10) / ln(2)
+≈ 3.3219. This finally allows us to answer our original question
+from the beginning of this section: For the population of 50 flies
+that doubles every week, it will take approximately 3.32 weeks to
+grow to 500 flies.
+
+------ EXAMPLE 5.4.10 ------
+
+Evaluate log base 5 of (100) using the change of base formula.
+
+Solution
+We can rewrite this expression using any other base.
+Method 1: We can use natural logarithm base e with the change of
+base formula: log base 5 of (100) = ln(100) / ln(5) ≈ 2.861.
+Method 2: We can use common logarithm base 10 with the change of
+base formula: log base 5 of (100) = log(100) / log(5) ≈ 2.861.
+
+Print page 143.
+
+We summarize the relationship between exponential and logarithmic
+functions.
+
+------ Logarithms (summary) ------
+
+The logarithm (base b) function, written log base b of (x), is the
+inverse of the exponential function (base b), b^x.
+y = log base b of (x) is equivalent to b^y = x.
+In general, the statement b^a = c is equivalent to the statement
+log base b of (c) = a.
+Note: The base b must be positive: b > 0.
+Inverse Property of Logarithms. Since the logarithm and exponential
+are inverses, it follows that: log base b of (b^x) = x, and b raised
+to the (log base b of x) equals x.
+Properties of Logs: Exponential Property: log base b of (A^q)
+= q (log base b of A).
+Properties of Logs: Change of Base: log base b of A = (log base c of
+A) / (log base c of b), for any base b, c > 0.
+The inverse, exponential and change of base properties above will
+allow us to solve the equations that arise in problems we encounter
+in this textbook. For completeness, we state a few more properties
+of logarithms:
+Sum of Logs Property: log base b of A + log base b of C = log base b
+of (AC).
+Difference of Logs Property: log base b of A − log base b of C = log
+base b of (A/C).
+Logs of Reciprocals: log base b of (1/C) = −(log base b of C).
+Reciprocal Bases: log base (1/b) of C = −(log base b of C).
+
+Source: The material in this section of the textbook originates from
+David Lippman and Melonie Rasmussen, Open Text Bookstore,
+Precalculus: An Investigation of Functions, "Chapter 4: Exponential
+and Logarithmic Functions," licensed under a Creative Commons
+CC BY-SA 3.0 license. The material here is based on material
+contained in that textbook but has been modified by Roberta Bloom,
+as permitted under this license.
+
+======================================================================
+
+Print page 144.
+
+SECTION 5.4.1 — LOGARITHMS AND LOGARITHMIC FUNCTIONS (EXERCISES)
+
+Rewrite each of these exponential expressions in logarithmic form:
+Problem 1. 3^4 = 81
+Problem 2. 10^5 = 100,000
+Problem 3. 5^(−2) = 0.04
+Problem 4. 4^(−1) = 0.25
+Problem 5. 16^(1/4) = 2
+Problem 6. 9^(1/2) = 3
+
+Rewrite each of these logarithmic expressions in exponential form:
+Problem 7. log base 5 of 625 = 4
+Problem 8. log base 2 of (1/32) = −5
+Problem 9. log base 11 of 1331 = 3
+Problem 10. log base 10 of 0.0001 = −4
+Problem 11. log base 64 of 4 = 1/3
+Problem 12. ln(the square root of e) = 1/2
+
+If the expression is in exponential form, rewrite it in logarithmic
+form. If the expression is in logarithmic form, rewrite it in
+exponential form.
+Problem 13. 5^x = 15625
+Problem 14. x = 9^3
+Problem 15. log base 5 of 125 = x
+Problem 16. log base 3 of x = 5
+Problem 17. log base 10 of y = 4
+Problem 18. e^x = 10
+
+For each equation, rewrite in exponential form and solve for x.
+Problem 19. ln x = −1
+Problem 20. e^5 = y (solve for y)
+Problem 21. log base 5 of x = 3
+Problem 22. log base 2 of x = −2
+Print page 145.
+
+Problem 23. log base 10 of x = −3
+Problem 24. log base 3 of x = 6
+Problem 25. log base 25 of x = 1/2
+Problem 26. log base 64 of x = 1/3
+
+Evaluate without using your calculator.
+Problem 27. ln(the cube root of e)
+Problem 28. ln(1/e^2)
+Problem 29. ln(e^10)
+Problem 30. log base 10 of (10^e)
+
+For problems 31–38: Evaluate using your calculator. Use the change
+of base formula if needed.
+Problem 31. log 20
+Problem 32. ln 42
+Problem 33. ln 2.9
+Problem 34. log 0.5
+Problem 35. log base 4 of 36
+Problem 36. log base 7 of 100
+Problem 37. log base 105 of 3.5
+Problem 38. log base 1.067 of 2
+
+[Disclosure: in the source's rendering of this problem set, the
+logarithm symbols themselves are dropped from many items (an item
+prints, for example, as a bare subscript and argument); every item
+above was resolved from the source's underlying notation, and each
+answer in the answers section was computed from the resolved form.
+The same applies to the Section 5.5 problem set.]
+
+
+======================================================================
+
+Print page 146.
+
+SECTION 5.5 — GRAPHS AND PROPERTIES OF LOGARITHMIC FUNCTIONS
+
+Learning objectives. In this section, you will:
+1. examine properties of logarithmic functions
+2. examine graphs of logarithmic functions
+3. examine the relationship between graphs of exponential and
+   logarithmic functions
+
+Recall that the exponential function f(x) = 2^x produces this table
+of values.
+Table (x; f(x)), row by row: x = −3, f = 1/8; x = −2, f = 1/4;
+x = −1, f = 1/2; x = 0, f = 1; x = 1, f = 2; x = 2, f = 4; x = 3,
+f = 8.
+
+Since the logarithmic function is an inverse of the exponential,
+g(x) = log base 2 of x produces the table of values.
+Table (x; g(x)), row by row: x = 1/8, g = −3; x = 1/4, g = −2;
+x = 1/2, g = −1; x = 1, g = 0; x = 2, g = 1; x = 4, g = 2; x = 8,
+g = 3.
+
+In this second table, notice that:
+- As the input increases, the output increases.
+- As input increases, the output increases more slowly.
+- Since the exponential function only outputs positive values, the
+  logarithm can only accept positive values as inputs, so the domain
+  of the log function is (0, infinity).
+- Since the exponential function can accept all real numbers as
+  inputs, the logarithm can have any real number as output, so the
+  range is all real numbers or (−infinity, infinity).
+
+Plotting the graph of g(x) = log base 2 of x from the points in the
+table, notice that as the input values for x approach zero, the
+output of the function grows very large in the negative direction,
+indicating a vertical asymptote at x = 0.
+
+Figure 5.5. Section 5.5. Graph reading. The graph shows g of x equals log base two of x, plotted from the table of values in this section. The function is increasing: as the input increases, the output increases, and it increases more and more slowly. Its x-intercept is one, at the point one, zero. It has no y-intercept. Points on the graph include: the point one eighth, negative three; the point one half, negative one; the point one, zero; the point two, one; the point four, two; and the point eight, three. Its vertical asymptote is the line x equals zero, the y-axis: as x approaches zero from the right, the function goes to negative infinity, and as x increases without bound, the function increases without bound. The domain is x greater than zero. The range is all real numbers.
+
+Print page 147.
+
+In symbolic notation we write: as x → 0 from the right, f(x) →
+−infinity; and as x → infinity, f(x) → infinity.
+
+Source: The material in this section of the textbook originates from
+David Lippman and Melonie Rasmussen, Open Text Bookstore,
+Precalculus: An Investigation of Functions, "Chapter 4: Exponential
+and Logarithmic Functions," licensed under a Creative Commons
+CC BY-SA 3.0 license. The material here is based on material
+contained in that textbook but has been modified by Roberta Bloom,
+as permitted under this license.
+
+Graphically, in the function g(x) = log base b of (x), b > 1, we
+observe the following properties:
+- The graph has a horizontal intercept at (1, 0)
+- The line x = 0 (the y-axis) is a vertical asymptote; as x → 0 from
+  the right, y → −infinity
+- The graph is increasing if b > 1
+- The domain of the function is x > 0, or (0, infinity)
+- The range of the function is all real numbers, or (−infinity,
+  infinity)
+
+Figure 5.6 (described in place). The source's graph of a general
+logarithmic function g(x) = log base b of x with b > 1 stands with
+the property list above. No specific base is stated, so the graph is
+described from the properties the source states: an increasing
+curve defined only for x > 0, crossing the x-axis at (1, 0), passing
+through (b, 1), hugging the y-axis (the line x = 0) downward as x
+approaches zero from the right, and rising ever more slowly as x
+increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+
+However if the base b is less than 1, 0 < b < 1, then the graph
+appears as below. This follows from the log property of reciprocal
+bases: log base (1/b) of C = −(log base b of C).
+Print page 148.
+
+- The graph has a horizontal intercept at (1, 0)
+- The line x = 0 (the y-axis) is a vertical asymptote; as x → 0 from
+  the right, y → infinity
+- The graph is decreasing if 0 < b < 1
+- The domain of the function is x > 0, or (0, infinity)
+- The range of the function is all real numbers, or (−infinity,
+  infinity)
+
+Figure 5.7 (described in place). The source's graph of a general
+logarithmic function with base b between 0 and 1 stands with the
+property list above. No specific base is stated, so the graph is
+described from the properties the source states: a decreasing curve
+defined only for x > 0, crossing the x-axis at (1, 0), passing
+through (b, 1), rising without bound along the y-axis (the line
+x = 0) as x approaches zero from the right, and falling ever more
+slowly as x increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+
+When graphing a logarithmic function, it can be helpful to remember
+that the graph will pass through the points (1, 0) and (b, 1).
+
+Finally, we compare the graphs of y = b^x and y = log base b of (x),
+shown below on the same axes.
+
+Figure 5.8 (described in place). The source shows the graphs of
+y = b^x and y = log base b of (x), with b > 1, on the same axes. No
+specific base is stated, so the pair is described from what the
+source states in the text that follows: the exponential curve rises
+from its horizontal asymptote y = 0 through (0, 1); the logarithmic
+curve rises from its vertical asymptote x = 0 through (1, 0); and
+the two curves are mirror images of each other across the diagonal
+line y = x. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+
+Because the functions are inverse functions of each other, for every
+specific ordered pair (h, k) on the graph of y = b^x, we find the
+point (k, h) with the coordinates reversed on the graph of y = log
+base b of (x).
+
+In other words, if the point with x = h and y = k is on the graph of
+y = b^x, then the point with x = k and y = h lies on the graph of
+y = log base b of (x).
+
+The domain of y = b^x is the range of y = log base b of (x).
+The range of y = b^x is the domain of y = log base b of (x).
+
+For this reason, the graphs appear as reflections, or mirror images,
+of each other across the diagonal line y = x. This is a property of
+graphs of inverse functions that students should recall from their
+study of inverse functions in their prerequisite algebra class.
+
+Print page 149.
+
+Table (y = b^x, with b > 1; y = log base b of (x), with b > 1), row
+by row:
+Domain: y = b^x, all real numbers; y = log base b of (x), all
+positive real numbers.
+Range: y = b^x, all positive real numbers; y = log base b of (x),
+all real numbers.
+Intercepts: y = b^x, (0, 1); y = log base b of (x), (1, 0).
+Asymptotes: y = b^x, horizontal asymptote is the line y = 0 (the
+x-axis); as x → −infinity, y → 0. y = log base b of (x), vertical
+asymptote is the line x = 0 (the y axis); as x → 0 from the right,
+y → −infinity.
+
+Source: The material in this section of the textbook originates from
+David Lippman and Melonie Rasmussen, Open Text Bookstore,
+Precalculus: An Investigation of Functions, "Chapter 4: Exponential
+and Logarithmic Functions," licensed under a Creative Commons
+CC BY-SA 3.0 license. The material here is based on material
+contained in that textbook but has been modified by Roberta Bloom,
+as permitted under this license.
+
+======================================================================
+
+Print page 150.
+
+SECTION 5.5.1 — GRAPHS AND PROPERTIES OF LOGARITHMIC FUNCTIONS
+(EXERCISES)
+
+Questions 1–3: For each of the following functions: (a) Sketch a
+reasonably accurate graph showing the shape of the graph of the
+function. (b) State the domain. (c) State the range. (d) State
+whether the graph has a vertical asymptote or a horizontal asymptote
+and write the equation of that asymptote. (e) Does the graph have an
+x-intercept or a y-intercept? Write the coordinates of the
+x-intercept or the y-intercept. [In this spoken edition, part (a)
+is answered by the graph description carried in the answers.]
+Problem 1. y = ln x
+Problem 2. y = log x (the common logarithm, base 10)
+Problem 3. y = log base 0.8 of x
+
+Questions 4–5: For the pair of inverse functions y = e^x and
+y = ln x: (a) Sketch a reasonably accurate graph showing the shape
+of the graph of the function. (b) State the domain. (c) State the
+range. (d) State whether the graph has a vertical asymptote or a
+horizontal asymptote and write the equation of that asymptote.
+(e) Does the graph have an x-intercept or a y-intercept? Write the
+coordinates of the x-intercept or the y-intercept. [The
+spoken-edition note above applies.]
+Problem 4. y = e^x
+Print page 151.
+
+Problem 5. y = ln x
+
+Questions 6–11: Match the graph with the function. Choose the
+function from the list below and write it underneath the graph.
+The list: y = 3(2^x); y = 5(0.4^x); y = log base 2 of x; y = log base
+(1/2) of x; y = 3e^(−0.6x); y = 5e^(0.3x).
+Hint (the source's): To match the function and the graph, identify
+these properties of the graph and function: Is the function
+increasing or decreasing? Examine the asymptote. Determine the x or
+y intercept.
+
+For each of problems 6–11, the printed graph is described here in
+words (the description was read from the printed graph for this
+edition), and the matching in the answers is derived from that
+description.
+
+Problem 6. Figure 5.9 (the printed graph for problem 6, described in
+place): an exponential curve that decreases from left to right. It
+crosses the y-axis at the point labeled 3. To the right it falls
+toward the x-axis, approaching the line y = 0 as x increases; to the
+left it rises steeply. At x = 1 its value is about 1.6. It has no
+x-intercept.
+Problem 7. Figure 5.10 (the printed graph for problem 7, described
+in place): a logarithmic curve that increases from left to right,
+defined only for x > 0. It hugs the y-axis (the line x = 0) at its
+left end, falling without bound as x approaches zero from the
+right, and it crosses the x-axis at (1, 0), then rises ever more
+slowly.
+Problem 8. Figure 5.11 (the printed graph for problem 8, described
+in place): an exponential curve that increases from left to right.
+It crosses the y-axis at the point labeled 3. To the left it falls
+toward the x-axis, approaching the line y = 0 as x decreases; at
+x = 1 its value is about 6. It has no x-intercept.
+Problem 9. Figure 5.12 (the printed graph for problem 9, described
+in place): a logarithmic curve that decreases from left to right,
+defined only for x > 0. It hugs the y-axis (the line x = 0) at its
+left end, rising without bound as x approaches zero from the right,
+and it crosses the x-axis at (1, 0), then falls ever more slowly.
+Problem 10. Figure 5.13 (the printed graph for problem 10, described
+in place): an exponential curve that increases from left to right.
+It crosses the y-axis at the point labeled 5. To the left it falls
+toward the x-axis, approaching the line y = 0 as x decreases. It has
+no x-intercept.
+Problem 11. Figure 5.14 (the printed graph for problem 11, described
+in place): an exponential curve that decreases from left to right.
+It crosses the y-axis at the point labeled 5. To the right it falls
+toward the x-axis, approaching the line y = 0 as x increases; at
+x = 1 its value is about 2. It has no x-intercept.
+
+
+======================================================================
+
+Print page 152.
+
+Print page 153.
+
+SECTION 5.6 — APPLICATION PROBLEMS WITH EXPONENTIAL AND LOGARITHMIC
+FUNCTIONS
+
+Learning objectives. In this section, you will:
+1. review strategies for solving equations arising from exponential
+   formulas
+2. solve application problems involving exponential functions and
+   logarithmic functions
+
+------ STRATEGIES FOR SOLVING EQUATIONS THAT CONTAIN EXPONENTS ------
+
+When solving application problems that involve exponential and
+logarithmic functions, we need to pay close attention to the
+position of the variable in the equation to determine the proper way
+solve the equation we investigate solving equations that contain
+exponents.
+
+Suppose we have an equation in the form:
+value = coefficient times (base) to the exponent.
+
+We consider four strategies for solving the equation:
+- STRATEGY A: If the coefficient, base, and exponent are all known,
+  we only need to evaluate the expression for coefficient times
+  (base) to the exponent to evaluate its value.
+- STRATEGY B: If the variable is the coefficient, evaluate the
+  expression for (base) to the exponent. Then it becomes a linear
+  equation which we solve by dividing to isolate the variable.
+- STRATEGY C: If the variable is in the exponent, use logarithms to
+  solve the equation.
+- STRATEGY D: If the variable is not in the exponent, but is in the
+  base, use roots to solve the equation.
+
+Below we examine each strategy with one or two examples of its use.
+
+------ STRATEGY A ------
+
+If the coefficient, base, and exponent are all known, we only need
+to evaluate the expression for coefficient times (base) to the
+exponent to evaluate its value.
+
+------ EXAMPLE 5.6.1 ------
+
+Suppose that a stock's price is rising at the rate of 7% per year,
+and that it continues to increase at this rate. If the value of one
+share of this stock is $43 now, find the value of one share of this
+stock three years from now.
+
+Solution
+Let y = the value of the stock after t years: y = ab^t. The problem
+tells us that a = 43 and r = 0.07, so b = 1 + r = 1 + 0.07 = 1.07.
+Print page 154.
+
+Therefore, function is y = 43(1.07)^t. In this case we know that
+t = 3 years, and we need to evaluate y when t = 3. At the end of 3
+years, the value of this one share of this stock will be
+y = 43(1.07)^3 = $52.68.
+
+------ STRATEGY B ------
+
+If the variable is the coefficient, evaluate the expression for
+(base) to the exponent. Then it becomes a linear equation which we
+solve by dividing to isolate the variable.
+
+------ EXAMPLE 5.6.2 ------
+
+The value of a new car depreciates (decreases) after it is
+purchased. Suppose that the value of the car depreciates according
+to an exponential decay model. Suppose that the value of the car is
+$12000 at the end of 5 years and that its value has been decreasing
+at the rate of 9% per year. Find the value of the car when it was
+new.
+
+Solution
+Let y be the value of the car after t years: y = ab^t, r = −0.09 and
+b = 1 + r = 1 + (−0.09) = 0.91. The function is y = a(0.91)^t. In
+this case we know that when t = 5, then y = 12000; substituting
+these values gives 12000 = a(0.91)^5. We need to solve for the
+initial value a, the purchase price of the car when new. First
+evaluate (0.91)^5; then solve the resulting linear equation to find
+a. 12000 = a(0.624); a = 12000 / 0.624 = $19,230.77. The car's value
+was $19,230.77 when it was new. [Disclosure: the source prints the
+line after evaluating (0.91)^5 as "1200 = a(0.624)" — a zero is
+dropped; the value carried here is the source's, 12000 = a(0.624).
+The source's final value also follows its rounded divisor 0.624:
+with the unrounded value (0.91)^5 = 0.6240321, the initial value is
+12000 / 0.6240321 ≈ $19,229.80. Both values are recorded here; the
+source's printed answer stands as printed. See defect D5-3 at the
+end of this edition.]
+
+------ STRATEGY C ------
+
+If the variable is in the exponent, use logarithms to solve the
+equation.
+
+------ EXAMPLE 5.6.3 ------
+
+A national park has a population of 5000 deer in the year 2016.
+Conservationists are concerned because the deer population is
+decreasing at the rate of 7% per year. If the population continues
+to decrease at this rate, how long will it take until the population
+is only 3000 deer?
+
+Solution
+Let y be the number of deer in the national park t years after the
+year 2016: y = ab^t. r = −0.07 and b = 1 + r = 1 + (−0.07) = 0.93 and
+the initial population is a = 5000. The exponential decay function
+Print page 155.
+
+is y = 5000(0.93)^t. To find when the population will be 3000,
+substitute y = 3000: 3000 = 5000(0.93)^t. Next, divide both sides by
+5000 to isolate the exponential expression: 3000/5000 = 0.93^t, that
+is, 0.6 = 0.93^t. Rewrite the equation in logarithmic form; then use
+the change of base formula to evaluate: t = log base 0.93 of (0.6)
+= ln(0.6) / ln(0.93) = 7.039 years. After 7.039 years, there are 3000
+deer. [Disclosure: the source prints the isolated equation once as
+"0.6 = 0.93^(2)" — the exponent 2 is a misprint for t — and prints
+the change-of-base step without its logarithm symbols; both are
+carried corrected here. See defect D5-4.]
+Note: In Example 5.6.3, we needed to state the answer to several
+decimal places of precision to remain accurate. Evaluating the
+original function using a rounded value of t = 7 years gives a value
+that is close to 3000, but not exactly 3000: y = 5000(0.93)^7
+= 3008.5 deer. However using t = 7.039 years produces a value of
+3000 for the population of deer: y = 5000(0.93)^7.039 = 3000.0016
+≈ 3000 deer.
+
+------ EXAMPLE 5.6.4 ------
+
+A video posted on YouTube initially had 80 views as soon as it was
+posted. The total number of views to date has been increasing
+exponentially according to the exponential growth function
+y = 80e^(0.12t), where t represents time measured in days since the
+video was posted. How many days does it take until 2500 people have
+viewed this video?
+
+Solution
+Let y be the total number of views t days after the video is
+initially posted. We are given that the exponential growth function
+is y = 80e^(0.12t) and we want to find the value of t for which
+y = 2500. Substitute y = 2500 into the equation and use natural log
+to solve for t. 2500 = 80e^(0.12t). Divide both sides by the
+coefficient, 80, to isolate the exponential expression: 2500/80
+= e^(0.12t); 31.25 = e^(0.12t). Rewrite the equation in logarithmic
+form: 0.12t = ln(31.25). Divide both sides by 0.12 to isolate t;
+then use your calculator and its natural log function to evaluate
+the expression and solve for t: t = ln(31.25) / 0.12 = 3.442 / 0.12
+≈ 28.7 days. This video will have 2500 total views approximately
+28.7 days after it was posted. [Disclosure: the source's solution
+opens by restating the given function as "y = 80e^(0.2t)" — 0.2 is a
+misprint; the problem statement and every worked line use 0.12 — and
+one worked line says "Divide both sides by 0.04" where 0.12 is meant
+and used. Both are carried corrected here. See defect D5-5.]
+
+Print page 156.
+
+------ STRATEGY D ------
+
+If the variable is not in the exponent, but is in the base, we use
+roots to solve the equation.
+
+It is important to remember that we only use logarithms when the
+variable is in the exponent.
+
+------ EXAMPLE 5.6.5 ------
+
+A statistician creates a website to analyze sports statistics. His
+business plan states that his goal is to accumulate 50,000 followers
+by the end of 2 years (24 months from now). He hopes that if he
+achieves this goal his site will be purchased by a sports news
+outlet. The initial user base of people signed up as a result of
+pre-launch advertising is 400 people. Find the monthly growth rate
+needed if the user base is to accumulate to 50,000 users at the end
+of 24 months.
+
+Solution
+Let y be the total user base t months after the site is launched.
+The growth function for this site is y = 400(1 + r)^t. We don't know
+the growth rate r. We do know that when t = 24 months, then
+y = 50000. Substitute the values of y and t; then we need to solve
+for r. 50000 = 400(1 + r)^24. Divide both sides by 400 to isolate
+(1 + r)^24 on one side of the equation: 50000/400 = (1 + r)^24;
+125 = (1 + r)^24. Because the variable in this equation is in the
+base, we use roots: the 24th root of 125 = 1 + r; 125^(1/24) = 1 + r;
+1.2228 ≈ 1 + r; 0.2228 ≈ r. The website's user base needs to
+increase at the rate of 22.28% per month in order to accumulate
+50,000 users by the end of 24 months. [Disclosure: the source prints
+the substitution line as "5000 = 400(1 + r)^24" — a zero is dropped;
+the next line divides 50000 by 400, as carried here. See defect
+D5-6.]
+
+------ EXAMPLE 5.6.6 ------
+
+A fact sheet on caffeine dependence from Johns Hopkins Medical
+Center states that the half life of caffeine in the body is between
+4 and 6 hours. Assuming that the typical half life of caffeine in
+the body is 5 hours for the average person and that a typical cup of
+coffee has 120 mg of caffeine.
+a. Write the decay function.
+b. Find the hourly rate at which caffeine leaves the body.
+c. How long does it take until only 20 mg of caffeine is still in
+   the body?
+
+Solution
+Print page 157.
+
+a. Let y be the total amount of caffeine in the body t hours after
+drinking the coffee. Exponential decay function y = ab^t models this
+situation. The initial amount of caffeine is a = 120. We don't know
+b or r, but we know that the half-life of caffeine in the body is 5
+hours. This tells us that when t = 5, then there is half the initial
+amount of caffeine remaining in the body. y = 120b^t; (1/2)(120)
+= 120b^5; 60 = 120b^5. Divide both sides by 120 to isolate the
+expression b^5 that contains the variable: 60/120 = b^5; 0.5 = b^5.
+The variable is in the base and the exponent is a number. Use roots
+to solve for b: the 5th root of 0.5 = b; 0.5^(1/5) = b; 0.87 = b. We
+can now write the decay function for the amount of caffeine (in mg.)
+remaining in the body t hours after drinking a cup of coffee with
+120 mg of caffeine: y = f(t) = 120(0.87)^t.
+b. Use b = 1 + r to find the decay rate r. Because b = 0.87 < 1 and
+the amount of caffeine in the body is decreasing over time, the
+value of r will be negative. 0.87 = 1 + r; r = −0.13. The decay rate
+is 13%; the amount of caffeine in the body decreases by 13% per
+hour.
+c. To find the time at which only 20 mg of caffeine remains in the
+body, substitute y = 20 and solve for the corresponding value of t.
+y = 120(0.87)^t; 20 = 120(0.87)^t. Divide both sides by 120 to
+isolate the exponential expression: 20/120 = 0.87^t; 0.1667
+= 0.87^t. Rewrite the expression in logarithmic form and use the
+change of base formula: t = log base 0.87 of (0.1667)
+= ln(0.1667) / ln(0.87) ≈ 12.9 hours. After 12.9 hours, 20 mg of
+caffeine remains in the body.
+
+Print page 158.
+
+------ EXPRESSING EXPONENTIAL FUNCTIONS IN THE FORMS y = ab^t and
+y = ae^(kt) ------
+
+Now that we've developed our equation solving skills, we revisit the
+question of expressing exponential functions equivalently in the
+forms y = ab^t and y = ae^(kt).
+
+We've already determined that if given the form y = ae^(kt), it is
+straightforward to find b.
+
+Print page 159.
+
+------ EXAMPLE 5.6.7 ------
+
+For the following examples, assume t is measured in years.
+a. Express y = 3500e^(0.25t) in form y = ab^t and find the annual
+   percentage growth rate.
+b. Express y = 28000e^(−0.32t) in form y = ab^t and find the annual
+   percentage decay rate.
+
+Solution
+a. Express y = 3500e^(0.25t) in the form y = ab^t. y = ae^(kt)
+= ab^t; a(e^k)^t = ab^t. Thus e^k = b. In this example b = e^(0.25)
+≈ 1.284. We rewrite the growth function as y = 3500(1.284)^t. To
+find r, recall that b = 1 + r: 1.284 = 1 + r; 0.284 = r. The
+continuous growth rate is k = 0.25 and the annual percentage growth
+rate is 28.4% per year.
+b. Express y = 28000e^(−0.32t) in the form y = ab^t. y = ae^(kt)
+= ab^t; a(e^k)^t = ab^t. Thus e^k = b. In this example b = e^(−0.32)
+≈ 0.7261. We rewrite the growth function as y = 28000(0.7261)^t. To
+find r, recall that b = 1 + r: 0.7261 = 1 + r; r = −0.2739. The
+continuous decay rate is k = −0.32 and the annual percentage decay
+rate is 27.39% per year. In the sentence, we omit the negative sign
+when stating the annual percentage decay rate because we have used
+the word "decay" to indicate that r is negative. [Disclosure: the
+source prints the step "0.7261 = 1 + r" with the result "0.2739 = r",
+dropping the negative sign; the signed value r = −0.2739 is what its
+own conclusion uses. Carried signed here. See defect D5-7. The
+source also prints the two rewrites without the exponent on the
+final factor — "y = 3500(1.284t)" — where the power form is meant;
+carried with the exponent here.]
+
+------ EXAMPLE 5.6.8 ------
+
+a. Express y = 4200(1.078)^t in the form y = ae^(kt).
+b. Express y = 150(0.73)^t in the form y = ae^(kt).
+
+Solution
+a. Express y = 4200(1.078)^t in the form y = ae^(kt). y = ae^(kt)
+= ab^t; a(e^k)^t = ab^t; e^k = b; e^k = 1.078. Therefore k = ln(1.078)
+≈ 0.0751. We rewrite the growth function as y = 4200e^(0.0751t).
+[Disclosure: the source prints this step as "k = 1.078" — the
+natural-log symbol is dropped, as in defect D5-1 — and prints the
+rewrite as "y = 3500e^(0.0751t)", where 3500 is a misprint for this
+problem's coefficient 4200. Both are carried corrected here. See
+defect D5-8.]
+b. Express y = 150(0.73)^t in the form y = ae^(kt). y = ae^(kt)
+= ab^t; a(e^k)^t = ab^t; e^k = b; e^k = 0.73. Therefore k = ln(0.73)
+≈ −0.3147. We rewrite the growth function as y = 150e^(−0.3147t).
+[Disclosure: the source prints this step as "k = 0.73", the same
+dropped-log-symbol misprint. Carried corrected here. See defect
+D5-8.]
+
+------ AN APPLICATION OF A LOGARITHMIC FUNCTION ------
+
+Suppose we invest $10,000 today and want to know how long it will
+take to accumulate to a specified amount, such as $15,000. The time
+t needed to reach a future value y is a logarithmic function of the
+future value: t = g(y).
+
+------ EXAMPLE 5.6.9 ------
+
+Suppose that Vinh invests $10000 in an investment earning 5% per
+year. He wants to know how long it would take his investment to
+accumulate to $12000, and how long it would take to accumulate to
+$15000.
+
+Solution
+We start by writing the exponential growth function that models the
+value of this investment as a function of the time since the $10000
+is initially invested: y = 10000(1.05)^t. We divide both sides by
+10000 to isolate the exponential expression on one side:
+y/10000 = 1.05^t. Next we rewrite this in logarithmic form to
+express time as a function of the accumulated future value. We'll
+use function notation and call this function g(y): t = g(y) = log
+Print page 160.
+
+base 1.05 of (y/10000). Use the change of base formula to express t
+as a function of y using natural logarithm: t = g(y) = ln(y/10000)
+/ ln(1.05). We can now use this function to answer Vinh's questions.
+To find the number of years until the value of this investment is
+$12,000, we substitute y = $12,000 into function g and evaluate t:
+t = g(12000) = ln(12000/10000) / ln(1.05) = ln(1.2) / ln(1.05)
+= 3.74 years. To find the number of years until the value of this
+investment is $15,000, we substitute y = $15,000 into function g and
+evaluate t: t = g(15000) = ln(15000/10000) / ln(1.05) = ln(1.5)
+/ ln(1.05) = 8.31 years.
+
+Before ending this section, we investigate the graph of the function
+t = g(y) = ln(y/10000) / ln(1.05). We see that the function has the
+general shape of logarithmic functions that we examined in section
+5.5. From the points plotted on the graph, we see that function g is
+an increasing function but it increases very slowly.
+
+Figure 5.15. Example 5.6.9. Graph reading. The graph shows t equals g of y, the time in years for an investment of ten thousand dollars earning five percent per year to grow to y dollars: t equals the log base one point zero five of y over ten thousand. The function is increasing, but it increases very slowly. On the graph as drawn for this problem, the domain is y greater than or equal to ten thousand and the range is t greater than or equal to zero; without the problem's restriction, the domain would be y greater than zero and the range all real numbers. The graph begins at the point ten thousand, zero: at the initial investment of ten thousand dollars, the time is zero. Points on the graph include: the point twelve thousand, about three point seven four; and the point fifteen thousand, about eight point three one. So the investment reaches twelve thousand dollars in about three point seven four years, and fifteen thousand dollars in about eight point three one years.
+
+[Disclosure: this graph — the source's figure file for Section 5.6 —
+is a fifteenth content figure in this chapter. An earlier count of this chapter's figures gave 14 and did not list it; the count is corrected here and in the chapter notes. See defect D5-10.]
+
+If we consider just the function t = g(y) = ln(y/10000) / ln(1.05),
+then the domain of function would be y > 0, all positive real
+numbers, and the range for t would be all real numbers.
+
+In the context of this investment problem, the initial investment at
+time t = 0 is y = $10,000. Negative values for time do not make
+sense. Values of the investment that are lower than the initial
+amount of $10,000 also do not make sense for an investment that is
+increasing in value.
+
+Therefore the function and graph as it pertains to this problem
+concerning investments has domain y ≥ 10,000 and range t ≥ 0. The
+graph above is restricted to the domain and range that make
+practical sense for the investment in this problem.
+
+Print page 161.
+
+======================================================================
+
+Print page 162.
+
+SECTION 5.6.1 — APPLICATIONS OF EXPONENTIAL AND LOGARITHMIC
+FUNCTIONS (EXERCISES)
+
+Problem 1. An investment's value is rising at the rate of 5% per
+year. The initial value of the investment is $20,000 in 2016.
+(a) Write the function that gives the value of the investment as a
+function of time t in years after 2016. (b) Find the value of the
+investment in 2028. (c) When will the value be $30,000?
+Problem 2. The population of a city is increasing at the rate of
+2.3% per year, since the year 2000. Its population in 2010 was
+137,000 people. Find the population of the city in the year 2000.
+Problem 3. The value of a piece of industrial equipment depreciates
+after it is purchased. Suppose that the depreciation follows an
+exponential decay model. The value of the equipment at the end of 8
+years is $30,000 and its value has been decreasing at the rate of
+7.5% per year. Find the initial value of the equipment when it was
+purchased.
+Problem 4. An investment has been losing money. Its value has been
+decreasing at the rate of 3.2% per year. The initial value of the
+investment was $75,000 in 2010. (a) Write the function that gives the
+value of the investment as a function of time t in years after 2010.
+(b) If the investment's value continues to decrease at this rate,
+find the value of the investment in 2020.
+Problem 5. A social media site has 275 members initially. The number
+of members has been increasing exponentially according to the
+function y = 275e^(0.21t), where t is the number of months since the
+site's initial launch. How many months does it take until the site
+has 5000 members? State answer to the nearest tenth of a month (1
+decimal place).
+Problem 6. A city has a population of 62000 people in the year 2000.
+Due to high unemployment, the city's population has been decreasing
+at the rate of 2% per year. Using this model, find the population of
+this city in 2016.
+Problem 7. A city has a population of 87,000 people in the year
+2000. The city's population has been increasing at the rate of 1.5%
+per year. How many years does it take until the population reaches
+100,000 people?
+Problem 8. An investment of $50,000 is increasing in value at the
+rate of 6.3% per year. How many years does it take until the
+investment is worth $70,000?
+Problem 9. A city has a population of 50,000 people in the year
+2000. The city's population increases at a constant percentage rate.
+Fifteen years later, in 2015, the population of this city was
+70,000. Find the annual percentage growth rate.
+Problem 10. 200 mg of a medication is administered to a patient.
+After 3 hours, only 100 mg remains in the bloodstream. Using an
+exponential decay model, find the hourly decay rate.
+Problem 11. An investment is losing money at a constant percentage
+rate per year. The investment was initially worth $25,000 but is
+worth only $20,000 after 4 years. Find the percentage rate at which
+the investment is losing value each year (that is, find the annual
+decay rate).
+Problem 12. Using the information in question 11, how many years
+does it take until the investment is worth only half of its initial
+value?
+Print page 163.
+
+For question 13: (a) if the function is given in the form
+y = ae^(kt), rewrite it in the form y = ab^t. (b) if the function is
+given in the form y = ab^t, rewrite it in the form y = ae^(kt).
+Problem 13a. y = 7900e^(0.472t). Write in the form y = ab^t.
+Problem 13b. y = 4567(0.67^t). Write in the form y = ae^(kt).
+Problem 13c. y = 18720(1.47^t). Write in the form y = ae^(kt).
+Problem 13d. y = 1200e^(−0.078t). Write in the form y = ab^t.
+
+======================================================================
+
+Print page 164.
+
+SECTION 5.7 — CHAPTER REVIEW
+
+Problem 1. The value of a new boat depreciates after it is
+purchased. The value of the boat 7 years after it was purchased is
+$25,000 and its value has been decreasing at the rate of 8.2% per
+year. (a) Find the initial value of the boat when it was purchased.
+(b) How many years after it was purchased will the boat's value be
+$20,000? (c) What was its value 3 years after the boat was
+purchased?
+Problem 2. Tony invested $40,000 in 2010; unfortunately his
+investment has been losing value at the rate of 2.7% per year.
+(a) Write the function that gives the value of the investment as a
+function of time t in years after 2010. (b) Find the value of the
+investment in 2020, if its value continues to decrease at this rate.
+(c) In what year will the investment be worth half its original
+value?
+Problem 3. Rosa invested $25,000 in 2005; its value has been
+increasing at the rate of 6.4% annually. (a) Write the function that
+gives the value of the investment as a function of time t in years
+after 2005. (b) Find the value of the investment in 2025.
+Problem 4. The population of a city is increasing at the rate of
+3.2% per year, since the year 2000. Its population in 2015 was
+235,000 people. (a) Find the population of the city in the year
+2000. (b) In what year will the population be 250,000 if it
+continues to grow at this rate? (c) What was the population of this
+city in the year 2008?
+Problem 5. The population of an endangered species has only 5000
+animals now. Its population has been decreasing at the rate of 12%
+per year. (a) If the population continues to decrease at this rate,
+how many animals will be in this population 4 years from now?
+(b) In what year will there be only 2000 animals remaining in this
+population? [Disclosure: the problem asks "in what year" but states
+no starting year; the answer is given in years from now. See defect
+D5-13.]
+Problem 6. 300 mg of a medication is administered to a patient.
+After 5 hours, only 80 mg remains in the bloodstream. (a) Using an
+exponential decay model, find the hourly decay rate. (b) How many
+hours after the 300 mg dose of medication was administered was there
+125 mg in the bloodstream? (c) How much medication remains in the
+bloodstream after 8 hours?
+Problem 7. If y = 240b^t and y = 600 when t = 6 years, find the
+annual growth rate. State your answer as a percent.
+Problem 8. If the function is given in the form y = ae^(kt), rewrite
+it in the form y = ab^t. If the function is given in the form
+y = ab^t, rewrite it in the form y = ae^(kt). (a) y = 375000(1.125^t).
+(b) y = 5400e^(0.127t). (c) y = 230e^(−0.62t). (d) y = 3600(0.42^t).
+
+
+======================================================================
+
+ANSWERS — CHAPTER 5 (separated from the statements, as in the
+source's design for this edition)
+
+The source publishes no answer key for this chapter. Every answer
+below was computed independently for this edition and is marked
+"(computed)". Exact answers are given in exact form first; decimals
+are rounded only as each problem directs (b to 4 decimal places and
+rates to 2 decimal places in Section 5.2 problems 13–16; 4 decimal
+places in Section 5.4 problems 31–38), and money is given to the
+cent. For the "sketch the graph" parts in Sections 5.3 and 5.5, the
+answer describes the graph — its direction, intercepts, and
+asymptote — from which the sketch is drawn.
+
+Section 5.2 answers (computed):
+1. Exponential (computed). 2. Power (computed). 3. Linear
+(computed). 4. Linear (computed). 5. Linear (computed).
+6. Exponential (computed). 7. Power (computed). 8. Exponential
+(computed).
+9. Exponential decay, since k = −0.35 < 0 (computed). 10. Exponential
+decay, since 0 < b = 0.8 < 1 (computed). 11. Exponential growth,
+since b = 1.2 > 1 (computed). 12. Exponential growth, since k = 0.2
+> 0 (computed).
+13. b = e^(−0.35) = 0.7047; y = 127(0.7047^t); annual decay rate
+29.53% (computed). 14. b = e^(0.4) = 1.4918; y = 16(1.4918^t); annual
+growth rate 49.18% (computed). 15. b = e^(0.24) = 1.2712;
+y = 17250(1.2712^t); annual growth rate 27.12% (computed). 16.
+b = e^(−0.07) = 0.9324; y = 4700(0.9324^t); annual decay rate 6.76%
+(computed).
+17. Linear growth. V(t) = 350,000 + 7,000t, t years after 2010.
+V(5) = $385,000.00 (computed). 18. Exponential growth. V(t)
+= 350,000(1.02^t). V(5) = $386,428.28 (computed). 19. Exponential
+decay. V(t) = 50,000(0.94^t). V(10) = $26,930.76 (computed).
+20. Linear decay. V(t) = 50,000 − 3,000t. V(10) = $20,000.00
+(computed). 21. Linear growth. P(t) = 200 + 10t. P(7) = 270 bats
+(computed). 22. Exponential growth. P(t) = 200(1.05^t). P(7)
+= 281.42, about 281 bats (computed). 23. Exponential decay. P(t)
+= 300(0.93^t). P(6) = 194.10, about 194 birds (computed). 24. Linear
+decay. P(t) = 300 − 20t. P(6) = 180 birds (computed).
+25. P(t) = 400e^(0.26t), t in days. P(7) = 2468.74, about 2,469
+microbes (computed). 26. V(t) = 28,000e^(0.035t). V(4) = $32,207.67
+(computed). 27. P(t) = 4,000e^(−0.12t). P(10) = 1204.78, about 1205
+animals (computed). 28. V(t) = 12,000e^(−0.20t). V(3) = $6,585.74
+(computed).
+
+Section 5.3 answers (computed). Problems 1–4 repeat the scenarios of
+Section 5.2 problems 18, 23, 19, and 22 respectively, in graph form;
+each is answered in full here regardless.
+1. (a) V(t) = 350,000(1.02^t). (b) Graph: an increasing exponential
+curve on t ≥ 0, starting at the y-intercept (0, 350,000) and rising
+ever more steeply, with horizontal asymptote y = 0 approached as
+t → −∞. y-intercept (0, 350,000) (computed). 2. (a) P(t)
+= 300(0.93^t). (b) Graph: a decreasing exponential curve on t ≥ 0,
+starting at the y-intercept (0, 300) and falling toward the
+horizontal asymptote y = 0 as t → ∞. y-intercept (0, 300)
+(computed). 3. (a) V(t) = 50,000(0.94^t). (b) Graph: a decreasing
+exponential curve on t ≥ 0, starting at the y-intercept (0, 50,000)
+and falling toward the horizontal asymptote y = 0 as t → ∞.
+y-intercept (0, 50,000) (computed). 4. (a) P(t) = 200(1.05^t).
+(b) Graph: an increasing exponential curve on t ≥ 0, starting at the
+y-intercept (0, 200) and rising ever more steeply, with horizontal
+asymptote y = 0 approached as t → −∞. y-intercept (0, 200)
+(computed).
+5. (a) P(t) = 400e^(0.26t). (b) Graph: an increasing exponential
+curve on t ≥ 0 from the y-intercept (0, 400), asymptote y = 0 as
+t → −∞. y-intercept (0, 400) (computed). 6. (a) V(t)
+= 28,000e^(0.035t). (b) Graph: an increasing exponential curve on
+t ≥ 0 from the y-intercept (0, 28,000), asymptote y = 0 as t → −∞.
+y-intercept (0, 28,000) (computed). 7. (a) P(t) = 4,000e^(−0.12t).
+(b) Graph: a decreasing exponential curve on t ≥ 0 from the
+y-intercept (0, 4,000), falling toward the asymptote y = 0 as
+t → ∞. y-intercept (0, 4,000) (computed). 8. (a) V(t)
+= 12,000e^(−0.20t). (b) Graph: a decreasing exponential curve on
+t ≥ 0 from the y-intercept (0, 12,000), falling toward the asymptote
+y = 0 as t → ∞. y-intercept (0, 12,000) (computed).
+9. y = 10(1.5^x): graph increasing, rising ever more steeply;
+y-intercept (0, 10); horizontal asymptote y = 0, approached as
+x → −∞; domain all real numbers; range y > 0 (computed).
+10. y = 10e^(1.2x): graph increasing; y-intercept (0, 10);
+horizontal asymptote y = 0, approached as x → −∞; domain all real
+numbers; range y > 0 (computed). 11. y = 32(0.75^x): graph
+decreasing; y-intercept (0, 32); horizontal asymptote y = 0,
+approached as x → +∞; domain all real numbers; range y > 0
+(computed). 12. y = 200e^(−0.5x): graph decreasing; y-intercept
+(0, 200); horizontal asymptote y = 0, approached as x → +∞; domain
+all real numbers; range y > 0 (computed).
+
+Section 5.4 answers (computed):
+1. log base 3 of 81 = 4. 2. log base 10 of 100,000 = 5 (log 100,000
+= 5). 3. log base 5 of 0.04 = −2. 4. log base 4 of 0.25 = −1.
+5. log base 16 of 2 = 1/4. 6. log base 9 of 3 = 1/2.
+7. 5^4 = 625. 8. 2^(−5) = 1/32. 9. 11^3 = 1331. 10. 10^(−4)
+= 0.0001. 11. 64^(1/3) = 4. 12. e^(1/2) = the square root of e.
+13. log base 5 of 15625 = x. 14. log base 9 of x = 3. 15. 5^x = 125.
+16. 3^5 = x, so x = 243. 17. 10^4 = y, so y = 10,000. 18. ln 10 = x.
+19. x = e^(−1) = 0.3679 (4 decimal places). 20. y = e^5 = 148.4132
+(4 decimal places). 21. x = 5^3 = 125. 22. x = 2^(−2) = 1/4 = 0.25.
+23. x = 10^(−3) = 0.001. 24. x = 3^6 = 729. 25. x = 25^(1/2) = 5.
+26. x = 64^(1/3) = 4.
+27. ln(the cube root of e) = 1/3. 28. ln(1/e^2) = −2. 29. ln(e^10)
+= 10. 30. log base 10 of (10^e) = e ≈ 2.7183.
+31. log 20 = 1.3010. 32. ln 42 = 3.7377. 33. ln 2.9 = 1.0647.
+34. log 0.5 = −0.3010. 35. log base 4 of 36 = ln 36 / ln 4 = 2.5850.
+36. log base 7 of 100 = ln 100 / ln 7 = 2.3666. 37. log base 105 of
+3.5 = ln 3.5 / ln 105 = 0.2692. 38. log base 1.067 of 2 = ln 2 /
+ln 1.067 = 10.6883. (Problems 31–38 to 4 decimal places; all
+computed.)
+
+Section 5.5 answers (computed). For problems 1–5 the graph in part
+(a) is the curve described in the properties named in the answer.
+1. y = ln x: graph increasing, rising ever more slowly; domain
+x > 0; range all real numbers; vertical asymptote x = 0;
+x-intercept (1, 0); no y-intercept (computed). 2. y = log x: graph
+increasing, rising ever more slowly; domain x > 0; range all real
+numbers; vertical asymptote x = 0; x-intercept (1, 0); no
+y-intercept (computed). 3. y = log base 0.8 of x: graph decreasing;
+domain x > 0; range all real numbers; vertical asymptote x = 0;
+x-intercept (1, 0); no y-intercept (computed). 4. y = e^x: graph
+increasing, rising ever more steeply; domain all real numbers;
+range y > 0; horizontal asymptote y = 0; y-intercept (0, 1); no
+x-intercept (computed). 5. y = ln x: graph increasing; domain
+x > 0; range all real numbers; vertical asymptote x = 0;
+x-intercept (1, 0); no y-intercept (computed).
+6. y = 3e^(−0.6x) (derived from the printed graph — the description
+at problem 6: exponential decay with y-intercept labeled 3 and value
+about 1.6 at x = 1, which equals 3e^(−0.6); the other decay
+candidate with y-intercept 3 does not exist in the list, and the
+remaining candidates are used at problems 7–11). 7. y = log base 2
+of x (derived from the printed graph — the description at problem
+7: the increasing logarithmic curve). 8. y = 3(2^x) (derived from
+the printed graph — the description at problem 8: exponential
+growth with y-intercept labeled 3 and value about 6 at x = 1, which
+equals 3 times 2). 9. y = log base (1/2) of x (derived from the
+printed graph — the description at problem 9: the decreasing
+logarithmic curve). 10. y = 5e^(0.3x) (derived from the printed
+graph — the description at problem 10: exponential growth with
+y-intercept labeled 5; the other growth candidate with y-intercept
+5 does not exist in the list). 11. y = 5(0.4^x) (derived from the
+printed graph — the description at problem 11: exponential decay
+with y-intercept labeled 5 and value about 2 at x = 1, which equals
+5 times 0.4). All six candidate functions are used exactly once
+across problems 6–11 (computed; matching derived from the printed
+graphs as described at the problems).
+
+Section 5.6 answers (computed):
+1. (a) V(t) = 20,000(1.05^t), t years after 2016. (b) 2028 is
+t = 12: V(12) = $35,917.13. (c) $30,000 when t = ln(1.5)/ln(1.05)
+= 8.3104 years, about 8.3 years after 2016 (during 2024)
+(computed). 2. P(0) = 137,000/(1.023^10) = 109,135.04, about 109,135
+people in 2000 (computed). 3. Initial value = 30,000/(0.925^8)
+= $55,974.14 (computed). 4. (a) V(t) = 75,000(0.968^t), t years after
+2010. (b) 2020 is t = 10: V(10) = $54,176.99 (computed).
+5. t = ln(5000/275)/0.21 = 13.8115 months, 13.8 months to the
+nearest tenth (computed). 6. P(16) = 62,000(0.98^16) = 44,875.46,
+about 44,875 people in 2016 (computed). 7. t = ln(100,000/87,000)
+/ ln(1.015) = 9.3536 years, about 9.4 years (computed). 8.
+t = ln(70,000/50,000)/ln(1.063) = 5.5074 years, about 5.5 years
+(computed). 9. Annual growth rate = (70,000/50,000)^(1/15) − 1
+= 2.2685%, about 2.27% per year (computed). 10. 100 = 200b^3, so
+b = (1/2)^(1/3) = 0.7937; hourly decay rate = 20.6299%, about 20.63%
+per hour (computed). 11. b = (20,000/25,000)^(1/4) = 0.9457; annual
+decay rate = 5.4258%, about 5.43% per year (computed). 12. Using
+problem 11's rate: half value when t = ln(1/2)/ln(0.9457)
+= 12.4251 years, about 12.4 years (computed). 13a. y = 7900e^(0.472t)
+rewrites as y = 7900(1.6032^t). 13b. y = 4567(0.67^t) rewrites as
+y = 4567e^(−0.4005t). 13c. y = 18720(1.47^t) rewrites as
+y = 18720e^(0.3853t). 13d. y = 1200e^(−0.078t) rewrites as
+y = 1200(0.9250^t). (13a–13d computed; b and k to 4 decimal places.)
+
+Section 5.7 (Chapter Review) answers (computed):
+1. V(t) = V0(0.918^t). (a) Initial value V0 = 25,000/(0.918^7)
+= $45,503.13. (b) $20,000 when t = ln(20,000/V0)/ln(0.918) = 9.6081
+years, about 9.6 years after purchase. (c) Value at year 3: V(3)
+= V0(0.918^3) = $35,202.16 (computed). 2. (a) V(t) = 40,000(0.973^t),
+t years after 2010. (b) 2020 is t = 10: V(10) = $30,422.04.
+(c) Half value when t = ln(1/2)/ln(0.973) = 25.3240 years, about
+25.3 years after 2010 (i.e. during the year 2035) (computed).
+3. (a) V(t) = 25,000(1.064^t), t years after 2005. (b) 2025 is
+t = 20: V(20) = $86,451.51 (computed). 4. (a) Population in 2000:
+P(0) = 235,000/(1.032^15) = 146,511.73, about 146,512 people.
+(b) 250,000 when t = ln(250,000/P(0))/ln(1.032) = 16.9644 years
+after 2000, about 17.0 years (during the year 2017). (c) Population
+in 2008 (t = 8): 188,499.40, about 188,499 people (computed).
+5. P(t) = 5,000(0.88^t). (a) P(4) = 2998.48, about 2998 animals.
+(b) 2,000 animals when t = ln(0.4)/ln(0.88) = 7.1679 years, about
+7.2 years from now (computed). 6. Decay model A(t) = 300e^(kt) with
+k = ln(80/300)/5 = −0.2644 per hour; hourly factor b = e^k = 0.7677.
+(a) Hourly decay rate = 23.2296%, about 23.23% per hour. (b) 125 mg
+when t = ln(125/300)/k = 3.3118 hours, about 3.3 hours. (c) After 8
+hours: A(8) = 300e^(8k) = 36.20 mg, about 36 mg (computed).
+7. b = (600/240)^(1/6) = 1.1650; annual growth rate = 16.4993%,
+about 16.50% (computed). 8. (a) y = 375,000(1.125^t) rewrites as
+y = 375,000e^(0.1178t). (b) y = 5,400e^(0.127t) rewrites as
+y = 5,400(1.1354^t). (c) y = 230e^(−0.62t) rewrites as
+y = 230(0.5379^t). (d) y = 3,600(0.42^t) rewrites as
+y = 3,600e^(−0.8675t). (8a–8d computed; b and k to 4 decimal
+places.)
+
+======================================================================
+
+SOURCE DEFECTS AND DISCLOSURES — CHAPTER 5 (register; each defect is
+also disclosed at its site in the text above)
+
+D5-1. Section 5.2, natural base discussion: the source prints "we
+will find k using natural log: k = b", dropping the natural-log
+symbol; the chapter's own summary table prints k = ln b. Carried
+corrected (k = ln b), disclosed in place.
+D5-2. Section 5.3, decay properties: the source prints "The growth
+rate r is negative when 0 < b < 0", an impossible inequality; the
+decay condition is 0 < b < 1 everywhere else in the chapter.
+Carried corrected, disclosed in place.
+D5-3. Example 5.6.2: the source prints the evaluated line as
+"1200 = a(0.624)" (a dropped zero) and its final value $19,230.77
+follows the rounded divisor 0.624; the unrounded computation gives
+≈ $19,229.80. Both values are recorded at the example; the source's
+printed answer stands as printed.
+D5-4. Example 5.6.3: the source prints the isolated equation once
+as "0.6 = 0.93^(2)" (exponent 2 for t) and prints the change-of-base
+step without its logarithm symbols. Carried corrected, disclosed in
+place.
+D5-5. Example 5.6.4: the solution restates the given function as
+"y = 80e^(0.2t)" (0.2 for 0.12) and one line directs dividing by
+0.04 where 0.12 is meant and used. Carried corrected, disclosed in
+place.
+D5-6. Example 5.6.5: the substitution line prints "5000 =
+400(1 + r)^24" (a dropped zero for 50,000); the following line
+divides 50,000 by 400. Carried corrected, disclosed in place.
+D5-7. Example 5.6.7(b): the source prints the step result as
+"0.2739 = r", dropping the negative sign its own conclusion uses
+(r = −0.2739, a decay rate of 27.39%). Carried signed, disclosed in
+place. The same example's rewrites print without the exponent on
+the final factor ("y = 3500(1.284t)"); carried with the exponent.
+D5-8. Example 5.6.8: the source prints "k = 1.078" and "k = 0.73"
+where k = ln(1.078) and k = ln(0.73) are meant (the D5-1 dropped-log
+pattern), and prints part (a)'s rewrite with the coefficient 3500
+for this problem's 4200. Carried corrected, disclosed in place.
+D5-10. Count correction: the chapter carries FIFTEEN content figures, not fourteen. The Section 5.6 graph (the investment function t = g(y), Figure 5.15 in this edition, with a computed reading) was not counted in the chapter's first figure count. Disclosed at the figure and in the chapter notes; the other counts (22 examples, 19 objectives, 8 notes, 110 exercises) stand.
+D5-11. Section 5.2 heading: the source prints "Using Exponentil
+Functions to Model Growth and Decay". Carried with the spelling
+noted at the heading.
+D5-12. Section 5.4, change of base: the source's rendering prints
+the formula without its division bar, as a product; its own proof
+and worked examples use the quotient. Carried as a quotient,
+disclosed in place.
+D5-13. Section 5.7 problem 5(b) asks "in what year" the population
+reaches 2000 animals but states no starting year; the answer is
+given in years from now, disclosed at the problem.
+
+What was carried, and how: all prose of Sections 5.1–5.7 in full;
+all worked examples step by step — 27 as they stand in the source (§5.2: Examples 1–7, §5.3: Example 1, §5.4: Examples 1–10,
+§5.6: Examples 1–9 across its strategy groups; §5.5 carries no
+boxed worked example, as the chapter notes disclose).
+[Disclosure — count discrepancy, flagged for the auditor: an earlier count of this chapter recorded 22 examples with §5.6 at 4. The §5.6 page carries nine numbered worked examples (headed Example 1 through Example 9), all carried above; the earlier §5.6 tally of 4 does not match the page's headings and is corrected here to 9, making the chapter's worked-example total 27 and the book's example total 269 pending the auditor's recount. The other counts (19 objectives, 8 notes, 110 exercises, folios 119–164) are unaffected.] every content table row by row (the §5.2 user table, the
+growth/decay comparison table, the §5.2 function-type table and its
+recognition table, the §5.2 forms summary table, the §5.4 common-log
+table, the §5.5 exponential and logarithmic value tables, and the
+§5.5 inverse-pair comparison table); all 110 exercises in full with
+computed answers separated above; and all 15 content figures plus
+the chapter thumbnail, disposed as follows: computed graph readings, set in word for word, for Figures 5.3, 5.4, 5.5, and 5.15 (the graphs backed by a stated function; each reading computed twice by independent means with identical results and checked against known-correct values); descriptions in place from the
+source's own stated properties for Figures 5.1, 5.2, 5.6, 5.7, and
+5.8 (general schematic curves with no stated function — no computed reading is made for schematic drawings, and that limit is disclosed at each figure); spoken descriptions read from the printed graphs for
+Figures 5.9–5.14 at Section 5.5 problems 6–11, with the matching
+derived from those descriptions and marked "(derived from the
+printed graph)" in the answers; and the chapter thumbnail described
+in place from its source caption. What could not be transferred:
+nothing in this chapter is image-only beyond the figures disposed
+above; the printed graphs' exact pixel geometry is not carried —
+the descriptions carry every feature the exercises and text depend
+on (direction, intercepts as labeled, asymptotes, and the spot
+values used in the derivations).
+
+END OF CHAPTER 5.

@@ -1,0 +1,2391 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+
+CHAPTER 8 — PROBABILITY
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of
+Chapter 8. Probability notation is carried as the source writes it:
+"P(E)" is the probability of event E, "P(E given F)" is written
+P(E | F), unions and intersections are spoken as "E union F" and
+"E intersect F" where the compact symbols help. Every worked
+example is carried step by step, every content table row by row
+(table cells in reading order), and the complete exercise sets are
+included — in this chapter most problem sets stand in table cells
+in the source, and they are carried completely from those cells —
+with all answers separated to the end of the edition. The source
+publishes no answer key for this chapter; every exercise answer was computed independently for this edition and is marked "(computed)". Print-page markers ("Print page N.", the
+book's printed folio numbers, aligned against the print PDF) stand
+at every print-page boundary in this chapter (folios 261-301).
+This chapter's four figures are all schematic diagrams — two tree
+diagrams and two Venn diagrams — with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is
+disclosed at each figure. The chapter landing page carries no
+thumbnail image in the source. Disclosures about anything not
+carried, and the register of source defects, appear in place and
+at the very end.
+
+======================================================================
+
+Print page 261.
+
+CHAPTER INTRODUCTION
+
+Learning Objectives
+
+In this chapter, you will learn to:
+
+Write sample spaces.
+
+Determine whether two events are mutually exclusive.
+
+Use the Addition Rule.
+
+Calculate probabilities using both tree diagrams and combinations.
+
+Do problems involving conditional probability.
+
+Determine whether two events are independent.
+
+8.1: Sample Spaces and Probability
+
+8.1.1: Sample Spaces and Probability (Exercises)
+
+8.2: Mutually Exclusive Events and the Addition Rule
+
+8.2.1: Mutually Exclusive Events and the Addition Rule (Exercises)
+
+8.3: Probability Using Tree Diagrams and Combinations
+
+8.3.1: Probability Using Tree Diagrams and Combinations (Exercises)
+
+8.4: Conditional Probability
+
+8.4.1: Conditional Probability (Exercises)
+
+8.5: Independent Events
+
+8.5.1: Independent Events (Exercises)
+
+8.6: Chapter Review
+
+Print page 262.
+
+SECTION 8.1 — SAMPLE SPACES AND PROBABILITY
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Write sample spaces.
+
+Calculate probabilities by examining simple events in sample spaces.
+
+If two coins are tossed, what is the probability that both coins will fall heads? The problem seems simple enough, but it is not uncommon to hear the incorrect answer 1/3. A student may incorrectly reason that if two coins are tossed there are three possibilities, one head, two heads, or no heads. Therefore, the probability of two heads is one out of three. The answer is wrong because if we toss two coins there are four possibilities and not three. For clarity, assume that one coin is a penny and the other a nickel. Then we have the following four possibilities.
+
+HH HT TH TT
+
+The possibility HT, for example, indicates a head on the penny and a tail on the nickel, while TH represents a tail on the penny and a head on the nickel. It is for this reason, we emphasize the need for understanding sample spaces.
+
+Sample Spaces
+
+An act of flipping coins, rolling dice, drawing cards, or surveying people are referred to as a probability experiment. A sample space of an experiment is the set of all possible outcomes.
+
+Example 1
+
+If a die is rolled, write a sample space.
+
+Solution
+
+A die has six faces each having an equally likely chance of appearing. Therefore, the set of all possible outcomes S is
+
+1, 2, 3, 4, 5, 6 .
+
+Example 2
+
+A family has three children. Write a sample space.
+
+Solution
+
+The sample space consists of eight possibilities.
+
+BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG
+
+The possibility BGB, for example, indicates that the first born is a boy, the second born a girl, and the third a boy.
+
+We illustrate these possibilities with a tree diagram.
+
+Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is disclosed here.
+
+Example 3
+
+Print page 263.
+
+Two dice are rolled. Write the sample space.
+
+Solution
+
+We assume one of the dice is red, and the other green. We have the following 36 possibilities.
+
+Green
+Red
+1
+2
+3
+4
+5
+6
+1
+(1, 1)
+(1, 2)
+(1, 3)
+(1, 4)
+(1, 5)
+(1, 6)
+2
+(2, 1)
+(2, 2)
+(2, 3)
+(2, 4)
+(2, 5)
+(2, 6)
+3
+(3, 1)
+(3, 2)
+(3, 3)
+(3, 4)
+(3, 5)
+(3, 6)
+4
+(4, 1)
+(4, 2)
+(4, 3)
+(4, 4)
+(4, 5)
+(4, 6)
+5
+(5, 1)
+(5, 2)
+(5, 3)
+(5, 4)
+(5, 5)
+(5, 6)
+6
+(6, 1)
+(6, 2)
+(6, 3)
+(6, 4)
+(6, 5)
+(6, 6)
+
+The entry (2, 5), for example, indicates that the red die shows a 2, and the green a 5.
+
+Probability
+
+Now that we understand the concept of a sample space, we will define probability.
+
+Definition: Probability
+
+For a sample space S, and an outcome A of S, the following two properties are satisfied.
+
+If A is an outcome of a sample space, then the probability of A, denoted by P(A), is between 0 and 1, inclusive. 0 ≤ P(A) ≤ 1
+
+Print page 264.
+
+The sum of the probabilities of all the outcomes in S equals 1.
+
+The probability P(A) of an event A describes the chance or likelihood of that event occurring.
+
+If P(A) = 0, event A is certain not to occur. If P(A) = 1, event A is certain to occur.
+
+If P(A) = 0.5, then event A is equally likely to occur or not occur.
+
+If we toss a fair coin that is equally likely to land on heads or tails, then P(Head) = 0.50.
+
+If the weather forecast says there is a 70% chance of rain today, then P(Rain) = 0.70, indicating is it more likely to rain than to not rain.
+
+Example 4
+
+If two dice, one red and one green, are rolled, find the probability that the red die shows a 3 and the green shows a six.
+
+Solution
+
+Since two dice are rolled, there are 36 possibilities. The probability of each outcome, listed in Example 3, is equally likely.
+
+Since (3, 6) is one such outcome, the probability of obtaining (3, 6) is 1/36.
+
+The example we just considered consisted of only one outcome of the sample space. We are often interested in finding probabilities of several outcomes represented by an event.
+
+An event is a subset of a sample space. If an event consists of only one outcome, it is called a simple event.
+
+Example 5
+
+If two dice are rolled, find the probability that the sum of the faces of the dice is 7.
+
+Solution
+
+Let E represent the event that the sum of the faces of two dice is 7.
+
+The possible cases for the sum to be equal to 7 are: (1, 6), (2,5), (3, 4), (4, 3), (5, 2), and (6, 1), so event E is
+
+E = (1, 6), (2,5), (3, 4), (4, 3), (5, 2), (6, 1)
+
+The probability of the event E is
+
+P(E) = 6/36 or 1/6.
+
+Example 6
+
+A jar contains 3 red, 4 white, and 3 blue marbles. If a marble is chosen at random, what is the probability that the marble is a red marble or a blue marble?
+
+Solution
+
+We assume the marbles are r_1, r_2, r_3, w_1, w_2, w_3, w_4, b_1, b_2, b_3. Let the event C represent that the marble is red or blue.
+
+The sample space S=\left\r_1, r_2, r_3, w_1, w_2, w_3, w_4, b_1, b_2, b_3\right\ .
+
+And the event C=\left\r_1, r_2, r_3, b_1, b_2, b_3\right\
+
+Print page 265.
+
+Therefore, the probability of C,
+
+P(C)=6 / 10 \text or 3 / 5
+
+Example 7
+
+A jar contains three marbles numbered 1, 2, and 3. If two marbles are drawn without replacement, what is the probability that the sum of the numbers is 5?
+
+Note: The two marbles in this example are drawn consecutively without replacement. That means that after a marble is drawn it is not replaced in the jar, and therefore is no longer available to select on the second draw.
+
+Print page 266.
+
+Solution
+
+Since two marbles are drawn without replacement, the sample space consists of the following six possibilities.
+
+S=\(1,2),(1,3),(2,1),(2,3),(3,1),(3,2)\
+
+Note that (1,1), (2,2) and (3,3) are not listed in the sample space. These outcomes are not possible when drawing without replacement, because once the first marble is drawn but not replaced into the jar, that marble is not available in the jar to be selected again on the second draw.
+
+Let the event E represent that the sum of the numbers is five. Then
+
+E=\(2,3),(3,2)\
+
+Therefore, the probability of E is
+
+P(E)=2 / 6 \text or 1 / 3 .
+
+Example 8
+
+A jar contains three marbles numbered 1, 2, and 3. If two marbles are drawn without replacement, what is the probability that the sum of the numbers is at least 4?
+
+Solution
+
+The sample space, as in Example 7, consists of the following six possibilities.
+
+S=\(1,2),(1,3),(2,1),(2,3),(3,1),(3,2)\
+
+Let the event F represent that the sum of the numbers is at least four. Then
+
+F=\(1,3),(3,1),(2,3),(3,2)\
+
+Therefore, the probability of F is
+
+P(F)=4 / 6 \text or 2 / 3
+
+Example 9
+
+A jar contains three marbles numbered 1, 2, and 3. If two marbles are drawn with replacement, what is the probability that the sum of the numbers is 5?
+
+Note: The two marbles in this example are drawn consecutively with replacement. That means that after a marble is drawn it IS replaced in the jar, and therefore is available to select again on the second draw.
+
+Solution
+
+When two marbles are drawn with replacement, the sample space consists of the following nine possibilities.
+
+S=\(1,1),(1,2),(1,3),(2,1),(2,2),(2,3),(3,1),(3,2),(3,3)\
+
+Note that (1,1), (2,2) and (3,3) are listed in the sample space. These outcomes are possible when drawing with replacement, because once the first marble is drawn and replaced, that marble is not available in the jar to be drawn again.
+
+Let the event E represent that the sum of the numbers is four. Then
+
+E = (2, 3), (3, 2)
+
+Therefore, the probability of F is P(E) = 2/9
+
+Note that in Example 9 when we selected marbles with replacement, the probability has changed from Example 7 where we selected marbles without replacement.
+
+Example 10
+
+A jar contains three marbles numbered 1, 2, and 3. If two marbles are drawn with replacement, what is the probability that the sum of the numbers is at least 4?
+
+Solution
+
+The sample space when drawing with replacement consists of the following nine possibilities.
+
+S = (1,1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3), (3, 1), (3, 2), (3,3)
+
+Let the event F represent that the sum of the numbers is at least four. Then
+
+F = (1, 3), (3, 1), (2, 3), (3, 2), (2,2), (3,3)
+
+Therefore, the probability of F is
+
+P(F) = 6/9 \text or 2/3 .
+
+Note that in Example 10 when we selected marbles with replacement, the probability is the same as in Example 8 where we selected marbles without replacement.
+
+Thus sampling with or without replacement MAY change the probabilities, but may not, depending on the situation in the particular problem under consideration. We’ll re-examine the concepts of sampling with and without replacement in Section 8.3.
+
+Example 11
+
+One 6 sided die is rolled once. Find the probability that the result is greater than 4.
+
+Solution
+
+The sample space consists of the following six possibilities in set S: S=1,2,3,4,5,6
+
+Let E be the event that the number rolled is greater than four: E=5,6
+
+Therefore, the probability of E is: P(E) = 2/6 \text or 1/3.
+
+Print page 267.
+
+SECTION 8.1 PROBLEM SET: SAMPLE SPACES AND PROBABILITY
+
+In problems 1 - 6, write a sample space for the given experiment.
+
+1) A die is rolled.
+2) A penny and a nickel are tossed.
+3) A die is rolled, and a coin is tossed.
+4) Three coins are tossed.
+5) Two dice are rolled.
+6) A jar contains four marbles numbered 1, 2, 3, and 4. Two marbles are drawn.
+
+In problems 7 - 12, one card is randomly selected from a deck. Find the following probabilities.
+
+7) P( an ace)
+8) P( a red card)
+9) P( a club)
+10) P( a face card)
+11) P(a jack or a spade)
+12) P(a jack and a spade)
+
+For problems 13 - 16: A jar contains 6 red, 7 white, and 7 blue marbles. If one marble is chosen at random, find the following probabilities.
+
+13) P(red)
+14) P(white)
+15) P(red or blue)
+16) P(red and blue)
+
+For problems 17 - 22: Consider a family of three children. Find the following probabilities.
+
+17) P(two boys and a girl)
+18) P(at least one boy)
+19) P(children of both sexes)
+20) P(at most one girl)
+21) P(first and third children are male)
+22) P(all children are of the same gender)
+
+For problems 23 - 27: Two dice are rolled. Find the following probabilities.
+
+23) P(the sum of the dice is 5)
+24) P(the sum of the dice is 8)
+25) P(the sum is 3 or 6)
+26) P(the sum is more than 10)
+27) P(the result is a double) (Hint: a double means that both dice show the same value)
+
+For problems 28-31: A jar contains four marbles numbered 1, 2, 3, and 4. Two marbles are drawn randomly WITHOUT REPLACEMENT. That means that after a marble is drawn it is NOT replaced in the jar before the second marble is selected. Find the following probabilities.
+
+28) P(the sum of the numbers is 5)
+29) P(the sum of the numbers is odd)
+30) P(the sum of the numbers is 9)
+31) P(one of the numbers is 3)
+
+For problems 32-33: A jar contains four marbles numbered 1, 2, 3, and 4. Two marbles are drawn randomly WITH REPLACEMENT. That means that after a marble is drawn it is replaced in the jar before the second marble is selected. Find the following probabilities.
+
+32) P(the sum of the numbers is 5)
+33) P(the sum of the numbers is 2)
+
+Print page 268.
+
+Print page 269.
+
+SECTION 8.2 — MUTUALLY EXCLUSIVE EVENTS AND THE ADDITION RULE
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Define compound events using union, intersection, and complement.
+
+Identify mutually exclusive events
+
+Use the Addition Rule to calculate probability for unions of events.
+
+In the last chapter, we learned to find the union, intersection, and complement of a set. We will now use these set operations to describe events.
+
+The union of two events E and F, E \cup F, is the set of outcomes that are in E or in F or in both.
+
+The intersection of two events E and F, E \cap F, is the set of outcomes that are in both E and F.
+
+The complement of an event E, denoted by Ec, is the set of outcomes in the sample space S that are not in E.
+
+It is worth noting that P(Ec) = 1 - P(E). This follows from the fact that if the sample space has n elements and E has k elements, then Ec has n - k elements. Therefore,
+
+P\left(E^c\right)=\fracn-kn=1-\frackn=1-P(E)
+
+Of particular interest to us are the events whose outcomes do not overlap. We call these events mutually exclusive.
+
+Two events E and F are said to be mutually exclusive if they do not intersect: E \cap F = \varnothing.
+
+Next we'll determine whether a given pair of events are mutually exclusive.
+
+Example 1
+
+A card is drawn from a standard deck. Determine whether the pair of events given below is mutually exclusive.
+
+E = The card drawn is an Ace
+
+F = The card drawn is a heart
+
+Print page 270.
+
+Solution
+
+Clearly the ace of hearts belongs to both sets. That is
+
+E \cap F=\\text Ace of hearts \ \neq \varnothing
+
+Therefore, the events E and F are not mutually exclusive.
+
+Example 2
+
+Two dice are rolled. Determine whether the pair of events given below is mutually exclusive.
+
+G = The sum of the faces is six
+
+H = One die shows a four
+
+Solution
+
+For clarity, we list the elements of both sets.
+
+G = (1, 5), (2, 4), (3, 3), (4, 2), (5, 1) and H = (2, 4), (4, 2)
+
+Clearly, G \cap H = (2, 4), (4, 2) \neq \varnothing.
+
+Therefore, the two sets are not mutually exclusive.
+
+Example 3
+
+A family has three children. Determine whether the following pair of events are mutually exclusive.
+
+M = The family has at least one boy
+
+N = The family has all girls
+
+Solution
+
+Although the answer may be clear, we list both the sets.
+
+M = BBB, BBG, BGB, BGG, GBB, GBG, GGB and N = GGG
+
+Clearly, M \cap N = \varnothing
+
+Therefore, events M and N are mutually exclusive.
+
+We will now consider problems that involve the union of two events.
+
+Given two events, E, F, then finding the probability of E \cup F, is the same as finding the probability that E will happen, or F will happen, or both will happen.
+
+Example 4
+
+If a die is rolled, what is the probability of obtaining an even number or a number greater than four?
+
+Solution
+
+Let E be the event that the number shown on the die is an even number, and let F be the event that the number shown is greater than four.
+
+The sample space S = 1, 2, 3, 4, 5, 6 . The event E = 2, 4, 6 , and event F = 5, 6
+
+We need to find P(E \cup F).
+
+Since P(E) = 3/6, and P(F) = 2/6, a student may say P(E \cup F) = 3/6 + 2/6. This will be incorrect because the element 6, which is in both E and F has been counted twice, once as an element of E and once as an element of F. In other words, the set E \cup F has only four elements and not five: set E \cup F = 2,4,5,6
+
+Therefore, P(E \cup F) = 4/6 and not 5/6.
+
+This can be illustrated by a Venn diagram. We’ll use the Venn Diagram to re-examine Example 4 and derive a probability rule that we can use to calculate probabilities for unions of events.
+
+The sample space S, the events E and F, and E \cap F are listed below.
+
+S=\1,2,3,4,5,6\, E=\2,4,6\, F=\5,6\, \text and E \cap F=\6\ .
+
+Print page 271.
+
+Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is disclosed here.
+
+The above figure shows S, E, F, and E \cap F.
+
+Finding the probability of E \cup F, is the same as finding the probability that E will happen, or F will happen, or both will happen.
+
+If we count the number of elements n(E) in E, and add to it the number of elements n(F) in F, the points in both E and F are counted twice, once as elements of E and once as elements of F. Now if we subtract from the sum, n(E) + n(F), the number n(E \cap F), we remove the duplicity and get the correct answer. So as a rule,
+
+n(E \cup F)=n(E)+n(F)-n(E \cap F)
+
+By dividing the entire equation by n(S), we get
+
+\fracn(E \cup F)n(S)=\fracn(E)n(S)+\fracn(F)n(S)-\fracn(E \cap F)n(S)
+
+Since the probability of an event is the number of elements in that event divided by the number of all possible outcomes, we have
+
+P(E \cup F)=P(E)+P(F)-P(E \cap F)
+
+Applying the above for Example 4, we get
+
+P(E \cup F)=3 / 6+2 / 6-1 / 6=4 / 6
+
+This is because, when we add P(E) and P(F), we have added P(E \cap F) twice. Therefore, we must subtract P(E \cap F), once.
+
+This gives us the general formula, called the Addition Rule, for finding the probability of the union of two events. Because event E \cup F is the event that E will happen, OR F will happen, OR both will happen, we sometimes call this the Addition Rule for OR Events. It states
+
+Addition Rule
+
+P(E \cup F)=P(E)+P(F)-P(E \cap F)
+
+If, and only if, two events E and F are mutually exclusive, then E \cap F=\varnothing and P(E \cap F)=0, and we get P(E \cup F)=P(E)+P(F)
+
+Example 5
+
+If a card is drawn from a deck, use the addition rule to find the probability of obtaining an ace or a heart.
+
+Solution
+
+Print page 272.
+
+Let A be the event that the card is an ace, and H the event that it is a heart.
+
+Since there are four aces, and thirteen hearts in the deck,
+
+P(A) = 4/52 and P(H) = 13/52.
+
+Furthermore, since the intersection of two events consists of only one card, the ace of hearts, we now have:
+
+P(A \cap H) = 1/52
+
+We need to find P(A \cup H):
+
+\beginaligned P(A \cup H) &=P(A)+P(H)-P(A \cap H) \\ &=4 / 52+13 / 52-1 / 52=16 / 52 \endaligned
+
+Example 6
+
+Two dice are rolled, and the events F and T are as follows:
+
+F = The sum of the dice is four and T = At least one die shows a three
+
+Find P(F \cup T).
+
+Solution
+
+We list F and T, and F \cap T as follows:
+
+F = (1, 3), (2, 2), (3, 1)
+
+T = (3, 1), (3, 2), (3, 3), (3, 4), (3, 5), (3, 6), (1, 3), (2, 3), (4, 3), (5, 3), (6, 3)
+
+F \cap T = (1, 3), (3, 1)
+
+Since P(F \cup T) = P(F) + P(T) - P(F \cap T)
+
+We have P(F \cup T) = 3/36 + 11/36 - 2/36 = 12/36.
+
+Example 7
+
+Mr. Washington is seeking a mathematics instructor's position at his favorite community college in Cupertino. His employment depends on two conditions: whether the board approves the position, and whether the hiring committee selects him. There is a 80% chance that the board will approve the position, and there is a 70% chance that the hiring committee will select him. If there is a 90% chance that at least one of the two conditions, the board approval or his selection, will be met, what is the probability that Mr. Washington will be hired?
+
+Solution
+
+Let A be the event that the board approves the position, and S be the event that Mr. Washington gets selected. We have,
+
+P(A) = .80, P(S) = .70, and P(A \cup S) = .90.
+
+We need to find, P(A \cap S).
+
+The addition formula states that,
+
+P(A \cup S)=P(A)+P(S)-P(A \cap S)
+
+Print page 273.
+
+Substituting the known values, we get
+
+.90=.80+.70-P(A \cap S)
+
+Therefore, P(A \cap S) = .60.
+
+Example 8
+
+The probability that this weekend will be cold is .6, the probability that it will be rainy is .7, and probability that it will be both cold and rainy is .5. What is the probability that it will be neither cold nor rainy?
+
+Solution
+
+Let C be the event that the weekend will be cold, and R be event that it will be rainy. We are given that
+
+P(C)=.6, \quad P(R)=.7, \quad P(C \cap R)=.5
+
+First we find P(C \cup R) using the Addition Rule.
+
+P(C \cup R) = P(C) + P(R) - P(C \cap R) = .6 + .7 - .5 = .8
+
+Then we find P((C \cup R)c) using the Complement Rule.
+
+P\left((C \cup R)^c\right)=1-P(C \cup R)=1-.8=.2
+
+We summarize this section by listing the important rules.
+
+Summary
+
+The Addition Rule
+
+For Two Events E and F, P(E \cup F)=P(E)+P(F)-P(E \cap F)
+
+The Addition Rule for Mutually Exclusive Events
+
+If Two Events E and F are Mutually Exclusive, then P(E \cup F)=P(E)+P(F)
+
+The Complement Rule
+
+If E^c is the Complement of Event E, then P(E^c) = 1 - P(E)
+
+Print page 274.
+
+SECTION 8.2 PROBLEM SET: MUTUALLY EXCLUSIVE EVENTS AND THE ADDITION RULE
+
+Determine whether the following pair of events are mutually exclusive.
+
+1) A = A person earns more than $25,000
+
+B = A person earns less than $20,000
+
+2) A card is drawn from a deck.
+
+C = It is a King D = It is a heart.
+
+3) A die is rolled.
+
+E = An even number shows
+
+F = A number greater than 3 shows
+
+4) Two dice are rolled.
+
+G = The sum of dice is 8
+
+H = One die shows a 6
+
+5) Three coins are tossed.
+
+I = Two heads come up
+
+J = At least one tail comes up
+
+6) A family has three children.
+
+K = First born is a boy
+
+L = The family has children of both sexes
+
+Use the Addition Rule to find the following probabilities.
+
+7) A card is drawn from a deck. Events C and D are:
+
+C = It is a king
+
+D = It is a heart
+
+Find P(C or D).
+
+8) A die is rolled. The events E and F are:
+
+E = An even number shows
+
+F = A number greater than 3 shows
+
+Find P(E or F).
+
+9) Two dice are rolled. Events G and H are:
+
+G = The sum of dice is 8
+
+H =Exactly one die shows a 6
+
+Find P(G or H).
+
+10) Three coins are tossed. Events I and J are:
+
+I = Two heads come up
+
+J = At least one tail comes up
+
+Find P(I or J).
+
+Print page 275.
+
+11) At a college, 20% of the students take Finite Mathematics, 30% take Statistics and 10% take both. What percent of students take Finite Mathematics or Statistics?
+12) This quarter, there is a 50% chance that Jason will pass Accounting, a 60% chance that he will pass English, and 80% chance that he will pass at least one of these two courses. What is the probability that he will pass both Accounting and English?
+
+Questions 13 - 20 refer to the following: The table shows the distribution of Democratic and Republican U.S by gender in the 114th Congress as of January 2015.
+
+MALE(M)
+FEMALE(F)
+TOTAL
+DEMOCRATS (D)
+30
+14
+44
+REPUBLICANS(R)
+48
+6
+54
+OTHER (T)
+2
+0
+2
+TOTALS
+80
+20
+100
+
+Use this table to determine the following probabilities.
+
+13) P(M and D)
+14) P(F and R)
+15) P(M or D)
+16) P(F or R)
+17) P(Mc or R)
+18) P(M or F)
+
+19) Are the events F, R mutually exclusive? Use probabilities to support your conclusions.
+
+20) Are the events F, T mutually exclusive? Use probabilities to support your conclusion.
+
+SECTION 8.2 PROBLEM SET: MUTUALLY EXCLUSIVE EVENTS AND THE ADDITION RULE
+
+Use the Addition Rule to find the following probabilities.
+
+21) If P(E) = .5 , P(F) = .4 , E and F are mutually exclusive, find P(E and F).
+22) If P(E) = .4 , P(F) = .2 , E and F are mutually exclusive, find P(E or F).
+23) If P(E) = .3, P(E or F) = .6 , P(E and F) = .2, find P(F).
+24) If P(E) = .4, P(F) = .5 , P(E or F) = .7, find P(E and F).
+25) In a box of assorted cookies, 36% of cookies contain chocolate and 12% of cookies contain nuts. 8% of cookies have both chocolats and nuts. Sean is allergic to chocolate and nuts. Find the probability that a cookie has chocolate chips or nuts (he can’t eat it).
+
+26) At a college, 72% of courses have final exams and 46% of courses require research papers. 32% of courses have both a research paper and a final exam. Let F be the event that a course has a final exam and R be the event that a course requires a research paper. Find the probability that a course requires a final exam or a research paper.
+
+Questions 25 and 26 are adapted from Introductory Statistics from OpenStax under a creative Commons Attribution 3.0 Unported License, available for download free atcnx.org/content/col11562/latest u
+
+Print page 276.
+
+SECTION 8.3 — PROBABILITY USING TREE DIAGRAMS AND COMBINATIONS
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Use probability tree diagrams to calculate probabilities
+
+Use combinations to calculate probabilities
+
+In this section, we will apply previously learnt counting techniques in calculating probabilities, and use tree diagrams to help us gain a better understanding of what is involved.
+
+USING TREE DIAGRAMS TO CALCULATE PROBABILITIES
+
+We already used tree diagrams to list events in a sample space. Tree diagrams can be helpful in organizing information in probability problems; they help provide a structure for understanding probability. In this section we expand our previous use of tree diagrams to situations in which the events in the sample space are not all equally likely.
+
+We assign the appropriate probabilities to the events shown on the branches of the tree. By multiplying probabilities along a path through the tree, we can find probabilities for “and” events, which are intersections of events.
+
+We begin with an example.
+
+Print page 277.
+
+Example 1
+
+Suppose a jar contains 3 red and 4 white marbles. If two marbles are drawn with replacement, what is the probability that both marbles are red?
+
+Solution
+
+Let E be the event that the first marble drawn is red, and let F be the event that the second marble drawn is red.
+
+We need to find P(E \cap F).
+
+By the statement, "two marbles are drawn with replacement," we mean that the first marble is replaced before the second marble is drawn.
+
+There are 7 choices for the first draw. And since the first marble is replaced before the second is drawn, there are, again, seven choices for the second draw. Using the multiplication axiom, we conclude that the sample space S consists of 49 ordered pairs. Of the 49 ordered pairs, there are 3 \times 3 = 9 ordered pairs that show red on the first draw and, also, red on the second draw. Therefore,
+
+P(E \cap F)=\frac949
+
+Further note that in this particular case
+
+P(E \cap F)=\frac949=\frac37 \cdot \frac37
+
+giving us the result that in this example: P(E \cap F)=P(E) \cdot P(F)
+
+Example 2
+
+If in Example 1, the two marbles are drawn without replacement, then what is the probability that both marbles are red?
+
+Solution
+
+By the statement, "two marbles are drawn without replacement," we mean that the first marble is not replaced before the second marble is drawn.
+
+Again, we need to find P(E \cap F).
+
+There are, again, 7 choices for the first draw. And since the first marble is not replaced before the second is drawn, there are only six choices for the second draw. Using the multiplication axiom, we conclude that the sample space S consists of 42 ordered pairs. Of the 42 ordered pairs, there are 3 \times 2 = 6 ordered pairs that show red on the first draw and red on the second draw. Therefore,
+
+P(E \cap F)=\frac642
+
+Note that we can break this calculation down as
+
+P(E \cap F)=\frac642=\frac37 \cdot \frac26 .
+
+Here 3/7 represents P(E), and 2/6 represents the probability of drawing a red on the second draw, given that the first draw resulted in a red.
+
+We write the latter as P(red on the second | red on first) or P(F | E). The "|" represents the word "given" or “if”. This leads to the result that:
+
+P(E \cap F)=P(E) \cdot P(F | E)
+
+The is an important result, called the Multiplication Rule, which will appear again in later sections.
+
+We now demonstrate the above results with a tree diagram.
+
+Example 3
+
+Suppose a jar contains 3 red and 4 white marbles. If two marbles are drawn without replacement, find the following probabilities using a tree diagram.
+
+The probability that both marbles are red.
+
+The probability that the first marble is red and the second white.
+
+The probability that one marble is red and the other white.
+
+Solution
+
+Let R be the event that the marble drawn is red, and let W be the event that the marble drawn is white.
+
+We draw the following tree diagram.
+
+Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is disclosed here.
+
+Print page 278.
+
+The probability that both marbles are red is P(RR)=6/42
+
+The probability that the first marble is red and the second is white is P(RW)=12/42
+
+For the probability that one marble is red and the other is white, we observe that this can be satisfied if the first is red and the second is white, or if the first is white and the second is red. The “or” tells us we’ll be using the Addition Rule from Section 7.2.
+
+Furthermore events RW and WR are mutually exclusive events, so we use the form of the Addition Rule that applies to mutually exclusive events.
+
+Therefore
+
+P(one marble is red and the other marble is white)
+
+\beginarrayl =P(RW \text or WR) \\ =P(RW)+P(WR) \\ =12 / 42+12 / 42=24 / 42 \endarray
+
+USING COMBINATIONS TO FIND PROBABILITIES
+
+Although the tree diagrams give us better insight into a problem, they are not practical for problems where more than two or three things are chosen. In such cases, we use the concept of combinations that we learned in the last chapter. This method is best suited for problems where the order in which the objects are chosen is not important, and the objects are chosen without replacement.
+
+Example 4
+
+Suppose a jar contains 3 red, 2 white, and 3 blue marbles. If three marbles are drawn without replacement, find the following probabilities.
+
+P(Two red and one white)
+
+P(One of each color)
+
+P(None blue)
+
+P(At least one blue)
+
+Solution
+
+Print page 279.
+
+Let us suppose the marbles are labeled as R_1,R_2,R_3,W_1,W_2,B_1,B_2,B_3.
+
+a. P(Two red and one white)
+
+Since we are choosing 3 marbles from a total of 8, there are 8C3 = 56 possible combinations. Of these 56 combinations, there are 3 C 2 \times 2 C1=6 combinations consisting of 2 red and one white. Therefore,
+
+P(\text Two red and one white )=\frac3 C 2 \times 2 C 18 C 3=\frac656 .
+
+b. P(One of each color)
+
+Again, there are 8C3 = 56 possible combinations. Of these 56 combinations, there are 3 Cl \times 2 Cl \times 3 Cl=18 combinations consisting of one red, one white, and one blue. Therefore,
+
+P(\text One of each color )=\frac3 C 1 \times 2 C 1 \times 3 C 18 C 3=\frac1856
+
+c. P(None blue)
+
+There are 5 non-blue marbles, therefore
+
+P(\text None blue )=\frac5 C 38 C 3=\frac1056=\frac528
+
+d. P(At least one blue)
+
+By "at least one blue marble," we mean the following: one blue marble and two non-blue marbles, OR two blue marbles and one non-blue marble, OR all three blue marbles. So we have to find the sum of the probabilities of all three cases.
+
+P(At \text least one blue )=P(1 \text blue, 2 \text non-blue) +P(2 \text blue, l non-blue) +P(3\text blue)
+
+P( \text At least one blue )=\frac3 C 1 \times 5 C 28 C 3+\frac3 C 2 \times 5 C 18 C 3+\frac3 C 38 C 3
+
+P(\text At least one blue )=30 / 56+15 / 56+1 / 56=46 / 56=23 / 28
+
+Alternately, we can use the fact that P(E) = 1 - P(E^c). If the event E = At least one blue, then E^c = None blue.
+
+But from part c of this example, we have (E^c) = 5/28, so P(E) = 1 - 5/28 = 23/28.
+
+Print page 280.
+
+Example 5
+
+Five cards are drawn from a deck. Find the probability of obtaining two pairs, that is, two cards of one value, two of another value, and one other card.
+
+Solution
+
+Let us first do an easier problem-the probability of obtaining a pair of kings and queens.
+
+Since there are four kings, and four queens in the deck, the probability of obtaining two kings, two queens and one other card is
+
+P(A \text pair of kings and queens )=\frac4 C 2 \times 4 C 2 \times 44 C152 C 5
+
+To find the probability of obtaining two pairs, we have to consider all possible pairs.
+
+Since there are altogether 13 values, that is, aces, deuces, and so on, there are 13C2 different combinations of pairs.
+
+P(\text Two pairs )=13 C 2 \cdot \frac4 C 2 \times 4 C 2 \times 44 C152 C 5=.04754
+
+Example 6
+
+A cell phone store receives a shipment of 15 cell phones that contains 8 iPhones and 7 Android phones. Suppose that 6 cell phones are randomly selected from this shipment. Find the probability that a randomly selected set of 6 cell phones consists of 2 iPhones and 4 Android phones.
+
+Solution
+
+There are 8C2 ways of selecting 2 out of the 8 iPhones.
+
+and 7C4 ways of selecting 4 out of the 7 Android phones
+
+But altogether there are 15C6 ways of selecting 6 out of 15 cell phones.
+
+Therefore we have
+
+P(2 \text iPhones and 4 \text Android phones )=\frac8 C 2 \times 7 C 415 C 6=\frac(28)(35)5005=\frac9805005=0.1958
+
+Example 7
+
+One afternoon, a bagel store still has 53 bagels remaining: 20 plain, 15 poppyseed, and 18 sesame seed bagels. Suppose that the store owner packages up a bag of 9 bagels to bring home for tomorrow’s breakfast, and selects the bagels randomly. Find the probability that the bag contains 4 plain, 3 poppyseed, and 2 sesame seed.
+
+Solution
+
+There are 20C4 ways of selecting 4 out of the 20 plain bagels,
+
+and 15C3 ways of selecting 3 out of the 15 poppyseed bagels,
+
+and 18C2 ways of selecting 2 out of the 18 sesame seed bagels.
+
+But altogether there are 53C9 ways of selecting 9 out of the 53 bagels.
+
+\beginarrayl P \text(4 plain, 3 poppyseed, and 2 sesame seed) &=\frac20 C 4 \times 15 C 3 \times 18 C 253 C 9 \\ &=\frac(4845)(455)(153)4431613550 \\ &=0.761 \endarray
+
+We end the section by solving a famous problem called the Birthday Problem.
+
+Example 8: Birthday Problem
+
+If there are 25 people in a room, what is the probability that at least two people have the same birthday?
+
+Solution
+
+Let event E represent that at least two people have the same birthday.
+
+We first find the probability that no two people have the same birthday.
+
+We analyze as follows.
+
+Print page 281.
+
+Suppose there are 365 days to every year. According to the multiplication axiom, there are 36525 possible birthdays for 25 people. Therefore, the sample space has 36525 elements. We are interested in the probability that no two people have the same birthday. There are 365 possible choices for the first person and since the second person must have a different birthday, there are 364 choices for the second, 363 for the third, and so on. Therefore,
+
+P(No \text two have the same birthday )=\frac365 \cdot 364 \cdot 363 \cdots 341365^25=\frac365 P 25365^25
+
+Since P(at least two people have the same birthday) = 1 - P(No two have the same birthday),
+
+P \text at least two people have the same birthday ) =1-\frac365 P 25365^25=.5687\
+
+Print page 282.
+
+SECTION 8.3 PROBLEM SET: PROBABILITIES USING TREE DIAGRAMS AND COMBINATIONS
+
+Two apples are chosen from a basket containing five red and three yellow apples. Draw a tree diagram below, and find the following probabilities.
+
+1) P( both red)
+2) P(one red, one yellow)
+3) P(both yellow)
+4) P(First red and second yellow)
+
+A basket contains six red and four blue marbles. Three marbles are drawn at random. Find the following probabilities using the method shown in Example 8.3.2. Do not use combinations.
+
+5) P( All three red)
+6) P(two red, one blue)
+7) P(one red, two blue)
+8) P(first red, second blue, third red)
+
+Three marbles are drawn from a jar containing five red, four white, and three blue marbles. Find the following probabilities using combinations.
+
+9) P(all three red)
+10) P(two white and 1 blue)
+11) P(none white)
+12) P(at least one red)
+
+A committee of four is selected from a total of 4 freshmen, 5 sophomores, and 6 juniors. Find the probabilities for the following events.
+
+13) At least three freshmen.
+14) No sophomores.
+15) All four of the same class.
+16) Not all four from the same class.
+17) Exactly three of the same class.
+18) More juniors than freshmen and sophomores combined.
+
+Five cards are drawn from a deck. Find the probabilities for the following events.
+
+19) Two hearts, two spades, and one club.
+20) A flush of any suit (all cards of a single suit).
+21) A full house of nines and tens (3 nines and 2 tens).
+22) Any full house.
+
+23) A pair of nines and a pair of tens (and the fifth card is not a nine or ten).
+
+24) Any two pairs (two cards of one value, two more cards of another value, and the fifth card does not have the same value as either pair).
+
+Jorge has 6 rock songs, 7 rap songs and 4 country songs that he likes to listen to while he exercises. He randomly selects six (6) of these songs to create a playlist to listen to today while he exercises.
+
+Print page 283.
+
+Find the following probabilities:
+
+25) P(playlist has 2 songs of each type)
+26) P(playlist has no country songs)
+27) P(playlist has 3 rock, 2 rap, and 1 country song)
+28) P(playlist has 3 or 4 rock songs and the rest are rap songs)
+
+A project is staffed 12 people: 5 engineers, 4 salespeople, and 3 customer service representatives. A committee of 5 people is selected to make a presentation to senior management.
+
+Find the probabilities of the following events.
+
+29) The committee has 2 engineers, 2 salespeople, and 1 customer service representative.
+30) The committee contains 3 engineer and 2 salespeople.
+31) The committee has no engineers.
+32) The committee has all salespeople.
+
+Do the following birthday problems.
+
+33) If there are 5 people in a room, what is the probability that no two have the same birthday?
+34) If there are 5 people in a room, find the probability that at least 2 have the same birthday.
+
+Print page 284.
+
+SECTION 8.4 — CONDITIONAL PROBABILITY
+
+Learning Objectives
+
+In this section, you will learn to:
+
+recognize situations involving conditional probability
+
+calculate conditional probabilities
+
+Suppose a friend asks you the probability that it will snow today.
+
+If you are in Boston, Massachusetts in the winter, the probability of snow today might be quite substantial. If you are in Cupertino, California in summer, the probability of snow today is very tiny, this probability is pretty much 0.
+
+Let:
+
+A = the event that it will snow today
+
+B = the event that today you are in Boston in wintertime
+
+C = the event that today you are in Cupertino in summertime
+
+Because the probability of snow is affected by the location and time of year, we can’t just write P(A) for the probability of snow. We need to indicate the other information we know -location and time of year. We need to use conditional probability.
+
+The event we are interested in is event A for snow. The other event is called the condition, representing location and time of year in this case.
+
+We represent conditional probability using a vertical line | that means “if”, or “given that”, or “if we know that”. The event of interest appears on the left of the |. The condition appears on the right side of the |.
+
+The probability it will snow given that (if) you are in Boston in the winter is represented by P \left( A | B\right) . In this case, the condition is B.
+
+The probability that it will snow given that (if) you are in Cupertino in the summer is represented by P(A | C). In this case, the condition is C.
+
+Now, let’s examine a situation where we can calculate some probabilities.
+
+Suppose you and a friend play a game that involves choosing a single card from a well-shuffled deck. Your friend deals you one card, face down, from the deck and offers you the following deal: If the card is a king, he will pay you $5, otherwise, you pay him $1. Should you play the game?
+
+You reason in the following manner. Since there are four kings in the deck, the probability of obtaining a king is 4/52 or 1/13. So, probability of not obtaining a king is 12/13. This implies that the ratio of your winning to losing is 1 to 12, while the payoff ratio is only $1 to $5. Therefore, you determine that you should not play.
+
+But consider the following scenario. While your friend was dealing the card, you happened to get a glance of it and noticed that the card was a face card. Should you, now, play the game?
+
+Since there are 12 face cards in the deck, the total elements in the sample space are no longer 52, but just 12. This means the chance of obtaining a king is 4/12 or 1/3. So your chance of winning is 1/3 and of losing 2/3. This makes your winning to losing ratio 1 to 2 which fares much better with the payoff ratio of $1 to $5. This time, you determine that you should play.
+
+In the second part of the above example, we were finding the probability of obtaining a king knowing that a face card had shown. This is an example of conditional probability. Whenever we are finding the probability of an event E under the condition that another event F has happened, we are finding conditional probability.
+
+Print page 285.
+
+The symbol P(E | F) denotes the problem of finding the probability of E given that F has occurred. We read P(E | F) as "the probability of E, given F."
+
+Example 1
+
+A family has three children. Find the conditional probability of having two boys and a girl given that the first born is a boy.
+
+Solution
+
+Let event E be that the family has two boys and a girl, and F that the first born is a boy.
+
+First, we the sample space for a family of three children as follows.
+
+S = \BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG\
+
+Since we know the first born is a boy, our possibilities narrow down to four outcomes: BBB, BBG, BGB, and BGG.
+
+Among the four, BBG and BGB represent two boys and a girl.
+
+Therefore, P(E | F) = 2/4 or 1/2.
+
+Example 2
+
+One six sided die is rolled once.
+
+Find the probability that the result is even.
+
+Find the probability that the result is even given that the result is greater than three.
+
+Solution
+
+The sample space is S = 1,2,3,4,5,6
+
+Let event E be that the result is even and T be that the result is greater than 3.
+
+a. P(E) = 3/6 because E = 2,4,6
+
+b. Because T = 4,5,6, we know that 1, 2, 3 cannot occur; only outcomes 4, 5, 6 are possible. Therefore of the values in E, only 4, 6 are possible.
+
+Therefore, P(E|T) = 2/3
+
+Example 3
+
+A fair coin is tossed twice.
+
+Find the probability that the result is is two heads.
+
+Find the probability that the result is two heads given that at least one head is obtained.
+
+Solution
+
+The sample space is S = HH, HT, TH, TT
+
+Let event E be that the two heads are obtained and F be at least one head is obtained
+
+a. P(E) = 1/4 because E = HH and the sample space S has 4 outcomes.
+
+Print page 286.
+
+b. F = HH, HT, TH. Since at least one head was obtained, TT did not occur. We are interested in the probability event E=HH out of the 3 outcomes in the reduced sample space F.
+
+Therefore, P(E|F) = 1/3
+
+Let us now develop a formula for the conditional probability P(E | F).
+
+Suppose an experiment consists of n equally likely events. Further suppose that there are m elements in F, and c elements in E \cap F, as shown in the following Venn diagram.
+
+Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is disclosed here.
+
+If the event F has occurred, the set of all possible outcomes is no longer the entire sample space, but instead, the subset F. Therefore, we only look at the set F and at nothing outside of F. Since F has m elements, the denominator in the calculation of P(E | F) is m. We may think that the numerator for our conditional probability is the number of elements in E. But clearly we cannot consider the elements of E that are not in F. We can only count the elements of E that are in F, that is, the elements in E \cap F. Therefore,
+
+P(E | F)=\fraccm
+
+Dividing both the numerator and the denominator by n, we get
+
+P(E | F)=\fracc / nm / n
+
+But c/n = P(E \cap F), and m/n = P(F).
+
+Substituting, we derive the following formula for P(E | F).
+
+Conditional Probability Rule
+
+For two events E and F, the probability of "E Given F" is
+
+P(E | F)=\fracP(E \cap F)P(F)
+
+Example 4
+
+A single die is rolled. Use the above formula to find the conditional probability of obtaining an even number given that a number greater than three has shown.
+
+Solution
+
+Let E be the event that an even number shows, and F be the event that a number greater than three shows. We want P(E | F).
+
+E = 2, 4, 6 and F = 4, 5, 6. Which implies, E \cap F = 4, 6
+
+Print page 287.
+
+Therefore, P(F) = 3/6, and P(E \cap F) = 2/6
+
+P(E | F)=\fracP(E \cap F)P(F)=\frac2 / 63 / 6=\frac23 .
+
+Example 5
+
+The following table shows the distribution by gender of students at a community college who take public transportation and the ones who drive to school.
+
+Male(M)
+Female(F)
+Total
+Public Transportation(T)
+8
+13
+21
+Drive(D)
+39
+40
+79
+Total
+47
+53
+100
+
+The events M, F, T, and D are self explanatory. Find the following probabilities.
+
+P(D | M)
+
+P(F | D)
+
+P(M | T)
+
+Solution 1
+
+Conditional probabilities can often be found directly from a contingency table. If the condition corresponds to only one row or only one column in the table, then you can ignore the rest of the table and read the conditional probability directly from the row or column indicated by the condition.
+
+The condition is event M; we can look at only the “Male” column of the table and ignore the rest of the table: P(D | M)=\frac3947.
+
+The condition is event D; we can look at only the “Drive” row of the table and ignore the rest of the table: P(F | D)=\frac4079.
+
+The condition is event T; we can look at only the “Public Transportation” row of the table and ignore the rest of the table: P(M | T)=\frac821.
+
+Solution 2
+
+We use the conditional probability formula P(E | F)=\fracP(E \cap F)P(F).
+
+P(D | M)=\fracP(D \cap M)P(M)=\frac39 / 10047 / 100=\frac3947 .
+
+P(F | D)=\fracP(F \cap D)P(D)=\frac40 / 10079 / 100=\frac4079 .
+
+P(M | T)=\fracP(M \cap T)P(T)=\frac8 / 10021 / 100=\frac821
+
+Example 6
+
+Given P(E) = .5, P(F) = .7, and P(E \cap F) = .3. Find the following:
+
+P(E | F)
+
+P(F | E)
+
+Solution
+
+Print page 288.
+
+We use the conditional probability formula.
+
+P(E | F)=\fracP(E \cap F)P(F)=\frac37=\frac37
+
+P(F | E)=\fracP(E \cap F)P(E)=.3 / .5=3 / 5
+
+Print page 289.
+
+Example 7
+
+E and F are mutually exclusive events such that P(E) = .4, P(F) = .9. Find P(E | F).
+
+Solution
+
+E and F are mutually exclusive, so P(E \cap F) = 0. Therefore P(E | F)=\fracP(E \cap F)P(F)=\frac09=0.
+
+Example 8
+
+Given P(F | E) = .5, and P(E \cap F) = .3. Find P(E).
+
+Solution
+
+Using the conditional probability formula P(E | F)=\fracP(E \cap F)P(F), we get
+
+P(F | E)=\fracP(E \cap F)P(E)
+
+Substituting and solving:
+
+.5=\frac.3P(E) \quad \text or \quad P(E)=3 / 5
+
+Example 9
+
+In a family of three children, find the conditional probability of having two boys and a girl, given that the family has at least two boys.
+
+Solution
+
+Let event E be that the family has two boys and a girl, and let F be the probability that the family has at least two boys. We want P(E | F).
+
+We list the sample space along with the events E and F.
+
+\beginaligned &S=\BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG\\\ &E=\BBG, BGB, GBB\ \text and F=\BBB, BBG, BGB, GBB\\\ &E \cap F=\BBG, BGB, GBB\ \endaligned
+
+Therefore, P(F) = 4/8, and P(E \cap F) = 3/8, and
+
+P(E | F)=\fracP(E \cap F)P(E) =\frac3/84/8 =\frac34 .
+
+Example 10
+
+At a community college 65% of the students subscribe to Amazon Prime, 50% subscribe to Netflix, and 20% subscribe to both. If a student is chosen at random, find the following probabilities:
+
+the student subscribes to Amazon Prime given that he subscribes to Netflix
+
+the student subscribes to Netflix given that he subscribes to Amazon Prime
+
+Solution
+
+Let A be the event that the student subscribes to Amazon Prime, and N be the event that the student subscribes to Netflix.
+
+First identify the probabilities and events given in the problem.
+
+P(student subscribes to Amazon Prime) = P(A) = 0.65
+
+P(student subscribes to Netflix) = P(N) = 0.50
+
+P(student subscribes to both Amazon Prime and Netflix) = P(A \cap N) = 0.20
+
+Then use the conditional probability rule:
+
+P(A | N)=\fracP(A \cap N)P(N) = \frac.20.50 = \frac25
+
+P(N | A)=\fracP(A \cap N)P(A) = \frac.20.65 = \frac413
+
+Print page 290.
+
+SECTION 8.4 PROBLEM SET: CONDITIONAL PROBABILITY
+
+Questions 1 - 4: Do these problems using the conditional probability formula: P(A | B)=\fracP(A \cap B)P(B).
+
+A card is drawn from a deck. Find the conditional probability of P(a queen | a face card).
+
+A card is drawn from a deck. Find the conditional probability of P(a queen | a club).
+
+A die is rolled. Find the conditional probability that it shows a three if it is known that an odd number has shown.
+
+If P(A) = .3 , P(B) = .4, P(A and B) = .12, find:
+
+P(A | B)
+
+P(B | A)
+
+Questions 5 - 8 refer to the following: The table shows the distribution of Democratic and Republican U.S. Senators by gender in the 114th Congress as of January 2015.
+
+MALE(M)
+FEMALE(F)
+TOTAL
+DEMOCRATS (D)
+30
+14
+44
+REPUBLICANS(R)
+48
+6
+54
+OTHER (T)
+2
+0
+2
+TOTALS
+80
+20
+100
+
+Use this table to determine the following probabilities:
+
+P(M | D)
+
+P(D | M)
+
+P(F | R)
+
+P(R | F)
+
+Do the following conditional probability problems.
+
+At a college, 20% of the students take Finite Math, 30% take History, and 5% take both Finite Math and History. If a student is chosen at random, find the following conditional probabilities.
+
+He is taking Finite Math given that he is taking History.
+
+He is taking History assuming that he is taking Finite Math.
+
+At a college, 60% of the students pass Accounting, 70% pass English, and 30% pass both of these courses. If a student is selected at random, find the following conditional probabilities.
+
+He passes Accounting given that he passed English.
+
+He passes English assuming that he passed Accounting.
+
+If P(F) = .4, P(E | F) = .3, find P(E and F).
+
+P(E) = .3, P(F) = .3; E and F are mutually exclusive. Find P(E | F).
+
+Print page 291.
+
+If P(E) = .6, P(E and F) = .24, find P(F | E).
+
+If P(E and F) = .04, P(E | F) = .1, find P(F).
+
+At a college, 72% of courses have final exams and 46% of courses require research papers. 32% of courses have both a research paper and a final exam. Let F be the event that a course has a final exam and R be the event that a course requires a research paper.
+
+Find the probability that a course has a final exam given that it has a research paper.
+
+Find the probability that a course has a research paper if it has a final exam.
+
+SECTION 8.4 PROBLEM SET: CONDITIONAL PROBABILITY
+
+Consider a family of three children. Find the following probabilities.
+
+P(two boys | first born is a boy)
+
+P(all girls | at least one girl is born)
+
+P(children of both sexes | first born is a boy)
+
+P(all boys | there are children of both sexes)
+
+Questions 21 - 26 refer to the following: The table shows highest attained educational status for a sample of US residents age 25 or over:
+
+(D) Did not Complete
+
+High School
+
+(H) High School
+
+Graduate
+
+(C)
+
+Some
+
+College
+
+(A) Associate
+
+Degree
+
+(B) Bachelor
+
+Degree
+
+(G)
+
+Graduate
+
+Degree
+
+TOTAL
+25-44 (R)
+95
+228
+143
+81
+188
+61
+796
+45-64 (S)
+83
+256
+136
+80
+150
+67
+772
+65+ (T)
+96
+191
+84
+36
+80
+41
+528
+Total
+274
+675
+363
+197
+418
+169
+2096
+
+Use this table to determine the following probabilities:
+
+P(C | T)
+
+P(S | A)
+
+P(C and T)
+
+P(R | B)
+
+P(B | R)
+
+P(G|S)
+
+Print page 292.
+
+SECTION 8.5 — INDEPENDENT EVENTS
+
+Learning Objectives
+
+In this section, you will:
+
+Define independent events
+
+Identify whether two events are independent or dependent
+
+In the last section, we considered conditional probabilities. In some examples, the probability of an event changed when additional information was provided. This is not always the case. The additional information may or may not alter the probability of the event. In Example 1 we revisit the discussion at the beginning of the previous section and then contrast that with Example 2.
+
+Example 1
+
+A card is drawn from a deck. Find the following probabilities.
+
+The card is a king.
+
+The card is a king given that the card is a face card.
+
+Solution
+
+a. Clearly, P(The card is a king) = 4/52 = 1/13.
+
+b. To find P(The card is a king | The card is a face card), we reason as follows:
+
+There are 12 face cards in a deck of cards. There are 4 kings in a deck of cards.
+
+P(The card is a king | The card is a face card) = 4/12 = 1/3.
+
+The reader should observe that in the above example,
+
+P(The card is a king | The card is a face card) \neq P(The card is a king)
+
+In other words, the additional information, knowing that the card selected is a face card changed the probability of obtaining a king.
+
+Example 2
+
+A card is drawn from a deck. Find the following probabilities.
+
+The card is a king.
+
+The card is a king given that a red card has shown.
+
+Solution
+
+a. Clearly, P(The card is a king) = 4/52 = 1/13.
+
+b. To find P(The card is a king | A red card has shown), we reason as follows:
+
+Since a red card has shown, there are only twenty six possibilities. Of the 26 red cards, there are two kings. Therefore,
+
+Print page 293.
+
+P(The card is a king | A red card has shown) = 2/26 = 1/13.
+
+The reader should observe that in the above example,
+
+P(The card is a king | A red card has shown) = P(The card is a king)
+
+In other words, the additional information, a red card has shown, did not affect the probability of obtaining a king.
+
+Whenever the probability of an event E is not affected by the occurrence of another event F, and vice versa, we say that the two events E and F are independent. This leads to the following definition.
+
+Definition: Independent
+
+Two Events E and F are independent if and only if at least one of the following two conditions is true.
+
+P(E | F)=P(E) or
+
+P(F | E)=P(F)
+
+If the events are not independent, then they are dependent.
+
+If one of these conditions is true, then both are true.
+
+We can use the definition of independence to determine if two events are independent. We can use that definition to develop another way to test whether two events are independent.
+
+Recall the conditional probability formula:
+
+P(E | F)=\fracP(E \cap F)P(F)
+
+Multiplying both sides by P(F), we get
+
+P(E \cap F)=P(E | F) P(F)
+
+Now if the two events are independent, then by definition
+
+P(E | F)=P(E)
+
+Substituting, P(E \cap F)=P(E) P(F)
+
+We state it formally as follows.
+
+Test For Independence
+
+Two events E and F are independent if and only if
+
+P(E \cap F)=P(E) P(F)
+
+In the Examples 3 and 4, we’ll examine how to check for independence using both methods:
+
+Examine the probability of intersection of events to check whether P(E \cap F)=P(E) P(F)
+
+Examine conditional probabilities to check whether P(E | F)=P(E) or P(F|E)=P(F)
+
+We need to use only one of these methods. Both methods, if used properly, will always give results that are consistent with each other.
+
+Print page 294.
+
+Use the method that seems easier based on the information given in the problem.
+
+Example 3
+
+The table below shows the distribution of color-blind people by gender.
+
+Male(M)
+Female(F)
+Total
+Color-Blind(C)
+6
+1
+7
+Not Color-Blind(N)
+46
+47
+93
+Total
+52
+48
+100
+
+where M represents male, F represents female, C represents color-blind, and N represents not color-blind. Are the events color-blind and male independent?
+
+Solution 1: According to the test for independence, C and M are independent if and only if P(C \cap M)=P(C) P(M).
+
+From the table: P(C) = 7/100, P(M) = 52/100 and P(C \cap M) = 6/100
+
+So P(C) P(M) = (7/100)(52/100) = .0364
+
+which is not equal to P(C \cap M) = 6/100 = .06
+
+Therefore, the two events are not independent. We may say they are dependent.
+
+Print page 295.
+
+Solution 2: C and M are independent if and only if P(C|M) = P(C).
+
+From the total column P(C) = 7/100 = 0.07
+
+From the male column P(C|M) = 6/52= 0.1154
+
+Therefore P(C|M) \neq P(C), indicating that the two events are not independent.
+
+Example 4
+
+In a city with two airports, 100 flights were surveyed. 20 of those flights departed late.
+
+45 flights in the survey departed from airport A; 9 of those flights departed late.
+
+55 flights in the survey departed from airport B; 11 flights departed late.
+
+Are the events "depart from airport A" and "departed late" independent?
+
+Solution 1
+
+Let A be the event that a flight departs from airport A, and L the event that a flight departs late. We have
+
+P(A \cap L) = 9/100, P(A) = 45/100 and P(L) = 20/100
+
+In order for two events to be independent, we must have P(A \cap L) = P(A) P(L)
+
+Since P(A \cap L) = 9/100 = 0.09
+
+and P(A) P(L) = (45/100)(20/100) = 900/10000 = 0.09
+
+the two events "departing from airport A" and "departing late" are independent.
+
+Solution 2
+
+The definition of independent events states that two events are independent if P(E|F)=P(E).
+
+In this problem we are given that
+
+P(L|A) = 9/45= 0.2 and P(L) = 20/100 = 0.2
+
+P(L|A) = P(L), so events "departing from airport A" and "departing late" are independent.
+
+Example 5
+
+A coin is tossed three times, and the events E, F and G are defined as follows:
+
+E: The coin shows a head on the first toss.
+
+F: At least two heads appear.
+
+G: Heads appear in two successive tosses.
+
+Determine whether the following events are independent.
+
+E and F
+
+F and G
+
+E and G
+
+Solution
+
+We list the sample space, the events, their intersections and the probabilities.
+
+\beginaligned &S=\HHH, HHT, HTH, HTT, THH, THT, TTH, TTT\\ &\beginarrayll E=\HHH, HHT, HTH, HTT\, & P(E)=4 / 8 \text or 1 / 2 \\ F=\HHH, HHT, HTH, THH\, & P(F)=4 / 8 \text or 1 / 2 \\ G=\HHT, THH\, & P(G)=2 / 8 \text or 1 / 4 \\ E \cap F=\HHH, HHT, HTH\, & P(E \cap F)=3 / 8 \\ F \cap G=\HHT, THH\, & P(F \cap G)=2 / 8 \text or 1 / 4 \\ E \cap G=\HHT\ & P(E \cap G)=1 / 8 \endarray \endaligned
+
+a. E and F will be independent if and only if P(E \cap F) = P(E) P(F)
+
+P(E \cap F) = 3/8 and P(E) P(F) = 1/2 \cdot 1/2 = 1/4.
+
+Since 3/8 ≠ 1/4, we have P(E \cap F) \neq P(E) P(F).
+
+Events E and F are not independent.
+
+b. F and G will be independent if and only if P(F \cap G) = P(F) P(G).
+
+P(F \cap G) = 1/4 and P(F) P(G) = 1/2 \cdot 1/4 =1/8.
+
+Since 3/8 ≠ 1/4, we have P(F \cap G) \neq P(F) P(G).
+
+Events F and G are not independent.
+
+c. E and G will be independent if P(E \cap G) = P(E) P(G)
+
+P(E \cap G) = 1/8 and P(E) P(G) = 1/2 \cdot 1/4 =1/8
+
+Print page 296.
+
+Events E and G are independent events because P(E \cap G) = P(E) P(G)
+
+Example 6
+
+The probability that Jaime will visit his aunt in Baltimore this year is .30, and the probability that he will go river rafting on the Colorado river is .50. If the two events are independent, what is the probability that Jaime will do both?
+
+Solution
+
+Let A be the event that Jaime will visit his aunt this year, and R be the event that he will go river rafting.
+
+We are given P(A) = .30 and P(R) = .50, and we want to find P(A \cap R).
+
+Since we are told that the events A and R are independent,
+
+P(A \cap R)=P(A) P(R)=(.30)(.50)=.15
+
+Example 7
+
+Given P(B | A) = .4. If A and B are independent, find P(B).
+
+Solution
+
+If A and B are independent, then by definition P(B | A) = P(B)
+
+Therefore, P(B) = .4
+
+Example 8
+
+Given P(A) =.7, P(B| A) = .5. Find P(A \cap B).
+
+Solution 1
+
+By definition P(B | A)=\fracP(A \cap B)P(A)
+
+Substituting, we have
+
+.5=\fracP(A \cap B).7
+
+Therefore, P(A \cap B) = .35
+
+Solution 2
+
+Again, start with P(B | A)=\fracP(A \cap B)P(A)
+
+Multiplying both sides by P(A) gives
+
+P(A \cap B)=P(B | A) P(A)=(.5)(.7)=.35
+
+Both solutions to Example 8 are actually the same, except that in Solution 2 we delayed substituting the values into the equation until after we solved the equation for P(A \cap B). That gives the following result:
+
+Print page 297.
+
+Multiplication Rule for events that are NOT independent
+
+If events E and F are not independent
+
+P(E \cap F)=P(E | F) P(F) \quad \text and \quad P(E \cap F)=P(F | E) P(E)
+
+Example 9
+
+Given P(A) =.5, P(A \cup B ) = .7, if A and B are independent, find P(B).
+
+Solution
+
+The addition rule states that
+
+P(A \cup B)=P(A)+P(B)-P(A \cap B)
+
+Since A and B are independent, P(A \cap B)=P(A) P(B)
+
+We substitute for P(A \cap B) in the addition formula and get
+
+P(A \cup B)=P(A)+P(B)-P(A) P(B)
+
+By letting P(B) = x, and substituting values, we get
+
+\beginarrayl .7=.5+x-.5 x \\ .7=.5+.5 x \\ .2=.5 x \\ .4=x \endarray
+
+Therefore, P(B) = .4
+
+Print page 298.
+
+SECTION 8.5 PROBLEM SET: INDEPENDENT EVENTS
+
+The distribution of the number of fiction and non-fiction books checked out at a city's main library and at a smaller branch on a given day is as follows.
+
+MAIN (M)
+BRANCH (B)
+TOTAL
+FICTION (F)
+300
+100
+400
+NON-FICTION (N)
+150
+50
+200
+TOTALS
+450
+150
+600
+
+Use this table to determine the following probabilities:
+
+P(F)
+
+P(M | F)
+
+P(N | B)
+
+4. Is the fact that a person checks out a fiction book independent of the main library? Use probabilities to justify your conclusion.
+
+For a two-child family, let the events E, F, and G be as follows.
+
+E: The family has at least one boy F: The family has children of both sexes G: The family's first born is a boy
+
+Find the following.
+
+P(E)
+
+P(F)
+
+P(E \cap F)
+
+Are E and F independent? Use probabilities to justify your conclusion.
+
+Find the following.
+
+P(F)
+
+P(G)
+
+P(F \cap G)
+
+Are F and G independent? Use probabilities to justify your conclusion.
+
+Do the following problems involving independence.
+
+If P(E) = .6, P(F) = .2, and E and F are independent, find P(E and F).
+
+If P(E) = .6, P(F) = .2, and E and F are independent, find P(E or F).
+
+If P(E) = .9, P(F | E) = .36, and E and F are independent, find P(F).
+
+If P(E) = .6, P(E or F) = .8, and E and F are independent, find P(F).
+
+Print page 299.
+
+In a survey of 100 people, 40 were casual drinkers, and 60 did not drink. Of the ones who drank, 6 had minor headaches. Of the non-drinkers, 9 had minor headaches. Are the events "drinkers" and "had headaches" independent?
+
+It is known that 80% of the people wear seat belts, and 5% of the people quit smoking last year. If 4% of the people who wear seat belts quit smoking, are the events, wearing a seat belt and quitting smoking, independent?
+
+John's probability of passing statistics is 40%, and Linda's probability of passing the same course is 70%. If the two events are independent, find the following probabilities.
+
+P( both of them will pass statistics)
+
+P(at least one of them will pass statistics)
+
+Jane is flying home for the Christmas holidays. She has to change planes twice. There is an 80% chance that she will make the first connection, and a 90% chance that she will make the second connection. If the two events are independent, find the probabilities:
+
+P( Jane will make both connections)
+
+P(Jane will make at least one connection)
+
+For a three-child family, let the events E, F, and G be as follows.
+
+E: The family has at least one boy F: The family has children of both sexes G: The family's first born is a boy
+
+Find the following.
+
+P(E)
+
+P(F)
+
+P(E \cap F)
+
+Are E and F independent?
+
+Find the following.
+
+P(F)
+
+P(G)
+
+P(F \cap G)
+
+Are F and G independent?
+
+SECTION 8.5 PROBLEM SET: INDEPENDENT EVENTS
+
+P(K|D) = 0.7, P(D) = 0.25 and P(K)=0.7
+
+Are events K and D independent? Use probabilities to justify your conclusion.
+
+Find P(K \cap D)
+
+P(R|S) = 0.4, P(S) = 0.2 and P(R)=0.3
+
+Are events R and S independent? Use probabilities to justify your conclusion.
+
+Find P(R \cap S)
+
+At a college: 54% of students are female 25% of students are majoring in engineering. 15% of female students are majoring in engineering. Event E = student is majoring in engineering Event F = student is female
+
+Are events E and F independent? Use probabilities to justify your conclusion.
+
+Find P(E \cap F)
+
+At a college: 54% of all students are female 60% of all students receive financial aid. 60% of female students receive financial aid. Event A = student receives financial aid Event F = student is female
+
+Are events A and F independent? Use probabilities to justify your conclusion.
+
+Find P(A \cap F)
+
+Print page 300.
+
+SECTION 8.6 — CHAPTER REVIEW
+
+SECTION 8.6 PROBLEM SET: CHAPTER REVIEW
+
+Two dice are rolled. Find the probability that the sum of the dice is
+
+four
+
+five
+
+A jar contains 3 red, 4 white, and 5 blue marbles. If a marble is chosen at random, find the following probabilities:
+
+P(red or blue)
+
+P(not blue)
+
+A card is drawn from a standard deck. Find the following probabilities:
+
+P(a jack or a king)
+
+P(a jack or a spade)
+
+A basket contains 3 red and 2 yellow apples. Two apples are chosen at random. Find the following probabilities:
+
+P(one red, one yellow)
+
+P(at least one red)
+
+A basket contains 4 red, 3 white, and 3 blue marbles. Three marbles are chosen at random. Find the following probabilities:
+
+P(two red, one white)
+
+P(first red, second white, third blue)
+
+P(at least one red)
+
+P(none red)
+
+Given a family of four children. Find the following probabilities:
+
+P(All boys)
+
+P(1 boy and 3 girls)
+
+Consider a family of three children. Find the following:
+
+P(children of both sexes | first born is a boy)
+
+P(all girls | children of both sexes)
+
+Mrs. Rossetti is flying from San Francisco to New York. On her way to the San Francisco Airport she encounters heavy traffic and determines that there is a 20% chance that she will be late to the airport and will miss her flight. Even if she makes her flight, there is a 10% chance that she will miss her connecting flight at Chicago. What is the probability that she will make it to New York as scheduled?
+
+At a college, twenty percent of the students take history, thirty percent take math, and ten percent take both. What percent of the students take at least one of these two courses?
+
+In a T-maze, a mouse may run to the right (R) or may run to the left (L). A mouse goes up the maze three times, and events E and F are described as follows: \text E: Runs to the right on the first trial \quad \text F: Runs to the left two consecutive times Determine whether the events E and F are independent.
+
+A college has found that 20% of its students take advanced math courses, 40% take advanced English courses and 15% take both advanced math and advanced English courses. If a student is selected at random, what is the probability that
+
+he is taking English given that he is taking math?
+
+he is taking math or English?
+
+If there are 35 students in a class, what is the probability that at least two have the same birthday?
+
+A student feels that her probability of passing accounting is .62, of passing mathematics is .45, and her passing accounting or mathematics is .85. Find the probability that the student passes both accounting and math.
+
+There are nine judges on the U. S. Supreme Court. Suppose that five are conservative and four are liberal. This year the court will act on six major cases. What is the probability that out of six cases the court will favor the conservatives in at least four?
+
+Five cards are drawn from a deck. Find the probability of obtaining
+
+four cards of a single suit
+
+two cards of one suit, two of another suit, and one from the remaining
+
+a pair(e.g. two aces and three other cards)
+
+a straight flush(five in a row of a single suit but not a royal flush)
+
+The following table shows a distribution of drink preferences by gender.
+
+Print page 301.
+
+Coke(C)
+Pepsi(P)
+Seven Up(S)
+TOTALS
+Male(M)
+60
+50
+22
+132
+Female(F)
+50
+40
+18
+108
+TOTALS
+110
+90
+40
+240
+
+The events M, F, C, P and S are defined as Male, Female, Coca Cola, Pepsi, and Seven Up, respectively. Find the following:
+
+P(F | S)
+
+P( P | F)
+
+P(C | M)
+
+P(M | P \cup C)
+
+Are the events F and S mutually exclusive?
+
+Are the events F and S independent?
+
+At a clothing outlet 20% of the clothes are irregular, 10% have at least a button missing and 4% are both irregular and have a button missing. If Martha found a dress that has a button missing, what is the probability that it is irregular?
+
+A trade delegation consists of four Americans, three Japanese and two Germans. Three people are chosen at random. Find the following probabilities:
+
+P(two Americans and one Japanese)
+
+P(at least one American)
+
+P(One of each nationality)
+
+P(no German)
+
+A coin is tossed three times, and the events E and F are as follows. \text E: It shows a head on the first toss \quad \text F: Never turns up a tail Are the events E and F independent?
+
+If P(E) = .6 and P(F) = .4 and E and F are mutually exclusive, find P(E and F).
+
+If P(E)=.5 and P(F)=.3 and E and F are independent, find P(E \cup F).
+
+If P(F)=.9 and P(E | F)=.36 and E and F are independent, find P(E).
+
+If P(E)=.4 and P(E or F) =.9 and E and F are independent, find P(F).
+
+If P(E) = .4 and P(F | E) = .5, find P(E and F).
+
+If P(E) = .6 and P(E and F) = .3, find P(F | E).
+
+If P(E ) = .3 and P(F) = .4 and E and F are independent, find P(E | F).
+
+======================================================================
+
+ANSWERS TO CHAPTER 8 EXERCISES (computed)
+
+No exercise key exists in the source. Every answer below was computed exactly for this edition and is marked (computed).
+Disclosed readings: exercise 8.1.6's sample space is given as the 6
+unordered pairs (the ordered form has 12 outcomes); review problem 14
+is read as six independent cases, each favoring the conservatives
+with probability 5/9. Both readings are flagged at their problems
+for the auditor.
+
+8.4.15/16 are the two halves of the 72%-courses stem, numbered (computed)
+8.1.1: S = {1, 2, 3, 4, 5, 6} (computed)
+8.1.2: S = {HH, HT, TH, TT} (computed)
+8.1.3: S = {(1,H),(2,H),(3,H),(4,H),(5,H),(6,H),(1,T),(2,T),(3,T),(4,T),(5,T),(6,T)} (computed)
+8.1.4: S = {HHH, HHT, HTH, HTT, THH, THT, TTH, TTT} (computed)
+8.1.5: S = {(a,b): a,b in 1..6}, 36 outcomes (computed)
+8.1.6: S = {{1,2},{1,3},{1,4},{2,3},{2,4},{3,4}} (unordered pairs; ordered form has 12 outcomes) (computed)
+8.1.7: 1/13 (computed)
+8.1.8: 1/2 (computed)
+8.1.9: 1/4 (computed)
+8.1.10: 3/13 (computed)
+8.1.11: 4/13 (computed)
+8.1.12: 1/52 (computed)
+8.1.13: 3/10 (computed)
+8.1.14: 7/20 (computed)
+8.1.15: 13/20 (computed)
+8.1.16: 0 (computed)
+8.1.17: 3/8 (computed)
+8.1.18: 7/8 (computed)
+8.1.19: 3/4 (computed)
+8.1.20: 1/2 (computed)
+8.1.21: 1/4 (computed)
+8.1.22: 1/4 (computed)
+8.1.23: 1/9 (computed)
+8.1.24: 5/36 (computed)
+8.1.25: 7/36 (computed)
+8.1.26: 1/12 (computed)
+8.1.27: 1/6 (computed)
+8.1.28: 1/3 (computed)
+8.1.29: 2/3 (computed)
+8.1.30: 0 (computed)
+8.1.31: 1/2 (computed)
+8.1.32: 1/4 (computed)
+8.1.33: 1/16 (computed)
+8.2.1: Yes, mutually exclusive (computed)
+8.2.2: No (king of hearts is both) (computed)
+8.2.3: No (4 and 6 are both) (computed)
+8.2.4: No ((2,6),(6,2) are both) (computed)
+8.2.5: No (two heads includes one tail) (computed)
+8.2.6: No (e.g. BGB is both) (computed)
+8.2.7: 4/13 (computed)
+8.2.8: 2/3 (computed)
+8.2.9: 13/36 (computed)
+8.2.10: 7/8 (computed)
+8.2.11: 40% (computed)
+8.2.12: 3/10 (computed)
+8.2.13: 3/10 (computed)
+8.2.14: 3/50 (computed)
+8.2.15: 47/50 (computed)
+8.2.16: 17/25 (computed)
+8.2.17: 17/25 (computed)
+8.2.18: 1 (computed)
+8.2.19: No: P(F and R) = 6/100 != 0 (computed)
+8.2.20: Yes: P(F and T) = 0/100 = 0 (computed)
+8.2.21: 0 (computed)
+8.2.22: 3/5 (computed)
+8.2.23: 1/2 (computed)
+8.2.24: 1/5 (computed)
+8.2.25: 2/5 (computed)
+8.2.26: 43/50 (computed)
+8.3.1: 5/14 (computed)
+8.3.2: 15/28 (computed)
+8.3.3: 3/28 (computed)
+8.3.4: 15/56 (computed)
+8.3.5: 1/6 (computed)
+8.3.6: 1/2 (computed)
+8.3.7: 3/10 (computed)
+8.3.8: 1/6 (computed)
+8.3.9: 1/22 (computed)
+8.3.10: 9/110 (computed)
+8.3.11: 14/55 (computed)
+8.3.12: 37/44 (computed)
+8.3.13: 3/91 (computed)
+8.3.14: 2/13 (computed)
+8.3.15: 1/65 (computed)
+8.3.16: 64/65 (computed)
+8.3.17: 108/455 (computed)
+8.3.18: 1/7 (computed)
+8.3.19: 507/16660 (computed)
+8.3.20: 33/16660 (computed)
+8.3.21: 1/108290 (computed)
+8.3.22: 6/4165 (computed)
+8.3.23: 33/54145 (computed)
+8.3.24: 198/4165 (computed)
+8.3.25: 135/884 (computed)
+8.3.26: 33/238 (computed)
+8.3.27: 30/221 (computed)
+8.3.28: 145/1768 (computed)
+8.3.29: 5/22 (computed)
+8.3.30: 5/66 (computed)
+8.3.31: 7/264 (computed)
+8.3.32: 0 (computed)
+8.3.33: 17267274024/17748900625 ~= 0.9729 (computed)
+8.3.34: 481626601/17748900625 ~= 0.0271 (computed)
+8.4.1: 1/3 (computed)
+8.4.2: 1/13 (computed)
+8.4.3: 1/3 (computed)
+8.4.4a: 3/10 (computed)
+8.4.4b: 2/5 (computed)
+8.4.5: 15/22 (computed)
+8.4.6: 3/8 (computed)
+8.4.7: 1/9 (computed)
+8.4.8: 3/10 (computed)
+8.4.9a: 1/6 (computed)
+8.4.9b: 1/4 (computed)
+8.4.10a: 3/7 (computed)
+8.4.10b: 1/2 (computed)
+8.4.11: 3/25 (computed)
+8.4.12: 0 (computed)
+8.4.13: 2/5 (computed)
+8.4.14: 2/5 (computed)
+8.4.15: 16/23 (computed)
+8.4.16: 4/9 (computed)
+8.4.17: 1/2 (computed)
+8.4.18: 1/7 (computed)
+8.4.19: 3/4 (computed)
+8.4.20: 0 (computed)
+8.4.21: 7/44 (computed)
+8.4.22: 80/197 (computed)
+8.4.23: 21/524 (computed)
+8.4.24: 94/209 (computed)
+8.4.25: 47/199 (computed)
+8.4.26: 67/772 (computed)
+8.5.1: 2/3 (computed)
+8.5.2: 3/4 (computed)
+8.5.3: 1/3 (computed)
+8.5.4: Yes, independent: P(F|M) = 300/450 = 2/3 = P(F) (computed)
+8.5.5a: 3/4 (computed)
+8.5.5b: 1/2 (computed)
+8.5.5c: 1/2 (computed)
+8.5.5d: No: P(E)P(F) = 3/8 != 1/2 = P(E and F) (computed)
+8.5.6a: 1/2 (computed)
+8.5.6b: 1/2 (computed)
+8.5.6c: 1/4 (computed)
+8.5.6d: Yes: P(F)P(G) = 1/4 = P(F and G) (computed)
+8.5.7: 3/25 (computed)
+8.5.8: 17/25 (computed)
+8.5.9: 0.36 = P(F) (independence) (computed)
+8.5.10: 1/2 (computed)
+8.5.11: Yes, independent: P(headache|drinker) = 6/40 = 0.15 = 15/100 = P(headache) (computed)
+8.5.12: No: P(quit|seat belt) = 0.04 != 0.05 = P(quit) (computed)
+8.5.13a: 7/25 (computed)
+8.5.13b: 41/50 (computed)
+8.5.14a: 18/25 (computed)
+8.5.14b: 49/50 (computed)
+8.5.15a: 7/8 (computed)
+8.5.15b: 3/4 (computed)
+8.5.15c: 3/4 (computed)
+8.5.15d: No: P(E)P(F) = 21/32 != 3/4 = P(E and F) (computed)
+8.5.16a: 3/4 (computed)
+8.5.16b: 1/2 (computed)
+8.5.16c: 3/8 (computed)
+8.5.16d: Yes: P(F)P(G) = 3/8 = P(F and G) (computed)
+8.5.17a: Yes: P(K|D) = 0.7 = P(K) (computed)
+8.5.17b: 7/40 (computed)
+8.5.18a: No: P(R|S) = 0.4 != 0.3 = P(R) (computed)
+8.5.18b: 2/25 (computed)
+8.5.19a: No: P(engineering|female) = 0.15 != 0.25 (computed)
+8.5.19b: 81/1000 (computed)
+8.5.20a: Yes: P(aid|female) = 0.60 = P(aid) (computed)
+8.5.20b: 81/250 (computed)
+R.1a: 1/12 (computed)
+R.1b: 1/9 (computed)
+R.2a: 2/3 (computed)
+R.2b: 7/12 (computed)
+R.3a: 2/13 (computed)
+R.3b: 4/13 (computed)
+R.4a: 3/5 (computed)
+R.4b: 9/10 (computed)
+R.5a: 3/20 (computed)
+R.5b: 1/20 (computed)
+R.5c: 5/6 (computed)
+R.5d: 1/6 (computed)
+R.6a: 1/16 (computed)
+R.6b: 1/4 (computed)
+R.7a: 3/4 (computed)
+R.7b: 0 (computed)
+R.8: 18/25 (computed)
+R.9: 40% (computed)
+R.10: No: P(E)P(F) = 3/16 != 1/8 = P(E and F) (computed)
+R.11a: 3/4 (computed)
+R.11b: 9/20 (computed)
+R.12: 13677168200803651780827706484500017623156651426028795675756770616211406378144095277/16794510923017348804667292991202383944908286162607766993628741867840290069580078125 ~= 0.8144 (computed)
+R.13: 11/50 (computed)
+R.14 (disclosed reading: per-case P = 5/9, cases independent): 240625/531441 ~= 0.4528 (computed)
+R.15a: 143/3332 (computed)
+R.15b: 1521/4165 (computed)
+R.15c: 352/833 (computed)
+R.15d: 3/216580 (computed)
+R.16a: 9/20 (computed)
+R.16b: 10/27 (computed)
+R.16c: 5/11 (computed)
+R.16d: 11/20 (computed)
+R.16e: No: P(F and S) = 18/240 != 0 (computed)
+R.16f: Yes: P(F)P(S) = 0.45 x 1/6 = 0.075 = 18/240 = P(F and S) (computed)
+R.17: 2/5 (computed)
+R.18a: 3/14 (computed)
+R.18b: 37/42 (computed)
+R.18c: 2/7 (computed)
+R.18d: 5/12 (computed)
+R.19: No: P(E)P(F) = 1/16 != 1/8 = P(E and F) (computed)
+R.20: 0 (computed)
+R.21: 13/20 (computed)
+R.22: 0.36 = P(E) (independence) (computed)
+R.23: 5/6 (computed)
+R.24: 1/5 (computed)
+R.25: 1/2 (computed)
+R.26: 3/10 (computed)
+
+======================================================================
+
+DISCLOSURES AND SOURCE DEFECT REGISTER — CHAPTER 8
+
+D8-1. Example 8.1.9 (with replacement): the source text says the event
+E is 'that the sum of the numbers is four' but lists E = {(2, 3), (3, 2)},
+the outcomes for a sum of 5, matching the problem statement; carried as
+printed and flagged here. The same example's note says a replaced marble
+'is not available in the jar to be drawn again' — the opposite of the
+with-replacement meaning stated in its own first note; carried as printed
+and flagged here.
+D8-2. Section 8.3: the source sentence 'The is an important result, called
+the Multiplication Rule' is carried as printed (read 'This is').
+D8-3. Exercise 8.1.6: the problem (two marbles drawn from four) does not
+state ordered or unordered; the answer is given as the 6 unordered pairs
+with the ordered count (12) disclosed here.
+D8-4. Review problem 14 (Supreme Court): the problem gives no per-case
+probability model; the answer reads the six cases as independent, each
+favoring the conservatives with probability 5/9 (the conservative share
+of the nine-justice court), disclosed at the answer.
+D8-5. All four figures are schematic (two tree diagrams, two Venn
+diagrams) and are described in place from the values the surrounding text states; no figure narration exists for this chapter
+and no figure content is invented beyond what the text states.
+D8-6. The LibreTexts 'This page titled...' boilerplate lines are site
+apparatus, not book content, and are not carried; everything else in
+the source pages — prose, examples, tables cell by cell, and all 165
+exercises (33 + 26 + 34 + 26 + 20 + 26 review) — is carried above.
+D8-7. Folio 268 is a boilerplate-only print page (the Section 8.1.1
+page's closing boilerplate in the PDF text layer); its marker stands at
+the corresponding content end, the Ch 1/Ch 7 footer-page pattern, and
+its page-audio script is the marker line alone.

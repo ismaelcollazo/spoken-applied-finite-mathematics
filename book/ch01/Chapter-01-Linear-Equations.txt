@@ -1,0 +1,2000 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+CHAPTER 1 — LINEAR EQUATIONS
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of Chapter 1.
+Equations are given in spoken words first, with the compact printed notation
+after in parentheses. Every worked example is carried step by step, every
+table row by row, and the complete exercise sets are included, with all
+answers separated to the end of the edition. The graphs are computed exactly (rational arithmetic) from the line data stated in the text; each graph reading below was computed from that data, not copied from the picture.
+Audio readings of every graph reading are available as the companion MP3
+files named Finite_Math_Ch1_Fig_<figure number>.mp3. Print-page markers
+("Print page N.", the book's printed folio numbers, aligned against the
+print PDF) stand at every print-page boundary in this chapter (print
+pages 1-35). The source assigns no
+figure numbers; this edition numbers the chapter's graphs Figure 1.1 through
+Figure 1.14 in order of appearance, each tied to its example. Disclosures
+about anything not carried, and the register of source defects, appear at
+the very end.
+
+======================================================================
+
+
+Print page 1.
+
+CHAPTER INTRODUCTION
+======================================================================
+
+In this chapter, you will learn to:
+- Graph a linear equation.
+- Find the slope of a line.
+- Determine an equation of a line.
+- Solve linear systems.
+- Do application problems using linear equations.
+
+The chapter contains: Section 1.1, Graphing a Linear Equation; Section
+1.1.1, Graphing a Linear Equation (Exercises); Section 1.2, Slope of a
+Line; Section 1.2.1, Slope of a Line (Exercises); Section 1.3, Determining
+the Equation of a Line; Section 1.3.1, Determining the Equation of a Line
+(Exercises); Section 1.4, Applications; Section 1.4.1, Applications
+(Exercises); Section 1.5, More Applications; Section 1.5.1, More
+Applications (Exercises); and Section 1.6, Chapter Review.
+
+======================================================================
+
+
+Print page 2.
+
+SECTION 1.1 — GRAPHING A LINEAR EQUATION
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Graph a line when you know its equation.
+2. Graph a line when you are given its equation in parametric form.
+3. Graph and find equations of vertical and horizontal lines.
+
+Graphing a Line from its Equation
+
+Equations whose graphs are straight lines are called linear equations. The
+following are some examples of linear equations: two x minus three y equals
+six; three x equals four y minus seven; y equals two x minus five; two y
+equals three; and x minus two equals zero (2x − 3y = 6, 3x = 4y − 7,
+y = 2x − 5, 2y = 3, and x − 2 = 0).
+
+A line is completely determined by two points. Therefore, to graph a linear
+equation we need to find the coordinates of two points. This can be
+accomplished by choosing an arbitrary value for x or y and then solving for
+the other variable.
+
+----------------------------------------------------------------------
+EXAMPLE 1.1.1
+----------------------------------------------------------------------
+
+Graph the line: y equals three x plus two (y = 3x + 2).
+
+Solution.
+
+We need to find the coordinates of at least two points. We arbitrarily
+choose x equals negative one, x equals zero, and x equals one (x = −1,
+x = 0, and x = 1).
+
+If x equals negative one, then y equals three times negative one, plus two,
+or negative one (y = 3(−1) + 2 = −1). Therefore, the point negative one,
+negative one ((−1, −1)) is a point on this line.
+
+If x equals zero, then y equals three times zero, plus two, or y equals two
+(y = 3(0) + 2 = 2). Hence the point zero, two ((0, 2)).
+
+If x equals one, then y equals five, and we get the point one, five
+((1, 5)).
+
+Below, the results are summarized, and the line is graphed.
+
+Table (points for Example 1.1.1). Row headings: x; y.
+Row x: negative one; zero; one.
+Row y: negative one; two; five.
+
+Figure 1.1. Example 1.1.1. Graph reading. For the line, y equals three x
+plus two. The line rises from left to right, with slope three. Its
+y-intercept is two, at the point zero, two. Points marked on it include:
+the point negative one, negative one; the point zero, two; the point one,
+five.
+
+----------------------------------------------------------------------
+
+
+Print page 3.
+
+EXAMPLE 1.1.2
+----------------------------------------------------------------------
+
+Graph the line: two x plus y equals four (2x + y = 4).
+
+Solution.
+
+Again, we need to find coordinates of at least two points.
+
+We arbitrarily choose x equals negative one, x equals zero, and y equals
+two.
+
+If x equals negative one, then two times negative one, plus y, equals four,
+which results in y equals six (2(−1) + y = 4, so y = 6). Therefore, the
+point negative one, six ((−1, 6)) is a point on this line.
+
+If x equals zero, then two times zero, plus y, equals four, which results
+in y equals four (2(0) + y = 4, so y = 4). Hence the point zero, four
+((0, 4)).
+
+If y equals two, then two x plus two equals four, which yields x equals
+one, and gives the point one, two ((1, 2)).
+
+The table below shows the points, and the line is graphed.
+
+Table (points for Example 1.1.2). Row headings: x; y.
+Row x: negative one; zero; one.
+Row y: six; four; two.
+
+Figure 1.2. Example 1.1.2. Graph reading. For the line, two x plus y equals
+four. The line falls from left to right, with slope negative two. Its
+y-intercept is four, at the point zero, four. Points marked on it include:
+the point negative one, six; the point zero, four; the point one, two.
+
+Intercepts
+
+The points at which a line crosses the coordinate axes are called the
+intercepts. When graphing a line by plotting two points, using the
+intercepts is often preferred because they are easy to find.
+
+To find the value of the x-intercept, we let y equal zero.
+To find the value of the y-intercept, we let x equal zero.
+
+----------------------------------------------------------------------
+EXAMPLE 1.1.3
+----------------------------------------------------------------------
+
+Find the intercepts of the line: two x minus three y equals six
+(2x − 3y = 6), and graph.
+
+Solution.
+
+To find the x-intercept, let y equal zero in the equation, and solve for x.
+
+Two x minus three times zero equals six; two x minus zero equals six;
+two x equals six; x equals three (2x − 3(0) = 6; 2x − 0 = 6; 2x = 6;
+x = 3).
+
+Print page 4.
+
+Therefore, the x-intercept is the point three, zero ((3, 0)).
+
+To find the y-intercept, let x equal zero in the equation, and solve for y.
+
+Two times zero, minus three y, equals six; zero minus three y equals six;
+negative three y equals six; y equals negative two (2(0) − 3y = 6;
+0 − 3y = 6; −3y = 6; y = −2).
+
+Therefore, the y-intercept is the point zero, negative two ((0, −2)).
+
+To graph the line, plot the points for the x-intercept (3, 0) and the
+y-intercept (0, −2), and use them to draw the line.
+
+Figure 1.3. Example 1.1.3. Graph reading. For the line, two x minus three y
+equals six. The line rises from left to right, with slope two thirds. Its
+y-intercept is negative two, at the point zero, negative two. Points marked
+on it include: the point three, zero; the point zero, negative two.
+
+Graphing a Line from its Equation in Parametric Form
+
+In higher math, equations of lines are sometimes written in parametric
+form. For example, x equals three plus two t, y equals one plus t
+(x = 3 + 2t, y = 1 + t). The letter t is called the parameter, or the dummy
+variable.
+
+Parametric lines can be graphed by finding values for x and y by
+substituting numerical values for t. Plot the points using their (x, y)
+coordinates and use the points to draw the line.
+
+----------------------------------------------------------------------
+EXAMPLE 1.1.4
+----------------------------------------------------------------------
+
+Graph the line given by the parametric equations: x equals three plus two
+t, y equals one plus t (x = 3 + 2t, y = 1 + t).
+
+Solution.
+
+Let t equal zero, one and two; for each value of t find the corresponding
+values for x and y.
+
+The results are given in the table below.
+
+Print page 5.
+
+Table (points for Example 1.1.4). Column headings: t; x; y; Point on Line.
+Row t equals zero: x equals three; y equals one; point (3, 1).
+Row t equals one: x equals five; y equals two; point (5, 2).
+Row t equals two: x equals seven; y equals three; point (7, 3).
+
+Figure 1.4. Example 1.1.4. Graph reading. For the line, x equals three plus
+two t, and y equals one plus t, in parametric form. The line rises from
+left to right, with slope one half. Its y-intercept is negative one half,
+at the point zero, negative one half. Points marked on it include: the
+point three, one; the point five, two; the point seven, three.
+
+(Editorial note on Figure 1.4: the y-intercept, negative one half, is computed exactly for this edition from the parametric points; the source does not
+state an intercept for this line.)
+
+Horizontal and Vertical Lines
+
+When an equation of a line has only one variable, the resulting graph is a
+horizontal or a vertical line.
+
+The graph of the line x equals a (x = a), where a is a constant, is a
+vertical line that passes through the point (a, 0). Every point on this
+line has the x-coordinate equal to a, regardless of the y-coordinate.
+
+The graph of the line y equals b (y = b), where b is a constant, is a
+horizontal line that passes through the point (0, b). Every point on this
+line has the y-coordinate equal to b, regardless of the x-coordinate.
+
+----------------------------------------------------------------------
+EXAMPLE 1.1.5
+----------------------------------------------------------------------
+
+Graph the lines: x equals negative two, and y equals three (x = −2, and
+y = 3).
+
+Solution.
+
+The graph of the line x equals negative two is a vertical line that has
+the x-coordinate negative two no matter what the y-coordinate is. The graph
+is a vertical line passing through the point negative two, zero ((−2, 0)).
+
+The graph of the line y equals three is a horizontal line that has the
+y-coordinate three regardless of what the x-coordinate is. Therefore, the
+graph is a horizontal line that passes through the point zero, three
+((0, 3)).
+
+Figure 1.5. Example 1.1.5. Graph reading. For the first line, x equals
+negative two. It is a vertical line. Every point on it has x-coordinate
+negative two, whatever the y-coordinate is. Its slope is undefined. Points
+marked on it include: the point negative two, zero. For the second line,
+y equals three. It is a horizontal line. Every point on it has y-coordinate
+three, whatever the x-coordinate is. Its slope is zero. Points marked on
+it include: the point zero, three.
+
+Print page 6.
+
+Note: Most students feel that the coordinates of points must always be
+integers. This is not true, and in real life situations, not always
+possible. Do not be intimidated if your points include numbers that are
+fractions or decimals.
+
+----------------------------------------------------------------------
+
+
+Print page 7.
+
+SECTION 1.1 PROBLEM SET: GRAPHING A LINEAR EQUATION
+----------------------------------------------------------------------
+
+Work the following problems.
+
+1) Is the point (2, 3) on the line five x minus two y equals four
+(5x − 2y = 4)?
+2) Is the point (1, −2) on the line six x minus y equals four (6x − y = 4)?
+3) For the line three x minus y equals twelve (3x − y = 12), complete the
+following ordered pairs: (2, ); (, 6); (0, ); (, 0).
+4) For the line four x plus three y equals twenty-four (4x + 3y = 24),
+complete the following ordered pairs: (3, ); (, 4); (0, ); (, 0).
+5) Graph y equals two x plus three (y = 2x + 3).
+6) Graph y equals negative three x plus five (y = −3x + 5).
+7) Graph y equals four x minus three (y = 4x − 3).
+8) Graph x minus two y equals eight (x − 2y = 8).
+9) Graph two x plus y equals four (2x + y = 4).
+10) Graph two x minus three y equals six (2x − 3y = 6).
+11) Graph two x plus four equals zero (2x + 4 = 0).
+12) Graph two y minus six equals zero (2y − 6 = 0).
+13) Graph the following three equations on the same set of coordinate
+axes: y equals x plus one; y equals two x plus one; y equals negative x
+plus one (y = x + 1, y = 2x + 1, y = −x + 1).
+14) Graph the following three equations on the same set of coordinate
+axes: y equals two x plus one; y equals two x; y equals two x minus one
+(y = 2x + 1, y = 2x, y = 2x − 1).
+15) Graph the line using the parametric equations x equals one plus two
+t, y equals three plus t (x = 1 + 2t, y = 3 + t).
+16) Graph the line using the parametric equations x equals two minus
+three t, y equals one plus two t (x = 2 − 3t, y = 1 + 2t).
+
+======================================================================
+
+
+Print page 8.
+
+SECTION 1.2 — SLOPE OF A LINE
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Find the slope of a line.
+2. Graph the line if a point and the slope are given.
+
+In the last section, we learned to graph a line by choosing two points on
+the line. A graph of a line can also be determined if one point and the
+"steepness" of the line is known. The number that refers to the steepness
+or inclination of a line is called the slope of the line.
+
+From previous math courses, many of you remember slope as the "rise over
+run," or "the vertical change over the horizontal change" and have often
+seen it expressed as: rise over run; vertical change over horizontal
+change; delta y over delta x; etc. (rise/run, vertical change/horizontal
+change, Δy/Δx, etc.)
+
+We give a precise definition.
+
+DEFINITION: SLOPE. If (x sub one, y sub one) and (x sub two, y sub two)
+((x_1, y_1) and (x_2, y_2)) are two different points on a line, the slope
+of the line is: slope equals m equals the fraction with numerator y sub
+two minus y sub one, and denominator x sub two minus x sub one
+(slope = m = (y_2 − y_1)/(x_2 − x_1)).
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.1
+----------------------------------------------------------------------
+
+Find the slope of the line passing through the points (−2, 3) and
+(4, −1), and graph the line.
+
+Solution.
+
+Let (x_1, y_1) equal (−2, 3) and (x_2, y_2) equal (4, −1); then the slope
+(by the slope definition above) is m equals the fraction negative one
+minus three, over four minus negative two, equals negative four over six,
+equals negative two thirds (m = (−1 − 3)/(4 − (−2)) = −4/6 = −2/3).
+
+Figure 1.6. Example 1.2.1. Graph reading. For the line, the line through
+the two given points. The line falls from left to right, with slope
+negative two thirds. Its y-intercept is five thirds, at the point zero,
+five thirds. Points marked on it include: the point negative two, three;
+the point four, negative one. The figure also shows the vertical change,
+negative four, and the horizontal change, six, between the two points.
+
+To give the reader a better understanding, both the vertical change, −4,
+and the horizontal change, 6, are shown in the above figure.
+
+Print page 9.
+
+When two points are given, it does not matter which point is denoted as
+(x_1, y_1) and which (x_2, y_2). The value for the slope will be the same.
+
+In Example 1.2.1, if we instead choose (x_1, y_1) equal to (4, −1) and
+(x_2, y_2) equal to (−2, 3), then we will get the same value for the slope
+as we obtained earlier. The steps involved are as follows: m equals the
+fraction three minus negative one, over negative two minus four, equals
+four over negative six, equals negative two thirds
+(m = (3 − (−1))/(−2 − 4) = 4/(−6) = −2/3).
+
+The student should further observe that:
+- if a line rises when going from left to right, then it has a positive
+slope. In this situation, as the value of x increases, the value of y also
+increases.
+- if a line falls going from left to right, it has a negative slope; as
+the value of x increases, the value of y decreases.
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.2
+----------------------------------------------------------------------
+
+Find the slope of the line that passes through the points (2, 3) and
+(2, −1), and graph.
+
+Solution.
+
+Let (x_1, y_1) equal (2, 3) and (x_2, y_2) equal (2, −1); then the slope
+is m equals the fraction negative one minus three, over two minus two,
+equals four over zero, equals undefined, as printed in the source
+(m = (−1 − 3)/(2 − 2) = 4/0 = undefined).
+
+(Editorial note — source defect D1-1: the numerator −1 − 3 equals −4, not
++4 as printed; the printed "4/0" carries the wrong sign. The conclusion is
+unaffected: division by zero is undefined either way, and the line is
+vertical. The printed computation is carried above as it appears in the
+source, with this disclosure.)
+
+Figure 1.7. Example 1.2.2. Graph reading. For the line, the line through
+the two given points. It is a vertical line. Every point on it has
+x-coordinate two, whatever the y-coordinate is. Its slope is undefined.
+Points marked on it include: the point two, three; the point two,
+negative one.
+
+Note: The slope of a vertical line is undefined.
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.3
+----------------------------------------------------------------------
+
+Find the slope of the line that passes through the points (−1, −4) and
+(3, −4).
+
+Solution.
+
+Let (x_1, y_1) equal (−1, −4) and (x_2, y_2) equal (3, −4); then the slope
+is m equals the fraction negative four minus negative four, over three
+minus negative one, equals zero over four, equals zero
+(m = (−4 − (−4))/(3 − (−1)) = 0/4 = 0).
+
+Figure 1.8. Example 1.2.3. Graph reading. For the line, the line through
+the two given points. It is a horizontal line. Every point on it has
+y-coordinate negative four, whatever the x-coordinate is. Its slope is
+zero. Points marked on it include: the point negative one, negative four;
+the point three, negative four.
+
+Print page 10.
+
+Note: The slope of a horizontal line is 0.
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.4
+----------------------------------------------------------------------
+
+Graph the line that passes through the point (1, 2) and has slope negative
+three fourths (−3/4).
+
+Solution.
+
+Slope equals rise over run. The fact that the slope is negative three over
+four means that for every rise of −3 units (fall of 3 units) there is a
+run of 4. So if from the given point (1, 2) we go down 3 units and go
+right 4 units, we reach the point (5, −1). The graph is obtained by
+connecting these two points.
+
+Figure 1.9. Example 1.2.4. Graph reading. For the line, the line through
+the given point with the given slope. The line falls from left to right,
+with slope negative three fourths. Its y-intercept is eleven fourths, at
+the point zero, eleven fourths. Points marked on it include: the point
+one, two; the point five, negative one. The construction starts at the
+point one, two, goes down three units and right four units, reaching the
+point five, negative one.
+
+(Editorial note on Figure 1.9: the y-intercept, eleven fourths, is computed exactly for this edition from the given point and slope; the source
+does not state an intercept for this line.)
+
+Alternatively, since three over negative four represents the same number,
+the line can be drawn by starting at the point (1, 2) and choosing a rise
+of 3 units followed by a run of −4 units. So from the point (1, 2), we go
+up 3 units, and to the left 4, thus reaching the point (−3, 5) which is
+also on the same line. See the figure below.
+
+Figure 1.10. Example 1.2.4. Graph reading. For the line, the line through
+the given point with the given slope. The line falls from left to right,
+with slope negative three fourths. Its y-intercept is eleven fourths, at
+the point zero, eleven fourths. Points marked on it
+include: the point one, two; the point negative three, five. This figure
+shows the alternate construction of the same line: from the point one,
+two, go up three units and left four units, reaching the point negative
+three, five.
+
+----------------------------------------------------------------------
+
+
+Print page 11.
+
+EXAMPLE 1.2.5
+----------------------------------------------------------------------
+
+Find the slope of the line two x plus three y equals six (2x + 3y = 6).
+
+Solution.
+
+In order to find the slope of this line, we will choose any two points on
+this line. Again, the selection of x and y intercepts seems to be a good
+choice. The x-intercept is (3, 0), and the y-intercept is (0, 2).
+Therefore, the slope is m equals the fraction two minus zero, over zero
+minus three, equals negative two thirds (m = (2 − 0)/(0 − 3) = −2/3).
+
+The graph below shows the line and the x-intercepts and y-intercepts.
+
+Figure 1.11. Example 1.2.5. Graph reading. For the line, two x plus three
+y equals six. The line falls from left to right, with slope negative two
+thirds. Its y-intercept is two, at the point zero, two. Points marked on
+it include: the point three, zero; the point zero, two.
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.6
+----------------------------------------------------------------------
+
+Find the slope of the line y equals three x plus two (y = 3x + 2).
+
+Solution.
+
+Print page 12.
+
+We again find two points on the line, for example (0, 2) and (1, 5).
+Therefore, the slope is m equals the fraction five minus two, over one
+minus zero, equals three over one, equals three (m = (5 − 2)/(1 − 0) =
+3/1 = 3).
+
+Look at the slopes and the y-intercepts of the following lines.
+
+Table (slope and y-intercept, by line). Column headings: The line; slope;
+y-intercept.
+Row: y equals three x plus two (y = 3x + 2); slope three; y-intercept two.
+Row: y equals negative two x plus five (y = −2x + 5); slope negative two;
+y-intercept five.
+Row: y equals three halves x minus four (y = (3/2)x − 4); slope three
+halves; y-intercept negative four.
+
+It is no coincidence that when an equation of the line is solved for y,
+the coefficient of the x term represents the slope, and the constant term
+represents the y-intercept.
+
+In other words, for the line y equals m x plus b (y = mx + b), m is the
+slope, and b is the y-intercept.
+
+----------------------------------------------------------------------
+EXAMPLE 1.2.7
+----------------------------------------------------------------------
+
+Determine the slope and y-intercept of the line two x plus three y equals
+six (2x + 3y = 6).
+
+Solution.
+
+We solve for y: two x plus three y equals six; three y equals negative two
+x plus six; y equals negative two thirds x, plus two (2x + 3y = 6;
+3y = −2x + 6; y = (−2/3)x + 2).
+
+The slope equals the coefficient of the x term, equals negative two
+thirds.
+The y-intercept equals the constant term, equals two.
+
+----------------------------------------------------------------------
+
+
+Print page 13.
+
+SECTION 1.2 PROBLEM SET: SLOPE OF A LINE
+----------------------------------------------------------------------
+
+Find the slope of the line passing through the following pair of points.
+
+1) (2, 3) and (5, 9)
+2) (4, 1) and (2, 5)
+3) (−1, 1) and (1, 3)
+4) (4, 3) and (−1, 3)
+5) (6, −5) and (4, −1)
+6) (5, 3) and (−1, −4)
+7) (3, 4) and (3, 7)
+8) (−2, 4) and (−3, −2)
+9) (−3, −5) and (−1, −7)
+10) (0, 4) and (3, 0)
+
+Determine the slope of the line from the given equation of the line.
+
+11) y equals negative two x plus one (y = −2x + 1)
+12) y equals three x minus two (y = 3x − 2)
+13) Two x minus y equals six (2x − y = 6)
+14) X plus three y equals six (x + 3y = 6)
+15) Three x minus four y equals twelve (3x − 4y = 12)
+16) What is the slope of the x-axis? What is the slope of the y-axis?
+
+Graph the line that passes through the given point and has the given
+slope.
+
+17) (1, 2) and m equals negative three fourths (m = −3/4)
+18) (2, −1) and m equals two thirds (m = 2/3)
+19) (0, 2) and m equals negative two (m = −2)
+20) (2, 3) and m equals zero (m = 0)
+
+======================================================================
+
+
+Print page 14.
+
+SECTION 1.3 — DETERMINING THE EQUATION OF A LINE
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Find an equation of a line if a point and the slope are given.
+2. Find an equation of a line if two points are given.
+
+So far, we were given an equation of a line and were asked to give
+information about it. For example, we were asked to find points on the
+line, find its slope and even find intercepts. Now we are going to reverse
+the process. That is, we will be given either two points, or a point and
+the slope of a line, and we will be asked to find its equation.
+
+An equation of a line can be written in three forms, the slope-intercept
+form, the point-slope form, or the standard form. We will discuss each of
+them in this section.
+
+A line is completely determined by two points, or by a point and slope.
+The information we are given about a particular line will influence which
+form of the equation is most convenient to use. Once we know any form of
+the equation of a line, it is easy to re-express the equation in the other
+forms if needed.
+
+THE SLOPE-INTERCEPT FORM OF A LINE: y equals m x plus b (y = mx + b)
+
+In the last section we learned that the equation of a line whose slope
+equals m and y-intercept equals b is y equals m x plus b (y = mx + b).
+This is called the slope-intercept form of the line and is the most
+commonly used form.
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.1
+----------------------------------------------------------------------
+
+Find an equation of a line whose slope is 5, and y-intercept is 3.
+
+Solution. Since the slope is m equals five, and the y-intercept is b
+equals three, the equation is y equals five x plus three (y = 5x + 3).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.2
+----------------------------------------------------------------------
+
+Find the equation of the line that passes through the point (2, 7) and
+has slope 3.
+
+Solution. Since m equals three, the partial equation is y equals three x
+plus b (y = 3x + b). Now b can be determined by substituting the point
+(2, 7) in the equation y equals three x plus b: seven equals three times
+two, plus b; b equals one (7 = 3(2) + b; b = 1). Therefore, the equation
+is y equals three x plus one (y = 3x + 1).
+
+----------------------------------------------------------------------
+
+
+Print page 15.
+
+EXAMPLE 1.3.3
+----------------------------------------------------------------------
+
+Find an equation of the line that passes through the points (−1, 2), and
+(1, 8).
+
+Solution. The slope m equals the fraction eight minus two, over one minus
+negative one, equals six over two, equals three (m = (8 − 2)/(1 − (−1)) =
+6/2 = 3). So the partial equation is y equals three x plus b (y = 3x + b).
+We can use either of the two points (−1, 2) or (1, 8), to find b.
+Substituting (−1, 2) gives: two equals three times negative one, plus b;
+five equals b (2 = 3(−1) + b; 5 = b). So the equation is y equals three x
+plus five (y = 3x + 5).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.4
+----------------------------------------------------------------------
+
+Find an equation of the line that has x-intercept 3, and y-intercept 4.
+
+Solution. X-intercept equals three, and y-intercept equals four
+correspond to the points (3, 0), and (0, 4), respectively. The slope m
+equals the fraction four minus zero, over zero minus three, equals
+negative four thirds (m = (4 − 0)/(0 − 3) = −4/3). We are told the
+y-intercept is 4; thus b equals four. Therefore, the equation is y equals
+negative four thirds x, plus four (y = −(4/3)x + 4).
+
+THE POINT-SLOPE FORM OF A LINE: y minus y sub one equals m times the
+quantity x minus x sub one (y − y_1 = m(x − x_1))
+
+The point-slope form is useful when we know two points on the line and
+want to find the equation of the line.
+
+Let L be a line with slope m, and known to contain a specific point
+(x_1, y_1). If (x, y) is any other point on the line L, then the
+definition of a slope leads us to the point-slope form or point-slope
+formula. The slope is the fraction y minus y sub one, over x minus x sub
+one, equals m ((y − y_1)/(x − x_1) = m). Multiplying both sides by the
+quantity x minus x sub one gives the point-slope form: y minus y sub one
+equals m times the quantity x minus x sub one (y − y_1 = m(x − x_1)).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.5
+----------------------------------------------------------------------
+
+Find the point-slope form of the equation of a line that has slope 1.5
+and passes through the point (12, 4).
+
+Solution. Substituting the point (x_1, y_1) equal to (12, 4) and m equal
+to 1.5 in the point-slope formula, we get: y minus y sub one equals m
+times the quantity x minus x sub one; y minus four equals one point five
+times the quantity x minus twelve (y − 4 = 1.5(x − 12)).
+
+Print page 16.
+
+The student may be tempted to simplify this into the slope intercept form
+y equals m x plus b. But since the problem specifically requests
+point-slope form we will not simplify it.
+
+THE STANDARD FORM OF A LINE: A x plus B y equals C (Ax + By = C)
+
+Another useful form of the equation of a line is the standard form. If we
+know the equation of a line in point-slope form, or if we know the
+equation of the line in slope-intercept form, we can simplify the formula
+to have all terms for the x and y variables on one side of the equation,
+and the constant on the other side of the equation. The result is
+referred to as the standard form of the line: A x plus B y equals C
+(Ax + By = C).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.6
+----------------------------------------------------------------------
+
+Using the point-slope formula, find the standard form of an equation of
+the line that passes through the point (2, 3) and has slope negative
+three fifths (−3/5).
+
+Solution. Substituting the point (2, 3) and m equal to negative three
+fifths in the point-slope formula, we get: y minus three equals negative
+three fifths times the quantity x minus two (y − 3 = −(3/5)(x − 2)).
+Multiplying both sides by 5 gives us: five times the quantity y minus
+three, equals negative three times the quantity x minus two; five y minus
+fifteen equals negative three x plus six; three x plus five y equals
+twenty-one — Standard Form (5(y − 3) = −3(x − 2); 5y − 15 = −3x + 6;
+3x + 5y = 21).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.7
+----------------------------------------------------------------------
+
+Find the standard form of the line that passes through the points
+(1, −2), and (4, 0).
+
+Solution. First we find the slope: m equals the fraction zero minus
+negative two, over four minus one, equals two thirds
+(m = (0 − (−2))/(4 − 1) = 2/3). Then, the point-slope form is: y minus
+negative two, equals two thirds times the quantity x minus one
+(y − (−2) = (2/3)(x − 1)). Multiplying both sides by 3 gives us: three
+times the quantity y plus two, equals two times the quantity x minus one;
+three y plus six equals two x minus two; negative two x plus three y
+equals negative eight; two x minus three y equals eight — Standard Form
+(3(y + 2) = 2(x − 1); 3y + 6 = 2x − 2; −2x + 3y = −8; 2x − 3y = 8).
+
+We should always be able to convert from one form of an equation to
+another. For example, if we are given a line in the slope-intercept form,
+we should be able to express it in the standard form, and vice versa.
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.8
+----------------------------------------------------------------------
+
+Write the equation y equals negative two thirds x, plus three
+(y = −(2/3)x + 3) in the standard form.
+
+Solution.
+
+Print page 17.
+
+Multiplying both sides of the equation by 3, we get: three y
+equals negative two x plus nine; two x plus three y equals nine —
+Standard Form (3y = −2x + 9; 2x + 3y = 9).
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.9
+----------------------------------------------------------------------
+
+Write the equation three x minus four y equals ten (3x − 4y = 10) in the
+slope-intercept form.
+
+Solution. Solving for y, we get: negative four y equals negative three x
+plus ten; y equals three fourths x, minus five halves (−4y = −3x + 10;
+y = (3/4)x − 5/2) — labeled "Standard Form" in the source.
+
+(Editorial note — source defect D1-2: the result just obtained is in
+slope-intercept form, as the example requested; the source's closing label
+"Standard Form" is a mislabel. Carried as printed, with this disclosure.)
+
+Finally, we learn a very quick and easy way to write an equation of a line
+in the standard form. But first we must learn to find the slope of a line
+in the standard form by inspection. By solving for y, it can easily be
+shown that the slope of the line A x plus B y equals C is negative A over
+B (−A/B). The reader should verify this.
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.10
+----------------------------------------------------------------------
+
+Find the slope of the following lines, by inspection.
+(a) Three x minus five y equals ten (3x − 5y = 10).
+(b) Two x plus seven y equals twenty (2x + 7y = 20).
+(c) Four x minus three y equals eight (4x − 3y = 8).
+
+Solution.
+(a) A equals three, B equals negative five, therefore m equals negative
+three over negative five, equals three fifths (m = −3/(−5) = 3/5).
+(b) A equals two, B equals seven, therefore m equals negative two
+sevenths (m = −2/7).
+(c) m equals negative four over negative three, equals four thirds
+(m = −4/(−3) = 4/3).
+
+Now that we know how to find the slope of a line in the standard form by
+inspection, our job in finding the equation of a line is going to be easy.
+
+----------------------------------------------------------------------
+EXAMPLE 1.3.11
+----------------------------------------------------------------------
+
+Find an equation of the line that passes through (2, 3) and has slope
+negative four fifths (−4/5).
+
+Solution. Since the slope of the line is negative four fifths, we know
+that the left side of the equation is four x plus five y, and the partial
+equation is going to be four x plus five y equals c (4x + 5y = c). Of
+course, c can easily be found by substituting for x and y: four times
+two, plus five times three, equals c; twenty-three equals c
+(4(2) + 5(3) = c; 23 = c).
+
+Print page 18.
+
+The desired equation is four x plus five y
+equals twenty-three (4x + 5y = 23).
+
+If you use this method often enough, you can do these problems very
+quickly.
+
+We summarize the forms for equations of a line below:
+Slope-intercept form: y equals m x plus b (y = mx + b), where m equals
+slope, b equals y-intercept.
+Point-slope form: y minus y sub one equals m times the quantity x minus
+x sub one (y − y_1 = m(x − x_1)), where m equals slope, (x_1, y_1) is a
+point on the line.
+Standard form: A x plus B y equals C (Ax + By = C).
+Horizontal line: y equals b (y = b), where b equals y-intercept.
+Vertical line: x equals a (x = a), where a equals x-intercept.
+
+----------------------------------------------------------------------
+SECTION 1.3 PROBLEM SET: DETERMINING THE EQUATION OF A LINE
+----------------------------------------------------------------------
+
+Write an equation of the line satisfying the following conditions. Write
+the equation in the form y equals m x plus b (y = mx + b).
+
+1) It passes through the point (3, 10) and has slope equal to 2.
+
+
+Print page 19.
+
+2) It passes through point (4, 5) and has m equal to 0.
+3) It passes through (3, 5) and (2, −1).
+4) It has slope 3, and its y-intercept equals 2.
+5) It passes through (5, −2) and m equals two fifths (m = 2/5).
+6) It passes through (−5, −3) and (10, 0).
+7) It passes through (4, −4) and (5, 3).
+8) It passes through (7, −2); its y-intercept is 5.
+9) It passes through (2, −5) and its x-intercept is 4.
+10) It is a horizontal line through the point (2, −1).
+
+Write an equation of the line satisfying the following conditions. Write
+the equation in the form y equals m x plus b (y = mx + b).
+
+11) It passes through (5, −4) and (1, −4).
+12) It is a vertical line through the point (3, −2).
+13) It passes through (3, −4) and (3, 4).
+14) It has x-intercept equal to 3 and y-intercept equal to 4.
+
+Write an equation of the line satisfying the following conditions. Write
+the equation in the form A x plus B y equals C (Ax + By = C).
+
+15) It passes through (3, −1) and m equals 2.
+16) It passes through (−2, 1) and m equals negative three halves
+(m = −3/2).
+17) It passes through (−4, −2) and m equals three fourths (m = 3/4).
+18) Its x-intercept equals 3, and m equals negative five thirds
+(m = −5/3).
+
+Write an equation of the line satisfying the following conditions. Write
+the equation in the form A x plus B y equals C (Ax + By = C).
+
+19) It passes through (2, −3) and (5, 1).
+20) It passes through (1, −3) and (−5, 5).
+
+Write an equation of the line satisfying the following conditions. Write
+the equation in point-slope form, y minus y sub one equals m times the
+quantity x minus x sub one (y − y_1 = m(x − x_1)).
+
+21) It passes through (2, −3) and (5, 1).
+22) It passes through (1, −3) and (−5, 2).
+23) It passes through (6, −2) and (0, 2).
+24) It passes through (8, 2) and (−7, −4).
+25) It passes through (−12, 7) and has slope equal to negative one third
+(−1/3).
+26) It passes through (8, −7) and has slope three fourths (3/4).
+
+Print page 20.
+
+Print page 21.
+
+======================================================================
+SECTION 1.4 — APPLICATIONS
+======================================================================
+
+Learning objective. In this section, you will learn to use linear
+functions to model real-world applications.
+
+Now that we have learned to determine equations of lines, we get to apply
+these ideas in a variety of real-life situations.
+
+Read the problem carefully. Highlight important information. Keep track
+of which values correspond to the independent variable (x) and which
+correspond to the dependent variable (y).
+
+----------------------------------------------------------------------
+EXAMPLE 1.4.1
+----------------------------------------------------------------------
+
+A taxi service charges $0.50 per mile plus a $5 flat fee. What will be
+the cost of traveling 20 miles? What will be the cost of traveling
+x miles?
+
+Solution. X equals distance traveled, in miles, and y equals cost, in
+dollars. The cost of traveling 20 miles is y equals zero point five zero
+times twenty, plus five, equals ten plus five, equals fifteen
+(y = (0.50)(20) + 5 = 10 + 5 = 15). The cost of traveling x miles is
+y equals zero point five zero times x, plus five, equals zero point five
+zero x, plus five (y = (0.50)(x) + 5 = 0.50x + 5).
+
+In this problem, $0.50 per mile is referred to as the variable cost, and
+the flat charge $5 as the fixed cost. Now if we look at our cost equation
+y equals point five zero x plus five (y = .50x + 5), we can see that the
+variable cost corresponds to the slope and the fixed cost to the
+y-intercept.
+
+----------------------------------------------------------------------
+EXAMPLE 1.4.2
+----------------------------------------------------------------------
+
+The variable cost to manufacture a product is $10 per item and the fixed
+cost $2500. If x represents the number of items manufactured and y
+represents the total cost, write the cost function.
+
+Solution. The variable cost of $10 per item tells us that m equals ten.
+The fixed cost represents the y-intercept. So b equals twenty-five
+hundred. Therefore, the cost equation is y equals ten x plus twenty-five
+hundred (y = 10x + 2500).
+
+----------------------------------------------------------------------
+EXAMPLE 1.4.3
+----------------------------------------------------------------------
+
+It costs $750 to manufacture 25 items, and $1000 to manufacture 50 items.
+Assuming a linear relationship holds, find the cost equation, and use
+this function to predict the cost of 100 items.
+
+Solution. We let x equal the number of items manufactured, and let y
+equal the cost.
+
+Print page 22.
+
+Solving this problem is equivalent to finding an equation
+of a line that passes through the points (25, 750) and (50, 1000). The
+slope m equals the fraction one thousand minus seven hundred fifty, over
+fifty minus twenty-five, equals ten (m = (1000 − 750)/(50 − 25) = 10).
+Therefore, the partial equation is y equals ten x plus b (y = 10x + b).
+By substituting one of the points in the equation, we get b equals five
+hundred. Therefore, the cost equation is y equals ten x plus five hundred
+(y = 10x + 500). To find the cost of 100 items, substitute x equals one
+hundred in the equation: y equals ten times one hundred, plus five
+hundred, equals fifteen hundred (y = 10(100) + 500 = 1500). It costs
+$1500 to manufacture 100 items.
+
+----------------------------------------------------------------------
+EXAMPLE 1.4.4
+----------------------------------------------------------------------
+
+The freezing temperature of water in Celsius is 0 degrees and in
+Fahrenheit 32 degrees. And the boiling temperatures of water in Celsius,
+and Fahrenheit are 100 degrees, and 212 degrees, respectively. Write a
+conversion equation from Celsius to Fahrenheit and use this equation to
+convert 30 degrees Celsius into Fahrenheit.
+
+Solution. Let us look at what is given.
+
+Table (freezing and boiling points). Column headings: Celsius;
+Fahrenheit.
+Row: zero; thirty-two.
+Row: one hundred; two hundred twelve.
+
+Again, solving this problem is equivalent to finding an equation of a
+line that passes through the points (0, 32) and (100, 212). Since we are
+finding a linear relationship, we are looking for an equation y equals
+m x plus b, or in this case F equals m C plus b, where x or C represent
+the temperature in Celsius, and y or F the temperature in Fahrenheit. The
+slope m, as printed in the source, equals the fraction three hundred
+twelve minus thirty-two, over one hundred minus zero, equals nine fifths
+(slope m = (312 − 32)/(100 − 0) = 9/5).
+
+(Editorial note — source defect D1-3: the numerator's first number should
+be 212, the boiling point in Fahrenheit given in this same example, not
+312 as printed. Two hundred twelve minus thirty-two, over one hundred,
+equals nine fifths; the printed result 9/5 is correct. Carried as
+printed, with this disclosure.)
+
+The equation is F equals nine fifths C, plus b (F = (9/5)C + b).
+Substituting the point (0, 32), we get F equals nine fifths C, plus
+thirty-two (F = (9/5)C + 32). To convert 30 degrees Celsius into
+Fahrenheit, substitute C equals thirty in the equation: F equals nine
+fifths times thirty, plus thirty-two, equals eighty-six
+(F = (9/5)(30) + 32 = 86).
+
+----------------------------------------------------------------------
+
+
+Print page 23.
+
+EXAMPLE 1.4.5
+----------------------------------------------------------------------
+
+The population of Canada in the year 1980 was 24.5 million, and in the
+year 2010 it was 34 million. The population of Canada over that time
+period can be approximately modelled by a linear function. Let x
+represent time as the number of years after 1980 and let y represent the
+size of the population.
+(a) Write the linear function that gives a relationship between the time
+and the population.
+(b) Assuming the population continues to grow linearly in the future,
+use this equation to predict the population of Canada in the year 2025.
+
+Solution. The problem can be made easier by using 1980 as the base year,
+that is, we choose the year 1980 as the year zero. This will mean that
+the year 2010 will correspond to year 30. Now we look at the information
+we have:
+
+Table (Canada population). Column headings: Year; Population.
+Row: zero (1980); twenty-four point five million.
+Row: thirty (2010); thirty-four million.
+
+(a) Solving this problem is equivalent to finding an equation of a line
+that passes through the points (0, 24.5) and (30, 34). We use these two
+points to find the slope: m equals the fraction thirty-four minus
+twenty-four point five, over thirty minus zero, equals nine point five
+over thirty, equals zero point three two, as printed in the source
+(m = (34 − 24.5)/(30 − 0) = 9.5/30 = 0.32).
+
+(Editorial note — source defect D1-4: nine point five over thirty equals
+zero point three one six six, repeating; the source prints the rounded
+value 0.32 without saying it is rounded, and part (b) below is computed
+from the rounded slope. Carried as printed, with this disclosure. From
+the exact slope, the 2025 prediction would be about 38.8 million rather
+than 38.9 million.)
+
+The y-intercept occurs when x equals zero, so b equals twenty-four point
+five. The function is y equals zero point three two x, plus twenty-four
+point five (y = 0.32x + 24.5).
+
+(b) Now to predict the population in the year 2025, we let x equal
+twenty twenty-five minus nineteen eighty, equals forty-five
+(x = 2025 − 1980 = 45). Then y equals zero point three two times
+forty-five, plus twenty-four point five, equals thirty-eight point nine
+(y = 0.32(45) + 24.5 = 38.9). In the year 2025, we predict that the
+population of Canada will be 38.9 million people.
+
+Note that we assumed the population trend will continue to be linear.
+Therefore if population trends change and this assumption does not
+continue to be true in the future, this prediction may not be accurate.
+
+----------------------------------------------------------------------
+
+
+Print page 24.
+
+SECTION 1.4 PROBLEM SET: APPLICATIONS
+----------------------------------------------------------------------
+
+In the following application problems, assume a linear relationship
+holds.
+
+1) The variable cost to manufacture a product is $25 per item, and the
+fixed costs are $1200. If x is the number of items manufactured and y is
+the cost, write the cost function.
+2) It costs $90 to rent a car driven 100 miles and $140 for one driven
+200 miles. If x is the number of miles driven and y the total cost of the
+rental, write the cost function.
+3) The variable cost to manufacture an item is $20 per item, and it costs
+a total of $750 to produce 20 items. If x represents the number of items
+manufactured and y is the cost, write the cost function.
+4) To manufacture 30 items, it costs $2700, and to manufacture 50 items,
+it costs $3200. If x represents the number of items manufactured and y the
+cost, write the cost function.
+5) To manufacture 100 items, it costs $32,000, and to manufacture 200
+items, it costs $40,000. If x is the number of items manufactured and y
+is the cost, write the cost function.
+6) It costs $1900 to manufacture 60 items, and the fixed costs are $700.
+If x represents the number of items manufactured and y the cost, write
+the cost function.
+7) A person who weighs 150 pounds has 60 pounds of muscles; a person
+that weighs 180 pounds has 72 pounds of muscles. If x represents body
+weight and y is muscle weight, write an equation describing their
+relationship. Use this relationship to determine the muscle weight of a
+person that weighs 170 pounds.
+8) A spring on a door stretches 6 inches if a force of 30 pounds is
+applied. It stretches 10 inches if a 50 pound force is applied. If x
+represents the number of inches stretched, and y is the force, write a
+linear equation describing the relationship. Use it to determine the
+amount of force required to stretch the spring 12 inches.
+9) A male college student who is 64 inches tall weighs 110 pounds.
+Another student who is 74 inches tall weighs 180 pounds. Assuming the
+relationship between male students' heights (x), and weights (y) is
+linear, write a function to express weights in terms of heights, and use
+this function to predict the weight of a student who is 68 inches tall.
+10) EZ Clean company has determined that if it spends $30,000 on
+advertising, it can hope to sell 12,000 of its Minivacs a year, but if it
+spends $50,000, it can sell 16,000. Write an equation that gives a
+relationship between the number of dollars spent on advertising (x) and
+the number of minivacs sold (y).
+11) The freezing temperatures for water for Celsius and Fahrenheit
+scales are 0 degrees C and 32 degrees F. The boiling temperatures for
+water are 100 degrees C and 212 degrees F. Let C denote the temperature
+in Celsius and F in Fahrenheit. Write the conversion function from
+Celsius to Fahrenheit. Use the function to convert 25 degrees C into
+degrees F.
+12) By reversing the coordinates in the previous problem, find a
+conversion function that converts Fahrenheit into Celsius, and use this
+conversion function to convert 72 degrees F into an equivalent Celsius
+measure.
+
+
+Print page 25.
+
+13) California's population was 29.8 million in the year 1990, and 37.3
+million in 2010. Assume that the population trend was and continues to be
+linear, write the population function. Use this function to predict the
+population in 2025. Hint: Use 1990 as the base year (year 0); then 2010
+and 2025 are years 20, and 35, respectively.
+14) Use the population function for California in the previous problem to
+find the year in which the population will be 40 million people.
+15) A college's enrollment was 13,200 students in the year 2000, and
+15,000 students in 2015. Enrollment has followed a linear pattern. Write
+the function that models enrollment as a function of time. Use the
+function to find the college's enrollment in the year 2010. Hint: Use
+year 2000 as the base year.
+16) If the college's enrollment continues to follow this pattern, in what
+year will the college have 16,000 students enrolled?
+17) The cost of electricity in residential homes is a linear function of
+the amount of energy used. In Grove City, a home using 250 kilowatt
+hours (kwh) of electricity per month pays $55. A home using 600 kwh per
+month pays $118. Write the cost of electricity as a function of the
+amount used. Use the function to find the cost for a home using 400 kwh
+of electricity per month.
+18) Find the level of electricity use that would correspond to a monthly
+cost of $100.
+19) At ABC Co., sales revenue is $170,000 when it spends $5000 on
+advertising. Sales revenue is $254,000 when $12,000 is spent on
+advertising. (a) Find a linear function for y equals amount of sales
+revenue as a function of x equals amount spent on advertising. (b) Find
+revenue if $10,000 is spent on advertising. (c) Find the amount that
+should be spent on advertising to achieve $200,000 in revenue.
+20) For problem 19, explain the following: Explain what the slope of the
+line tells us about the effect on sales revenue of money spent on
+advertising. Be specific, explaining both the number and the sign of the
+slope in the context of this problem. Explain what the y-intercept of the
+line tells us about the sales revenue in the context of this problem.
+21) Mugs Café sells 1000 cups of coffee per week if it does not
+advertise. For every $50 spent in advertising per week, it sells an
+additional 150 cups of coffee. (a) Find a linear function that gives
+y equals number of cups of coffee sold per week, x equals amount spent on
+advertising per week. (b) How many cups of coffee does Mugs Café expect
+to sell if $100 per week is spent on advertising?
+22) Party Sweets makes baked goods that can be ordered for special
+occasions. The price is $24 to order one dozen (12 cupcakes) and $9 for
+each additional 6 cupcakes. (a) Find a linear function that gives the
+total price of a cupcake order as a function of the number of cupcakes
+ordered. (b) Find the price for an order of 5 dozen (60) cupcakes.
+
+======================================================================
+
+
+Print page 26.
+
+SECTION 1.5 — MORE APPLICATIONS
+======================================================================
+
+Learning objectives. In this section, you will learn to:
+1. Solve a linear system in two variables.
+2. Find the equilibrium point when a demand and a supply equation are
+given.
+3. Find the break-even point when the revenue and the cost functions are
+given.
+
+Finding the Point of Intersection of Two Lines
+
+In this section, we will do application problems that involve the
+intersection of lines. Therefore, before we proceed any further, we will
+first learn how to find the intersection of two lines.
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.1
+----------------------------------------------------------------------
+
+Find the intersection of the line y equals three x minus one
+(y = 3x − 1) and the line y equals negative x plus seven (y = −x + 7).
+
+Solution. We graph both lines on the same axes, as shown below, and read
+the solution (2, 5).
+
+Figure 1.12. Example 1.5.1. Graph reading. For the first line, y equals
+three x minus one. The line rises from left to right, with slope three.
+Its y-intercept is negative one, at the point zero, negative one. Points
+marked on it include: the point zero, negative one; the point two, five.
+For the second line, y equals negative x plus seven. The line falls from
+left to right, with slope negative one. Its y-intercept is seven, at the
+point zero, seven. Points marked on it include: the point zero, seven;
+the point two, five. The two lines cross at the point two, five.
+
+Finding an intersection of two lines graphically is not always easy or
+practical; therefore, we will now learn to solve these problems
+algebraically.
+
+At the point where two lines intersect, the x and y values for both lines
+are the same. So in order to find the intersection, we either let the
+x-values or the y-values equal.
+
+If we were to solve the above example algebraically, it will be easier to
+let the y-values equal. Since y equals three x minus one for the first
+line, and y equals negative x plus seven for the second line, by letting
+the y-values equal, we get: three x minus one equals negative x plus
+seven; four x equals eight; x equals two (3x − 1 = −x + 7; 4x = 8;
+x = 2).
+
+Print page 27.
+
+By substituting x equals two in any of the two equations, we
+obtain y equals five. Hence, the solution (2, 5).
+
+A common algebraic method used to solve systems of equations is called
+the elimination method. The object is to eliminate one of the two
+variables by adding the left and right sides of the equations together.
+Once one variable is eliminated, we have an equation with only one
+variable that can be solved. Finally, by substituting the value of the
+variable that has been found in one of the original equations, we get the
+value of the other variable.
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.2
+----------------------------------------------------------------------
+
+Find the intersection of the lines two x plus y equals seven
+(2x + y = 7) and three x minus y equals three (3x − y = 3) by the
+elimination method.
+
+Solution. We add the left and right sides of the two equations: two x
+plus y equals seven; three x minus y equals three; adding, five x equals
+ten; x equals two (2x + y = 7; 3x − y = 3; 5x = 10; x = 2). Now we
+substitute x equals two in any of the two equations and solve for y:
+two times two, plus y, equals seven; y equals three (2(2) + y = 7;
+y = 3). Therefore, the solution is (2, 3).
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.3
+----------------------------------------------------------------------
+
+Solve the system of equations x plus two y equals three (x + 2y = 3) and
+two x plus three y equals four (2x + 3y = 4) by the elimination method.
+
+Solution. If we add the two equations, none of the variables are
+eliminated. But the variable x can be eliminated by multiplying the first
+equation by −2, and leaving the second equation unchanged: negative two x
+minus four y equals negative six; two x plus three y equals four; adding,
+negative y equals negative two; y equals two (−2x − 4y = −6;
+2x + 3y = 4; −y = −2; y = 2). Substituting y equals two in x plus two y
+equals three, we get: x plus two times two, equals three; x equals
+negative one (x + 2(2) = 3; x = −1). Therefore, the solution is (−1, 2).
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.4
+----------------------------------------------------------------------
+
+Solve the system of equations three x minus four y equals five
+(3x − 4y = 5) and four x minus five y equals six (4x − 5y = 6).
+
+Solution.
+
+Print page 28.
+
+This time, we multiply the first equation by −4 and the second
+by 3 before adding. (The choice of numbers is not unique.) Negative
+twelve x plus sixteen y equals negative twenty; twelve x minus fifteen y
+equals eighteen; adding, y equals negative two (−12x + 16y = −20;
+12x − 15y = 18; y = −2). By substituting y equals negative two in any one
+of the equations, we get x equals negative one. Hence the solution is
+(−1, −2).
+
+SUPPLY, DEMAND AND THE EQUILIBRIUM MARKET PRICE
+
+In a free market economy the supply curve for a commodity is the number
+of items of a product that can be made available at different prices, and
+the demand curve is the number of items the consumer will buy at
+different prices.
+
+As the price of a product increases, its demand decreases and supply
+increases. On the other hand, as the price decreases the demand increases
+and supply decreases. The equilibrium price is reached when the demand
+equals the supply.
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.5
+----------------------------------------------------------------------
+
+The supply curve for a product is y equals three point five x minus
+fourteen (y = 3.5x − 14) and the demand curve for the same product is
+y equals negative two point five x plus thirty-four (y = −2.5x + 34),
+where x is the price and y the number of items produced. Find the
+following.
+(a) How many items will be supplied at a price of $10?
+(b) How many items will be demanded at a price of $10?
+(c) Determine the equilibrium price.
+(d) How many items will be produced at the equilibrium price?
+
+Solution.
+(a) We substitute x equals ten in the supply equation, y equals three
+point five x minus fourteen; the answer is y equals three point five
+times ten, minus fourteen, equals twenty-one (y = 3.5(10) − 14 = 21).
+(b) We substitute x equals ten in the demand equation, y equals negative
+two point five x plus thirty-four; the answer is y equals negative two
+point five times ten, plus thirty-four, equals nine
+(y = −2.5(10) + 34 = 9).
+(c) By letting the supply equal the demand, we get, as printed in the
+source: three point five x minus fourteen equals negative twenty-five x
+plus thirty-four; six x equals forty-eight; x equals eight dollars
+(3.5x − 14 = −25x + 34; 6x = 48; x = $8).
+
+(Editorial note — source defect D1-5: the first equation of part (c) is
+printed with "−25x"; the demand slope given in this same example is
+−2.5, and with −2.5x the next printed line follows: 3.5x − 14 = −2.5x +
+34 gives 6x = 48. The printed answer, x = $8, is correct. Carried as
+printed, with this disclosure.)
+
+(d) We substitute x equals eight in either the supply or the demand
+equation; we get y equals fourteen.
+
+Figure 1.13. Example 1.5.5. Graph reading. For the supply line, y equals
+three point five x minus fourteen. The line rises from left to right,
+with slope three point five. Its y-intercept is negative fourteen, at the
+point zero, negative fourteen. Points marked on it include: the point
+eight, fourteen; the point ten, twenty-one. For the demand line, y equals
+negative two point five x plus thirty-four. The line falls from left to
+right, with slope negative two point five. Its y-intercept is thirty-four,
+at the point zero, thirty-four. Points marked on it include: the point
+eight, fourteen; the point ten, nine. The two lines cross at the point
+eight, fourteen.
+
+Print page 29.
+
+The graph shows the intersection of the supply and the demand functions
+and their point of intersection, (8, 14).
+
+Interpretation: At equilibrium, the price is $8 per item, and 14 items
+are produced by suppliers and purchased by consumers.
+
+The Break-Even Point
+
+In a business, the profit is generated by selling products.
+
+If a company sells x number of items at a price P, then the revenue R is
+the price multiplied by number of items sold: R equals P times x
+(R = P · x).
+
+The production costs C are the sum of the variable costs and the fixed
+costs, and are often written as C equals m x plus b (C = mx + b), where x
+is the number of items manufactured.
+
+The slope m is called the marginal cost and represents the cost to
+produce one additional item or unit.
+
+The variable cost, m x, depends on how much is being produced.
+The fixed cost b is constant; it does not change no matter how much is
+produced.
+
+Profit is equal to Revenue minus Cost: Profit equals R minus C
+(Profit = R − C).
+
+A company makes a profit if the revenue is greater than the cost. There
+is a loss if the cost is greater than the revenue. The point on the graph
+where the revenue equals the cost is called the break-even point. At the
+break-even point, profit is 0.
+
+----------------------------------------------------------------------
+EXAMPLE 1.5.6
+----------------------------------------------------------------------
+
+If the revenue function of a product is R equals five x (R = 5x) and the
+cost function is C equals three x plus twelve (C = 3x + 12) — printed in
+the source with y in place of C — find the following.
+(a) If 4 items are produced, what will the revenue be?
+(b) What is the cost of producing 4 items?
+(c) How many items should be produced to break even?
+(d) What will be the revenue and the cost at the break-even point?
+
+Solution.
+(a) We substitute x equals four in the revenue equation R equals five x,
+and the answer is R equals twenty (R = 20).
+(b) We substitute x equals four in the cost equation C equals three x
+plus twelve, and the answer is C equals twenty-four (C = 24).
+
+
+Print page 30.
+
+(c) By letting the revenue equal the cost, we get: five x equals three x
+plus twelve; x equals six (5x = 3x + 12; x = 6).
+(d) Substitute x equals six in either the revenue or the cost equation:
+we get R equals C equals thirty (R = C = 30).
+
+Figure 1.14. Example 1.5.6. Graph reading. For the revenue line, R equals
+five x. The line rises from left to right, with slope five. Its
+y-intercept is zero, at the point zero, zero. Points marked on it
+include: the point zero, zero; the point six, thirty. For the cost line,
+C equals three x plus twelve. The line rises from left to right, with
+slope three. Its y-intercept is twelve, at the point zero, twelve. Points
+marked on it include: the point zero, twelve; the point six, thirty. The
+two lines cross at the point six, thirty.
+
+The graph below shows the intersection of the revenue and cost functions
+and their point of intersection, (6, 30).
+
+----------------------------------------------------------------------
+
+
+Print page 31.
+
+SECTION 1.5 PROBLEM SET: MORE APPLICATIONS
+----------------------------------------------------------------------
+
+Solve the following problems.
+
+1) Solve for x and y: y equals three x plus four; y equals five x minus
+two (y = 3x + 4; y = 5x − 2).
+2) Solve for x and y: two x minus three y equals four; three x minus four
+y equals five (2x − 3y = 4; 3x − 4y = 5).
+3) The supply and demand curves for a product are: Supply, y equals two
+thousand x minus six thousand five hundred (y = 2000x − 6500); Demand,
+y equals negative one thousand x plus twenty-eight thousand
+(y = −1000x + 28000), where x is price and y is the number of items. At
+what price will supply equal demand and how many items will be produced
+at that price?
+4) The supply and demand curves for a product are: Supply, y equals three
+hundred x minus eighteen thousand (y = 300x − 18000); and Demand,
+y equals negative one hundred x plus fourteen thousand
+(y = −100x + 14000), where x is price and y is the number of items. At
+what price will supply equal demand, and how many items will be produced
+at that price?
+5) A car rental company offers two plans for one way rentals. Plan I
+charges $36 per day and 17 cents per mile. Plan II charges $24 per day
+and 25 cents per mile. (a) If you were to drive 300 miles in a day, which
+plan is better? (b) For what mileage are both rates equal?
+6) A demand curve for a product is the number of items the consumer will
+buy at different prices. At a price of $2 a store can sell 2400 of a
+particular type of toy truck. At a price of $8 the store can sell 600
+such trucks. If x represents the price of trucks and y the number of
+items sold, write an equation for the demand curve.
+7) A supply curve for a product is the number of items that can be made
+available at different prices. A manufacturer of toy trucks can supply
+2000 trucks if they are sold for $8 each; it can supply only 400 trucks
+if they are sold for $4 each. If x is the price and y the number of
+items, write an equation for the supply curve.
+8) The equilibrium price is the price where the supply equals the demand.
+From the demand and supply curves obtained in the previous two problems,
+find the equilibrium price, and determine the number of items that can be
+sold at that price.
+9) A break-even point is the intersection of the cost function and the
+revenue function, that is, where total cost equals revenue, and profit is
+zero. Mrs. Jones Cookies Store's cost and revenue, in dollars, for
+x number of cookies is given by C equals point zero five x plus three
+thousand (C = .05x + 3000) and R equals point eight zero x (R = .80x).
+Find the number of cookies that must be sold to break even.
+
+
+Print page 32.
+
+10) A company's revenue and cost in dollars are given by R equals two
+hundred twenty-five x (R = 225x) and C equals seventy-five x plus six
+thousand (C = 75x + 6000), where x is the number of items. Find the
+number of items that must be produced to break-even.
+11) A firm producing socks has a fixed cost of $20,000 and variable cost
+of $2 per pair of socks. Let x equal the number of pairs of socks. Find
+the break-even point if the socks sell for $4.50 per pair.
+12) Whackemhard Sports is planning to introduce a new line of tennis
+rackets. The fixed costs for the new line are $25,000 and the variable
+cost of producing each racket is $60. X is the number of rackets; y is in
+dollars. If the racket sells for $80, how many rackets must be sold in
+order to break even?
+13) It costs $1,200 to produce 50 pounds of a chemical and it costs
+$2,200 to produce 150 pounds. The chemical sells for $15 per pound. X is
+the amount of chemical; y is in dollars. (a) Find the cost function.
+(b) What is the fixed cost? (c) How many pounds must be sold to break
+even? (d) Find the cost and revenue at the break-even point.
+
+======================================================================
+
+
+Print page 33.
+
+SECTION 1.6 — CHAPTER REVIEW
+======================================================================
+
+1) Find an equation of the x-axis.
+2) Find the slope of the line whose equation is two x plus three y equals
+six (2x + 3y = 6).
+3) Find the slope of the line whose equation is y equals negative three x
+plus five (y = −3x + 5).
+4) Find both the x and y intercepts of the line three x minus two y
+equals twelve (3x − 2y = 12).
+5) Find an equation of the line whose slope is 3 and y-intercept 5.
+6) Find an equation of the line whose x-intercept is 2 and y-intercept 3.
+7) Find an equation of the line that has slope 3 and passes through the
+point (2, 15).
+8) Find an equation of the line that has slope negative three halves
+(−3/2) and passes through the point (4, 3).
+9) Find an equation of the line that passes through the points (0, 32)
+and (100, 212).
+10) Find an equation of the line that passes through the point (2, 5)
+and is parallel to the line y equals three x plus four (y = 3x + 4).
+11) Find the point of intersection of the lines two x minus three y
+equals nine (2x − 3y = 9) and three x plus four y equals five
+(3x + 4y = 5).
+12) Is the point (3, −2) on the line five x minus two y equals eleven
+(5x − 2y = 11)?
+13) Find two points on the line given by the parametric equations,
+x equals two plus three t, y equals one minus two t (x = 2 + 3t,
+y = 1 − 2t).
+14) Find two points on the line two x minus six equals zero (2x − 6 = 0).
+15) Graph the line two x minus three y plus six equals zero
+(2x − 3y + 6 = 0).
+16) Graph the line y equals negative two x plus three (y = −2x + 3).
+17) A female college student who is 60 inches tall weighs 100 pounds.
+Another female student who is 66 inches tall weighs 124 pounds. Assume
+the relationship between the female students' weights and heights is
+linear. Find an equation for weight as a function of height. Use this
+relationship to predict the weight of a female student who is 70 inches
+tall.
+18) In deep-sea diving, the pressure exerted by water plays a great role
+in designing underwater equipment. If at a depth of 10 feet there is a
+pressure of 21 pounds per square inch, and at a depth of 50 feet there is
+a pressure of 75 pounds per square inch, write a linear equation giving a
+relationship between depth and pressure. Use this relationship to
+predict pressure at a depth of 100 feet.
+19) The variable cost to manufacture an item is $30 per item; the fixed
+costs are $2750. Find the cost function.
+20) The variable cost to manufacture an item is $10 per item, and it
+costs $2,500 to produce 100 items. Write the cost function, and use this
+function to estimate the cost of manufacturing 300 items.
+21) It costs $2,700 to manufacture 100 items of a product, and $4,200 to
+manufacture 200 items. X equals the number of items; y equals cost. Find
+the cost function; use it to predict the cost to produce 1000 items.
+22) In 1990, the average house in Emerald City cost $280,000 and in 2007
+the same house cost $365,000. Assuming a linear relationship, write an
+equation that will give the price of the house in any year, and use this
+equation to predict the price of a similar house in the year 2020.
+
+
+Print page 34.
+
+23) The population of Mexico in 1995 was 95.4 million and in 2010 it was
+117.9 million. Assuming a linear relationship, write an equation that
+will give the population of Mexico in any year, and use this equation to
+predict the population of Mexico in the year 2025.
+24) At Nuts for Soup Lunch Bar, they sell 150 bowls of soup if the high
+temperature for the day is 40 degrees F. For every 5 degrees F increase
+in high temperature for the day, they sell 10 fewer bowls of soup.
+Assuming a linear relationship, write an equation that will give y equals
+the number of bowls of soup sold as a function of x equals the daily high
+temperature. How many bowls of soup are sold when the temperature is
+75 degrees F? What is the temperature when 100 bowls of soup are sold?
+25) Two-hundred items are demanded at a price of $5, and 300 items are
+demanded at a price of $3. If x represents the price, and y the number of
+items, write the demand function.
+26) A supply curve for a product is the number of items of the product
+that can be made available at different prices. A doll manufacturer can
+supply 2000 dolls if the dolls are sold for $30 each, but he can supply
+only 400 dolls if the dolls are sold for $10 each. If x represents the
+price of dolls and y the number of items, write an equation for the
+supply curve.
+27) Suppose you are trying to decide on a price for your latest
+creation — a coffee mug that never tips. Through a survey, you have
+determined that at a price of $2, you can sell 2100 mugs, but at a price
+of $12 you can only sell 100 mugs. Furthermore, your supplier can supply
+you 3100 mugs if you charge your customers $12, but only 100 mugs if you
+charge $2. What price should you charge so that the supply equals
+demand, and at that price how many coffee mugs will you be able to sell?
+28) A car rental company offers two plans. Plan I charges $16 a day and
+25 cents a mile, while Plan II charges $45 a day but no charge for miles.
+(a) If you were to drive 200 miles in a day, which plan is better?
+(b) For what mileage are both rates the same?
+29) The supply curve for a product is y equals two hundred fifty x minus
+one thousand (y = 250x − 1000). The demand curve for the same product is
+y equals negative three hundred fifty x plus eight thousand
+(y = −350x + 8,000), where x is the price and y the number of items
+produced. Find the following. (a) At a price of $10, how many items will
+be in demand? (b) At what price will 4,000 items be supplied? (c) What is
+the equilibrium price for this product? (d) How many items will be
+manufactured at the equilibrium price?
+30) The supply curve for a product is y equals six hundred twenty-five x
+minus six hundred (y = 625x − 600) and the demand curve for the same
+product is y equals negative one hundred twenty-five x plus eight
+thousand four hundred (y = −125x + 8,400), where x is the price and y
+the number of items produced. Find the equilibrium price and determine
+the number of items that will be produced at that price.
+31) Both Jenny and Masur work in the sales department for Sports Supply.
+Jenny gets paid $120 per day plus 4% commission on the sales. Masur gets
+paid $132 per day plus 8% commission on the sales in excess of $1,000.
+For what sales amount would they both earn the same daily amounts?
+32) A company's revenue and cost in dollars are given by R equals
+twenty-five x (R = 25x) and C equals ten x plus nine thousand
+(C = 10x + 9,000), where x represents the number of items. Find the
+number of items that must be produced to break-even.
+33) A firm producing a certain type of CFL lightbulb has fixed costs of
+$6,800, and a variable cost of $2.30 per bulb. The bulbs sell for $4
+each. How many bulbs must be produced to break-even?
+34) A company producing tire pressure gauges has fixed costs of $7,500,
+and a variable cost of $1.50 per item. (The source prints "$1.50 cents";
+see the defect register, D1-7.) If the gauges sell for $4.50, how many
+must be produced to break-even?
+35) A company is introducing a new cordless travel shaver before the
+Christmas holidays. It hopes to sell 15,000 of these shavers in December.
+The variable cost is $11 per item and the fixed costs $100,000. If the
+shavers sell for $19 each, how many must be produced and sold to
+break-even?
+
+Print page 35.
+
+======================================================================
+ANSWERS TO ALL EXERCISES (separated from the statements, as required)
+======================================================================
+
+The source publishes no answer key for this chapter. Every answer below
+was computed independently for this edition (exact arithmetic) and is
+marked "(computed)". For "graph" exercises the answer is given as the
+spoken description of the line to be drawn — its slope, intercepts, and
+two points determine the graph completely.
+
+ANSWERS — SECTION 1.1 PROBLEM SET
+
+1) Yes. Five times two, minus two times three, equals four (5(2) − 2(3) =
+4), so the point satisfies the equation. (computed)
+2) No. Six times one, minus negative two, equals eight, not four
+(6(1) − (−2) = 8 ≠ 4). (computed)
+3) The completed pairs are: (2, −6); (4, 6); (0, −12); (12, 0).
+(computed)
+4) The completed pairs are: (3, 4); (3, 4); (0, 8); (6, 0). (The first
+two pairs coincide: setting x equal to three and setting y equal to four
+give the same point.) (computed)
+5) The line y equals two x plus three: slope two, y-intercept three;
+points (0, 3) and (1, 5). (computed)
+6) The line y equals negative three x plus five: slope negative three,
+y-intercept five; points (0, 5) and (1, 2). (computed)
+7) The line y equals four x minus three: slope four, y-intercept negative
+three; points (0, −3) and (1, 1). (computed)
+8) The line x minus two y equals eight: x-intercept (8, 0), y-intercept
+(0, −4), slope one half. (computed)
+9) The line two x plus y equals four: x-intercept (2, 0), y-intercept
+(0, 4), slope negative two. (computed)
+10) The line two x minus three y equals six: x-intercept (3, 0),
+y-intercept (0, −2), slope two thirds. (computed)
+11) Two x plus four equals zero gives x equals negative two: the vertical
+line through (−2, 0). (computed)
+12) Two y minus six equals zero gives y equals three: the horizontal
+line through (0, 3). (computed)
+13) All three lines pass through (0, 1). Their slopes are one, two, and
+negative one respectively: three lines through the common point (0, 1),
+rising gently, rising steeply, and falling. (computed)
+14) Three parallel lines, each of slope two, with y-intercepts one, zero,
+and negative one respectively. (computed)
+15) Points at t equal to zero, one, two: (1, 3), (3, 4), (5, 5). The line
+rises with slope one half through (1, 3). (computed)
+16) Points at t equal to zero, one, two: (2, 1), (−1, 3), (−4, 5). The
+line falls with slope negative two thirds through (2, 1). (computed)
+
+ANSWERS — SECTION 1.2 PROBLEM SET
+
+Slopes of the lines through the given pairs:
+1) Two. (computed)
+2) Negative two. (computed)
+3) One. (computed)
+4) Zero (the line is horizontal). (computed)
+5) Negative two. (computed)
+6) Seven sixths. (computed)
+7) Undefined (the line is vertical, x equals three). (computed)
+8) Six. (computed)
+9) Negative one. (computed)
+10) Negative four thirds. (computed)
+
+Slopes from the given equations:
+11) Negative two. (computed)
+12) Three. (computed)
+13) Two (solving for y gives y equals two x minus six). (computed)
+14) Negative one third (solving for y gives y equals negative one third
+x, plus two). (computed)
+15) Three fourths (solving for y gives y equals three fourths x, minus
+three). (computed)
+16) The slope of the x-axis is zero. The slope of the y-axis is undefined.
+(computed)
+
+Graphing from a point and a slope (a second point on each line is given;
+the line is the one through the two points):
+17) Through (1, 2) with slope negative three fourths: also through
+(5, −1). (computed)
+18) Through (2, −1) with slope two thirds: also through (5, 1).
+(computed)
+19) Through (0, 2) with slope negative two: also through (1, 0).
+(computed)
+20) Through (2, 3) with slope zero: the horizontal line y equals three,
+also through (3, 3). (computed)
+
+ANSWERS — SECTION 1.3 PROBLEM SET
+
+In the form y equals m x plus b:
+1) Y equals two x plus four (y = 2x + 4). (computed)
+2) Y equals five (y = 5). (computed)
+3) Y equals six x minus thirteen (y = 6x − 13). (computed)
+4) Y equals three x plus two (y = 3x + 2). (computed)
+5) Y equals two fifths x, minus four (y = (2/5)x − 4). (computed)
+6) Y equals one fifth x, minus two (y = (1/5)x − 2). (computed)
+7) Y equals seven x minus thirty-two (y = 7x − 32). (computed)
+8) Y equals negative x plus five (y = −x + 5). (computed)
+9) Y equals five halves x, minus ten (y = (5/2)x − 10). (computed)
+10) Y equals negative one (y = −1). (computed)
+11) Y equals negative four (y = −4). (computed)
+12) X equals three (x = 3) — a vertical line; it cannot be written in the
+form y equals m x plus b. (computed)
+13) X equals three (x = 3) — a vertical line; it cannot be written in the
+form y equals m x plus b. (computed)
+14) Y equals negative four thirds x, plus four (y = −(4/3)x + 4).
+(computed)
+
+In the form A x plus B y equals C:
+15) Two x minus y equals seven (2x − y = 7). (computed)
+16) Three x plus two y equals negative four (3x + 2y = −4). (computed)
+17) Three x minus four y equals negative four (3x − 4y = −4). (computed)
+18) Five x plus three y equals fifteen (5x + 3y = 15). (computed)
+19) Four x minus three y equals seventeen (4x − 3y = 17). (computed)
+20) Four x plus three y equals negative five (4x + 3y = −5). (computed)
+
+In point-slope form:
+21) Y plus three equals four thirds times the quantity x minus two
+(y + 3 = (4/3)(x − 2)). (computed)
+22) Y plus three equals negative five sixths times the quantity x minus
+one (y + 3 = −(5/6)(x − 1)). (computed)
+23) Y plus two equals negative two thirds times the quantity x minus six
+(y + 2 = −(2/3)(x − 6)). (computed)
+24) Y minus two equals two fifths times the quantity x minus eight
+(y − 2 = (2/5)(x − 8)). (computed)
+25) Y minus seven equals negative one third times the quantity x plus
+twelve (y − 7 = −(1/3)(x + 12)). (computed)
+26) Y plus seven equals three fourths times the quantity x minus eight
+(y + 7 = (3/4)(x − 8)). (computed)
+
+ANSWERS — SECTION 1.4 PROBLEM SET
+
+1) Y equals twenty-five x plus twelve hundred (y = 25x + 1200).
+(computed)
+2) Y equals zero point five x plus forty (y = 0.5x + 40). (computed)
+3) Y equals twenty x plus three hundred fifty (y = 20x + 350).
+(computed)
+4) Y equals twenty-five x plus nineteen hundred fifty (y = 25x + 1950).
+(computed)
+5) Y equals eighty x plus twenty-four thousand (y = 80x + 24000).
+(computed)
+6) Y equals twenty x plus seven hundred (y = 20x + 700). (computed)
+7) Y equals zero point four x (y = 0.4x). A person weighing 170 pounds
+has 68 pounds of muscles. (computed)
+8) Y equals five x (y = 5x), with x the inches stretched and y the force
+in pounds. Stretching the spring 12 inches requires 60 pounds of force.
+(computed)
+9) Y equals seven x minus three hundred thirty-eight (y = 7x − 338). A
+student 68 inches tall is predicted to weigh 138 pounds. (computed)
+10) Y equals zero point two x plus six thousand (y = 0.2x + 6000), with
+x in dollars and y the number of Minivacs. (computed)
+11) F equals nine fifths C, plus thirty-two (F = (9/5)C + 32).
+Twenty-five degrees Celsius is 77 degrees Fahrenheit. (computed)
+12) C equals five ninths times the quantity F minus thirty-two
+(C = (5/9)(F − 32)). Seventy-two degrees Fahrenheit is two hundred
+ninths, about 22.2, degrees Celsius. (computed)
+13) With x the years after 1990 and y the population in millions:
+y equals zero point three seven five x, plus twenty-nine point eight
+(y = 0.375x + 29.8). The predicted 2025 population is 42.925 million,
+about 42.9 million. (computed)
+14) Solving forty equals zero point three seven five x plus twenty-nine
+point eight gives x equals twenty-seven point two; the population
+reaches 40 million during the year 2017 (1990 + 27.2). (computed)
+15) With x the years after 2000: y equals one hundred twenty x, plus
+thirteen thousand two hundred (y = 120x + 13200). The 2010 enrollment
+is 14,400 students. (computed)
+16) Solving sixteen thousand equals one hundred twenty x plus thirteen
+thousand two hundred gives x equals twenty-three and one third; the
+college reaches 16,000 students during the year 2023. (computed)
+17) Y equals zero point one eight x, plus ten (y = 0.18x + 10), with x
+the kilowatt hours and y the cost in dollars. A home using 400 kwh pays
+$82. (computed)
+18) Five hundred kilowatt hours (500 kwh). (computed)
+19) (a) Y equals twelve x plus one hundred ten thousand
+(y = 12x + 110000). (b) $230,000. (c) $7,500. (computed)
+20) The slope is 12 and positive: each additional dollar spent on
+advertising is associated with $12 of additional sales revenue — revenue
+grows as advertising grows, at twelve dollars of revenue per advertising
+dollar. The y-intercept is $110,000: it is the sales revenue the model
+gives when nothing is spent on advertising. (computed)
+21) (a) Y equals three x plus one thousand (y = 3x + 1000). (b) 1,300
+cups. (computed)
+22) (a) With x the number of cupcakes and y the price in dollars:
+y equals one point five x, plus six (y = 1.5x + 6). (b) $96. (computed)
+
+ANSWERS — SECTION 1.5 PROBLEM SET
+
+1) X equals three, y equals thirteen: the point (3, 13). (computed)
+2) X equals negative one, y equals negative two: the point (−1, −2).
+(computed)
+3) Equilibrium price $11.50; 16,500 items. (computed)
+4) Equilibrium price $80; 6,000 items. (computed)
+5) (a) At 300 miles, Plan I costs $87 and Plan II costs $99, so Plan I is
+better. (b) The rates are equal at 150 miles. (computed)
+6) Demand: y equals negative three hundred x, plus three thousand
+(y = −300x + 3000). (computed)
+7) Supply: y equals four hundred x, minus twelve hundred
+(y = 400x − 1200). (computed)
+8) Equilibrium price $6; 1,200 items. (computed)
+9) Four thousand cookies (4,000). (computed)
+10) Forty items (40). (computed)
+11) Eight thousand pairs (8,000). (computed)
+12) One thousand two hundred fifty rackets (1,250). (computed)
+13) (a) Cost function: y equals ten x plus seven hundred
+(y = 10x + 700). (b) The fixed cost is $700. (c) One hundred forty
+pounds (140). (d) At the break-even point, cost and revenue are both
+$2,100. (computed)
+
+ANSWERS — SECTION 1.6 CHAPTER REVIEW
+
+1) Y equals zero (y = 0). (computed)
+2) Negative two thirds. (computed)
+3) Negative three. (computed)
+4) X-intercept (4, 0); y-intercept (0, −6). (computed)
+5) Y equals three x plus five (y = 3x + 5). (computed)
+6) Y equals negative three halves x, plus three (y = −(3/2)x + 3).
+(computed)
+7) Y equals three x plus nine (y = 3x + 9). (computed)
+8) Y equals negative three halves x, plus nine (y = −(3/2)x + 9).
+(computed)
+9) F equals nine fifths C, plus thirty-two, in the variables as printed:
+y equals nine fifths x, plus thirty-two (y = (9/5)x + 32). (computed)
+10) Y equals three x minus one (y = 3x − 1). (computed)
+11) The point (3, −1). (computed)
+12) No. Five times three, minus two times negative two, equals nineteen,
+not eleven (5(3) − 2(−2) = 19 ≠ 11). (computed)
+13) At t equal to zero: (2, 1). At t equal to one: (5, −1). (Any two
+values of t give correct answers; these are the first two.) (computed)
+14) The line is x equals three, a vertical line; two of its points are
+(3, 0) and (3, 1). (computed)
+15) The line two x minus three y plus six equals zero: slope two thirds,
+x-intercept (−3, 0), y-intercept (0, 2). (computed)
+16) The line y equals negative two x plus three: slope negative two,
+x-intercept (1.5, 0), y-intercept (0, 3). (computed)
+17) Y equals four x minus one hundred forty (y = 4x − 140), with x the
+height in inches and y the weight in pounds. A student 70 inches tall is
+predicted to weigh 140 pounds. (computed)
+18) With x the depth in feet and y the pressure in pounds per square
+inch: y equals one point three five x, plus seven point five
+(y = 1.35x + 7.5). At 100 feet the predicted pressure is 142.5 pounds
+per square inch. (computed)
+19) Y equals thirty x plus twenty-seven hundred fifty (y = 30x + 2750).
+(computed)
+20) Y equals ten x plus fifteen hundred (y = 10x + 1500). Manufacturing
+300 items costs $4,500. (computed)
+21) Y equals fifteen x plus twelve hundred (y = 15x + 1200). Producing
+1000 items is predicted to cost $16,200. (computed)
+22) With x the years after 1990 and y the price in dollars: y equals
+five thousand x, plus two hundred eighty thousand (y = 5000x + 280000).
+The predicted 2020 price is $430,000. (computed)
+23) With x the years after 1995 and y the population in millions:
+y equals one point five x, plus ninety-five point four
+(y = 1.5x + 95.4). The predicted 2025 population is 140.4 million.
+(computed)
+24) Y equals negative two x, plus two hundred thirty (y = −2x + 230).
+At 75 degrees F, 80 bowls are sold. One hundred bowls are sold when the
+temperature is 65 degrees F. (computed)
+25) Demand: y equals negative fifty x, plus four hundred fifty
+(y = −50x + 450). (computed)
+26) Supply: y equals eighty x, minus four hundred (y = 80x − 400).
+(computed)
+27) Demand: y equals negative two hundred x, plus twenty-five hundred
+(y = −200x + 2500). Supply: y equals three hundred x, minus five hundred
+(y = 300x − 500). Equilibrium price $6; 1,300 mugs. (computed)
+28) (a) At 200 miles, Plan I costs $66 and Plan II costs $45, so Plan II
+is better. (b) The rates are equal at 116 miles. (computed)
+29) (a) 4,500 items in demand. (b) $20. (c) Equilibrium price $15.
+(d) 2,750 items. (computed)
+30) Equilibrium price $12; 6,900 items. (computed)
+31) Sales of $1,700. (At $1,700, Jenny earns $120 + $68 = $188 and Masur
+earns $132 + $56 = $188.) (computed)
+32) Six hundred items (600). (computed)
+33) Four thousand bulbs (4,000). (computed)
+34) Two thousand five hundred gauges (2,500). (computed)
+35) Twelve thousand five hundred shavers (12,500). (computed)
+
+======================================================================
+KEY TERMS OF CHAPTER 1 (collected for the whole-book glossary)
+======================================================================
+
+- Linear equation: an equation whose graph is a straight line.
+- Intercepts: the points at which a line crosses the coordinate axes.
+The x-intercept is found by letting y equal zero; the y-intercept by
+letting x equal zero.
+- Parameter (dummy variable): the letter t in a parametric equation of a
+line; values of t generate the points of the line.
+- Vertical line: the graph of x equals a; every point has x-coordinate a.
+Its slope is undefined.
+- Horizontal line: the graph of y equals b; every point has y-coordinate
+b. Its slope is zero.
+- Slope: for two different points (x_1, y_1) and (x_2, y_2) on a line,
+slope equals m equals (y_2 − y_1)/(x_2 − x_1) — the rise over the run.
+- Slope-intercept form: y equals m x plus b, where m is the slope and b
+is the y-intercept.
+- Point-slope form: y minus y_1 equals m times (x minus x_1), where m is
+the slope and (x_1, y_1) is a point on the line.
+- Standard form: A x plus B y equals C. The slope of such a line is
+negative A over B.
+- Variable cost: the per-item cost in a cost function; it corresponds to
+the slope.
+- Fixed cost: the constant cost in a cost function; it corresponds to the
+y-intercept.
+- Elimination method: solving a system by adding the equations (after
+multiplying one or both by chosen constants) to eliminate one variable.
+- Supply curve: the number of items of a product that can be made
+available at different prices.
+- Demand curve: the number of items the consumer will buy at different
+prices.
+- Equilibrium price: the price at which demand equals supply.
+- Revenue: price multiplied by the number of items sold (R = P · x).
+- Marginal cost: the slope m of a cost function C = mx + b; the cost to
+produce one additional item.
+- Break-even point: the point where revenue equals cost; at it, profit
+is zero.
+
+======================================================================
+DISCLOSURES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, WHAT WAS NOT
+======================================================================
+
+Carried in full: all five sections' prose, the chapter introduction, all
+34 worked examples step by step, the one definition box (Slope), all
+in-text notes, all tables row by row (the point tables of Examples 1.1.1,
+1.1.2, and 1.1.4; the Celsius/Fahrenheit table of Example 1.4.4; the
+Canada population table of Example 1.4.5; the slope/y-intercept table of
+Section 1.2), all 132 exercises (16 + 20 + 26 + 22 + 13 + 35 across
+Sections 1.1, 1.2, 1.3, 1.4, 1.5 and the Chapter Review), and answers to
+all 132, separated above.
+
+Figures: all 14 figures of the chapter are graphs of lines whose data are
+stated in the text; each is read in place, computed exactly (in rational arithmetic) from the data stated in the text and checked against independently computed values, and each reading is also an audio file. No figure in this chapter is picture-only.
+
+Source defects, disclosed in place where they occur and registered here:
+D1-1 (§1.2, Example 1.2.2): the printed slope numerator gives +4 where
+−1 − 3 = −4; conclusion (undefined) unaffected.
+D1-2 (§1.3, Example 1.3.9): the source labels a slope-intercept result
+"Standard Form."
+D1-3 (§1.4, Example 1.4.4): the slope computation prints 312 where the
+example's own data give 212; result 9/5 unaffected.
+D1-4 (§1.4, Example 1.4.5): the slope 9.5/30 is printed rounded to 0.32
+without disclosure, and the 2025 prediction uses the rounded slope
+(exact-slope prediction ≈ 38.8 million, source prints 38.9).
+D1-5 (§1.5, Example 1.5.5(c)): the equilibrium equation prints −25x for
+−2.5x; the following line and answer are correct.
+D1-6 (§1.5, Example 1.5.6): the cost function is introduced with the
+letter y where the rest of the example uses C; carried with the letter
+regularized to C and the substitution noted in place. (This is the one
+regularization in the chapter; it changes a letter, not a value.)
+D1-7 (§1.6, Review item 34): the source prints the variable cost as
+"$1.50 cents"; read as $1.50 in the answer computation, as the break-even
+arithmetic requires.
+Provenance note: Example 1.2.3's figure and Example 1.5.5's figure are
+hosted in the source on googleusercontent rather than the LibreTexts file
+store; both are the graphs of their examples' lines and are read from the text data like the others.
+
+Not carried: the LibreTexts site chrome, the per-page "last modified /
+license" footers (the book's CC BY 4.0 license is carried in the front
+matter of the whole-book edition), and the De Anza College logo image
+(site chrome, not a figure). No prose was compressed and no worked step
+was dropped. The chapter's exercise pages present some items inside
+layout tables; those tables are presentation, not content tables, and
+their items are carried as numbered lists above.
+
+Verification status of this chapter file: the figure narrations were checked against independently computed values and a separate set of known-correct readings, and the exercise answers were computed with exact rational arithmetic. The independent audit of this chapter is a separate examination by an auditor who did not build it; this file does not claim a pass.
+
+Source: Applied Finite Mathematics, Sekhon and Bloom, LibreTexts
+Bookshelves edition, shared under a CC BY 4.0 license; authored, remixed,
+and/or curated by Rupinder Sekhon and Roberta Bloom.

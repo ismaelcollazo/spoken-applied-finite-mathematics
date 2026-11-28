@@ -1,0 +1,967 @@
+APPLIED FINITE MATHEMATICS — ACCESSIBLE EDITION
+Chapter 11: Game Theory
+
+Source: Applied Finite Mathematics (LibreTexts), Chapter 11,
+"Game Theory" — sections 11.1-11.3 and the 11.4 chapter review.
+The book is licensed CC BY 4.0 (see the licensing page at the
+end of this edition).
+
+How this edition was made: the chapter's prose, worked
+examples, and exercises were carried in full from the source.
+Every payoff matrix printed as an image was read from the
+printed page and is recorded in the chapter's work files with
+its folio; matrices given in the source's mathematics are
+carried as printed. The source publishes no answer key for this
+chapter; every answer in the separated answers section was
+computed independently for this edition in exact arithmetic and
+is marked "(computed)". One review problem (problem 12) is
+truncated mid-sentence in both the web source and the printed
+page; it is carried exactly as far as the source carries it and
+its answer is UNAVAILABLE, disclosed at the problem — never
+guessed. Defects found in the source are registered at the end
+of the chapter, each disclosed at its site.
+
+Print page 365.
+
+CHAPTER INTRODUCTION
+
+Learning Objectives
+
+In this chapter, you will learn to:
+
+1. Solve strictly determined games.
+2. Solve games involving mixed strategies.
+
+Game theory is one of the newest branches of mathematics. It
+first came to light when a brilliant mathematician named Dr.
+John von Neumann co-authored with Dr. Morgenstern a book titled
+Theory of Games and Economic Behavior. Since then it has played
+an important role in decision making in business, economics,
+social sciences and other fields.
+
+Chapter contents:
+
+11.1: Strictly Determined Games
+11.1.1: Strictly Determined Games (Exercises)
+11.2: Non-Strictly Determined Games
+11.2.1: Non-Strictly Determined Games (Exercises)
+11.3: Reduction by Dominance
+11.3.1: Reduction by Dominance (Exercises)
+11.4: Chapter Review
+
+(The landing page also carries a decorative thumbnail — an
+evolutionary game theory diagram of the four alternative social
+forms of strategic interaction, from Pearson Scott Foresman via
+Wikipedia — noted here; it carries no content the chapter uses.)
+
+Print page 366.
+
+SECTION 11.1 — STRICTLY DETERMINED GAMES
+
+In this chapter, we will study games that involve only two
+players. In these games, since a win for one person is a loss
+for the other, we refer to them as two-person zero-sum games.
+Although the games we will study here are fairly simple, they
+will provide us with an understanding of how games work and how
+they are applied in practical situations. We begin with an
+example.
+
+------ EXAMPLE 11.1.1 ------
+
+Robert and Carol decide to play a game using a dime and a
+quarter. Each chooses one of the two coins, puts it in their
+hand and closes their fist. At a given signal, they
+simultaneously open their fists. If the sum of the coins is
+less than 35 cents, Robert gets both coins, otherwise, Carol
+gets both coins. Write the matrix for the game, determine the
+optimal strategies for each player, and find the expected
+payoff for Robert.
+
+Solution
+
+Suppose Robert is the row player, that is, he plays the rows,
+and Carol is a column player. If Robert shows a dime and Carol
+shows a dime, the sum will be less than thirty five cents and
+Robert will win ten cents. But, if Robert shows a dime and
+Carol shows a quarter, the sum will not be less than thirty
+five cents and Carol will win ten cents or Robert will lose ten
+cents. The following matrix depicts all four cases and their
+corresponding payoffs for Robert. Remember a negative value is
+a loss for Robert and a win for Carol.
+
+The matrix (printed as an image in the source; read from the
+printed page, folio 366): Robert's rows are Dime and Quarter;
+Carol's columns are Dime and Quarter. Row Dime: 10, -10. Row
+Quarter: -25, -25.
+
+The best strategy for Robert is to always show a dime because
+this way the worst he can do is lose ten cents. And, the best
+strategy for Carol is to always show a quarter because that way
+the worst she can do is to lose ten cents. If both Robert and
+Carol play their optimal strategies, Robert will lose ten cents
+each time. Therefore, the value of the game is negative ten
+cents.
+
+In the above example, since there is only one fixed optimal
+strategy for each player, regardless of their opponent's
+strategy, we say the game possesses a pure strategy and is
+strictly determined.
+
+Next, we formulate a method to find the optimal strategy for
+each player and the value of the game. The method involves
+considering the worst scenario for each player.
+
+To consider the worst situation, the row player considers the
+minimum value in each row, and the column player considers the
+maximum value in each column. Note that the maximum value
+really represents a minimum value for the column player because
+the game matrix depicts the payoffs for the row player. We list
+the method below.
+
+FINDING THE OPTIMAL STRATEGY AND THE VALUE FOR STRICTLY
+DETERMINED GAMES
+
+1. Put an asterisk (*) next to the minimum entry in each row.
+2. Put a box around the maximum entry in each column.
+3. The entry that has both an asterisk and a box represents the
+value of the game and is called a saddle point.
+4. The row that is associated with the saddle point represents
+the best strategy for the row player, and the column that is
+associated with the saddle point represents the best strategy
+for the column player.
+5. A game matrix can have more than one saddle point, but all
+saddle points have the same value.
+6. If no saddle point exists, the game is not strictly
+determined. Non-strictly determined games are the subject of
+the next section.
+
+Print page 367.
+
+------ EXAMPLE 11.1.2 ------
+
+Find the saddle points and optimal strategies for the following
+game. (The game matrix is printed as an image in the source;
+read from the printed page, folio 367: row 1: -25, 10; row 2:
+10, 50.)
+
+Solution
+
+We find the saddle point by placing an asterisk next to the
+minimum entry in each row, and by putting a box around the
+maximum entry in each column as shown below. (In the marked
+matrix: the -25 carries the asterisk for row 1's minimum; the
+10 in row 2, column 1 carries both an asterisk and a box; the
+50 carries the box for column 2's maximum.)
+
+Since the second row, first column entry, which happens to be
+10, has both an asterisk and a box, it is a saddle point. This
+implies that the value of the game is 10, and the optimal
+strategy for the row player is to always play row 2, and the
+optimal strategy for the column player is to always play column
+1. If both players play their optimal strategies, the row
+player will win 10 units each time.
+
+The row player's strategy is written as [0, 1] indicating that
+he will play row 1 with a probability of 0 and row 2 with a
+probability of 1.
+
+Similarly the column player's strategy is written as the column
+[1, 0] implying that he will play column 1 with a probability
+of 1, and column 2 with a probability of 0.
+
+Print page 368.
+
+SECTION 11.1 PROBLEM SET: STRICTLY DETERMINED GAMES
+
+1. Determine whether the games are strictly determined. If the
+games are strictly determined, find the optimal strategies for
+each player and the value of the game.
+a. The matrix with rows [1, 2], [-2, 3].
+b. The matrix with rows [6, 3], [2, 1].
+c. The matrix with rows [-1, -3, 2], [0, 3, -1], [1, -2, 4].
+d. The matrix with rows [2, 0, -4], [3, 4, 2], [0, -2, -3].
+e. The matrix with rows [0, 2], [-1, -1], [-1, 1], [3, 2].
+f. The matrix with rows [5, -3, 2], [3, -1, 4].
+
+2. Two players play a game which involves holding out one or
+two fingers simultaneously. If the sum of the fingers is more
+than 2, Player II pays Player I the sum of the fingers;
+otherwise, Player I pays Player II the sum of the fingers.
+a. Write a payoff matrix for Player I.
+b. Find the optimal strategies for each player and the value of
+the game.
+
+3. A mayor of a large city is thinking of running for
+re-election, but does not know who his opponent is going to be.
+It is now time for him to take a stand for or against abortion.
+If he comes out against abortion rights and his opponent is for
+abortion, he will increase his chances of winning by 10%. But
+if he is against abortion and so is his opponent, he gains only
+5%. On the other hand, if he is for abortion and his opponent
+against, he decreases his chance by 8%, and if he is for
+abortion and so is his opponent, he decreases his chance by
+12%.
+a. Write a payoff matrix for the mayor.
+b. Find the optimal strategies for the mayor and his opponent.
+
+4. A man accused of a crime is not sure whether anybody saw him
+do it. He needs to make a choice of pleading innocent or
+pleading guilty to a lesser charge. If he pleads innocent and
+nobody comes forth, he goes free. However, if a witness comes
+forth, the man will be sentenced to 10 years in prison. On the
+other hand, if he pleads guilty to a lesser charge and nobody
+comes forth, he gets a sentence of one year and if a witness
+comes forth, he gets a sentence of 3 years.
+a. Write a payoff matrix for the accused.
+b. If you were his attorney, what strategy would you advise?
+
+Print page 369.
+
+SECTION 11.2 — NON-STRICTLY DETERMINED GAMES
+
+In this section, we study games that have no saddle points.
+This means that these games do not possess a pure strategy. We
+call these games non-strictly determined games. If the game is
+played only once, it will make no difference what move is made.
+However, if the game is played repeatedly, a mixed strategy
+consisting of alternating random moves can be worked out.
+
+We consider the following example.
+
+------ EXAMPLE 11.2.1 ------
+
+Suppose Robert and Carol decide to play a game using a dime and
+a quarter. At a given signal, they simultaneously show one of
+the two coins. If the coins match, Robert gets both coins, but
+if they don't match, Carol gets both coins. Determine whether
+the game is strictly determined.
+
+Solution
+
+We write the payoff matrix for Robert as follows: rows Dime and
+Quarter (Robert), columns Dime and Quarter (Carol) — row Dime:
+10, -10; row Quarter: -25, 25. (Printed as an image in the
+source; the same matrix is given in the text of Examples 11.2.2
+and 11.2.4.)
+
+To determine whether the game is strictly determined, we look
+for a saddle point. Again, we place an asterisk next to the
+minimum value in each row, and a box around the maximum value
+in each column. We get: row 1's minimum is -10 (asterisk at
+row 1, column 2); row 2's minimum is -25 (asterisk at row 2,
+column 1); column 1's maximum is 10 (box at row 1, column 1);
+column 2's maximum is 25 (box at row 2, column 2).
+
+Since there is no entry that has both an asterisk and a box,
+the game does not have a saddle point, and thus it is
+non-strictly determined.
+
+We wish to devise a strategy for Robert. If Robert consistently
+shows a dime, for example, Carol will see the pattern and will
+start showing a quarter, and Robert will lose. Conversely, if
+Carol repeatedly shows a quarter, Robert will start showing a
+quarter, thus resulting in Carol's loss. So a good strategy is
+to throw your opponent off by showing a dime some of the times
+and showing a quarter other times. Before we develop an optimal
+strategy for each player, we will consider an arbitrary strategy
+for each and determine the corresponding payoffs.
+
+------ EXAMPLE 11.2.2 ------
+
+Suppose in Example 11.2.1, Robert decides to show a dime with
+.20 probability and a quarter with .80 probability, and Carol
+decides to show a dime with .70 probability and a quarter with
+.30 probability. What is the expected payoff for Robert?
+
+Solution
+
+Print page 370.
+
+Let R denote Robert's strategy and C denote Carol's strategy.
+
+Since Robert is a row player and Carol is a column player,
+their strategies are written as follows:
+
+R = [0.20, 0.80] and C = the column [0.70, 0.30].
+
+To find the expected payoff, we use the following reasoning.
+
+Since Robert chooses to play row 1 with .20 probability and
+Carol chooses to play column 1 with .70 probability, the move
+row 1, column 1 will be chosen with (0.20)(0.70) = 0.14
+probability. The fact that this move has a payoff of 10 cents
+for Robert, Robert's expected payoff for this move is
+(0.14)(0.10) = 0.014 cents. (So printed; the table below gives
+the consistent figure, 1.4 cents.) Similarly, we compute
+Robert's expected payoffs for the other cases. The table below
+lists expected payoffs for all four cases.
+
+Move — Probability — Payoff — Expected Payoff
+Row 1, Column 1 — (0.20)(0.70) = 0.14 — 10 cents — 1.4 cents
+Row 1, Column 2 — (0.20)(0.30) = 0.06 — -10 cents — -0.6 cents
+Row 2, Column 1 — (0.80)(0.70) = 0.56 — -25 cents — -14 cents
+Row 2, Column 2 — (0.80)(0.30) = 0.24 — 25 cents — 6.0 cents
+Totals — probability 1 — expected payoff total -7.2 cents
+
+The above table shows that if Robert plays the game with the
+strategy R = [0.20, 0.80] and Carol plays with the strategy
+C = [0.70, 0.30] (as a column), Robert can expect to lose 7.2
+cents for every game.
+
+Alternatively, if we call the game matrix G, then the expected
+payoff for the row player can be determined by multiplying
+matrices R, G and C. Thus, the expected payoff P for Robert is
+as follows:
+
+P = R G C
+P = [0.20, 0.80] times the matrix with rows [10, -10], [-25, 25]
+times the column [0.70, 0.30]
+P = -7.2 cents,
+
+which is the same as the one obtained from the table.
+
+------ EXAMPLE 11.2.3 ------
+
+For the following game matrix G, determine the optimal strategy
+for both the row player and the column player, and find the
+value of the game.
+
+G = the matrix with rows [1, -2], [-3, 4].
+
+Solution
+
+Let us suppose that the row player uses the strategy R = [r,
+1 - r]. Now if the column player plays column 1, the expected
+payoff P for the row player is
+
+P(r) = 1(r) + (-3)(1 - r) = 4r - 3.
+
+This can also be computed as follows:
+
+P(r) = [r, 1 - r] times the column [1, -3], or 4r - 3.
+
+Print page 371.
+
+If the row player plays the strategy [r, 1 - r] and the column
+player plays column 2, the expected payoff P for the row player
+is
+
+P(r) = [r, 1 - r] times the column [-2, 4] = -6r + 4.
+
+We have two equations: P(r) = 4r - 3 and P(r) = -6r + 4.
+
+The row player is trying to improve upon his worst scenario,
+and that only happens when the two lines intersect. Any point
+other than the point of intersection will not result in optimal
+strategy as one of the expectations will fall short.
+
+Solving for r algebraically, we get
+
+4r - 3 = -6r + 4
+r = 7/10.
+
+Therefore, the optimal strategy for the row player is [0.7,
+0.3].
+
+Alternatively, we can find the optimal strategy for the row
+player by, first, multiplying the row matrix with the game
+matrix as shown below.
+
+[r, 1 - r] times the matrix with rows [1, -2], [-3, 4]
+= [4r - 3, -6r + 4].
+
+And then by equating the two entries in the product matrix.
+Again, we get r = 0.7, which gives us the optimal strategy
+[0.7, 0.3].
+
+We use the same technique to find the optimal strategy for the
+column player. Suppose the column player's optimal strategy is
+represented by the column [c, 1 - c]. We, first, multiply the
+game matrix by the column matrix as shown below.
+
+The matrix with rows [1, -2], [-3, 4] times the column
+[c, 1 - c] = the column [3c - 2, -7c + 4].
+
+And then equate the entries in the product matrix. We get
+
+3c - 2 = -7c + 4
+c = 0.6.
+
+Therefore, the column player's optimal strategy is the column
+[0.6, 0.4].
+
+To find the expected value, V, of the game, we find the product
+of the matrices R, G and C.
+
+V = [0.7, 0.3] times the matrix with rows [1, -2], [-3, 4]
+times the column [0.6, 0.4]
+V = -0.2.
+
+That is, if both players play their optimal strategies, the row
+player can expect to lose 0.2 units for every game.
+
+Print page 372.
+
+------ EXAMPLE 11.2.4 ------
+
+For the game in Example 11.2.1, determine the optimal strategy
+for both Robert and Carol, and find the value of the game.
+
+Solution
+
+Since we have already determined that the game is non-strictly
+determined, we proceed to determine the optimal strategy for the
+game. We rewrite the game matrix.
+
+G = the matrix with rows [10, -10], [-25, 25].
+
+Let R = [r, 1 - r] be Robert's strategy, and C = the column
+[c, 1 - c] be Carol's strategy.
+
+To find the optimal strategy for Robert, we, first, find the
+product R G as below.
+
+[r, 1 - r] times the matrix with rows [10, -10], [-25, 25]
+= [35r - 25, -35r + 25].
+
+By setting the entries equal, we get
+
+35r - 25 = -35r + 25,
+or r = 5/7.
+
+Therefore, the optimal strategy for Robert is [5/7, 2/7].
+
+To find the optimal strategy for Carol, we, first, find the
+following product.
+
+The matrix with rows [10, -10], [-25, 25] times the column
+[c, 1 - c] = the column [20c - 10, -50c + 25].
+
+We now set the entries equal to each other, and we get,
+
+20c - 10 = -50c + 25,
+or c = 1/2.
+
+Therefore, the optimal strategy for Carol is the column
+[1/2, 1/2].
+
+To find the expected value, V, of the game, we find the product
+R G C.
+
+V = [5/7, 2/7] times the matrix with rows [10, -10], [-25, 25]
+times the column [1/2, 1/2] = [0].
+
+If both players play their optimal strategy, the value of the
+game is zero. In such case, the game is called fair.
+
+Print page 373.
+
+SECTION 11.2 PROBLEM SET: NON-STRICTLY DETERMINED GAMES
+
+1. Determine the optimal strategies for both the row player and
+the column player, and find the value of the game.
+a. The matrix with rows [-1, 1], [1, -1].
+b. The matrix with rows [1, -1], [-4, 0].
+c. The matrix with rows [3, -2], [2, 4].
+d. The matrix with rows [-3, 2], [1, -4].
+
+2. Find the expected payoff for the given game matrix G if the
+row player plays strategy R, and column player plays strategy
+C.
+a. G = the matrix with rows [-3, 2], [1, -4]; R = [2/3, 1/3];
+C = the column [1/4, 3/4].
+b. G = the matrix with rows [-1, 1], [1, -1]; R = [1/3, 2/3];
+C = the column [2/3, 1/3].
+
+3. Two players play a game which involves holding out one or
+two fingers simultaneously. If the sum of the fingers is even,
+Player II pays Player I the sum of the fingers. If the sum of
+the fingers is odd, Player I pays Player II the sum of the
+fingers.
+a. Write a payoff matrix for Player I.
+b. Find the optimal strategies for both the row player and the
+column player, and the value of the game.
+
+4. In December 1995, President Clinton ordered the first of
+20,000 U.S. troops to be sent into Bosnia-Herzegovina as a
+peace keeping force. Unfortunately, the heavy fog made
+visibility very poor at the Tuzla airfield, and at the same
+time increased the threat of sniper attacks from the Serbian
+forces. U.S. Air Force Col. Neal Patton, and Lt. Col. Sid
+Kooyman, the advance specialists, had two choices: either to
+send in the troops by air with the difficulties already
+described or by road thus exposing the troops to ambush by the
+Serbian forces. The Serbian army, with its limited resources,
+had a choice of deploying its forces near the airport or along
+the road route. If the U.S. lands its troops on the airfield in
+the fog while the Serbs are concentrating on the road route,
+the payoff for U.S. is 20 points. But if the U.S. lands its
+troops on the airfield, and Serbians are there hiding in the
+fog, U.S. wins only 5 points. On the other hand, if U.S.
+transports its troops by road and avoids Serbs its payoff is 35
+points, but if U.S. meets Serb resistance on the road route, it
+loses 50 points.
+a. Write a payoff matrix for the game.
+b. If you were Air Force Col. Neal Patton's advisor, what
+advice would you give him?
+
+Print page 374.
+
+SECTION 11.3 — REDUCTION BY DOMINANCE
+
+Sometimes an m by n game matrix can be reduced to a 2 by 2
+matrix by deleting certain rows and columns. A row can be
+deleted if there exists another row that will produce a payoff
+of an equal or better value. Similarly, a column can be deleted
+if there is another column that will produce a payoff of an
+equal or better value for the column player. The row or column
+that produces a better payoff for its corresponding player is
+said to dominate the row or column with the lesser payoff.
+
+------ EXAMPLE 11.3.1 ------
+
+For the following game, determine the optimal strategy for both
+the row player and the column player, and find the value of the
+game.
+
+G = the matrix with rows [-2, 6, 4], [-1, -2, -3], [1, 2, -2].
+
+Solution
+
+We first look for a saddle point and determine that none exist.
+Next, we try to reduce the matrix to a 2 by 2 matrix by
+eliminating the dominated row.
+
+Since every entry in row 3 is larger than the corresponding
+entry in row 2, row 3 dominates row 2. Therefore, a rational row
+player will never play row 2, and we eliminate row 2. We get
+the matrix with rows [-2, 6, 4], [1, 2, -2].
+
+Now we try to eliminate a column. Remember that the game matrix
+represents the payoffs for the row player and not the column
+player; therefore, the larger the number in the column, the
+smaller the payoff for the column player.
+
+The column player will never play column 2, because it is
+dominated by both column 1 and column 3. Therefore, we
+eliminate column 2 and get the modified matrix, M, below.
+
+M = the matrix with rows [-2, 4], [1, -2].
+
+To find the optimal strategy for both the row player and the
+column player, we use the method learned in Section 11.2.
+
+Let the row player's strategy be R = [r, 1 - r], and the column
+player's strategy be C = the column [c, 1 - c].
+
+To find the optimal strategy for the row player, we, first,
+find the product R M as below.
+
+[r, 1 - r] times the matrix with rows [-2, 4], [1, -2]
+= [-3r + 1, 6r - 2].
+
+By setting the entries equal, we get
+
+-3r + 1 = 6r - 2,
+or r = 1/3.
+
+Print page 375.
+
+Therefore, the optimal strategy for the row player is [1/3,
+2/3], but relative to the original game matrix it is [1/3, 0,
+2/3].
+
+To find the optimal strategy for the column player we, first,
+find the following product.
+
+The matrix with rows [-2, 4], [1, -2] times the column
+[c, 1 - c] = the column [-6c + 4, 3c - 2].
+
+We set the entries in the product matrix equal to each other,
+and we get,
+
+-6c + 4 = 3c - 2,
+or c = 2/3.
+
+Therefore, the optimal strategy for the column player is the
+column [2/3, 1/3], but relative to the original game matrix, the
+strategy for the column player is the column [2/3, 0, 1/3].
+
+To find the expected value, V, of the game, we have two choices:
+either to find the product of matrices R, M and C, or multiply
+the optimal strategies relative to the original matrix to the
+original matrix. We choose the first, and get
+
+V = [1/3, 2/3] times the matrix with rows [-2, 4], [1, -2]
+times the column [2/3, 1/3] = [0].
+
+Therefore, if both players play their optimal strategy, the
+value of the game is zero.
+
+We summarize as follows:
+
+REDUCTION BY DOMINANCE (summary)
+
+1. Sometimes an m by n game matrix can be reduced to a 2 by 2
+matrix by deleting dominated rows and columns.
+2. A row is called a dominated row if there exists another row
+that will produce a payoff of an equal or better value. That
+happens when there exists a row whose every entry is larger
+than the corresponding entry of the dominated row.
+3. A column is called a dominated column if there exists
+another column that will produce a payoff of an equal or better
+value. This happens when there exists a column whose every
+entry is smaller than the corresponding entry of the dominated
+row. (So printed; "dominated column" is meant — see defect
+D11-2.)
+
+Print page 376.
+
+SECTION 11.3 PROBLEM SET: REDUCTION BY DOMINANCE
+
+Reduce the payoff matrix by dominance. Find the optimal
+strategy for each player and the value of the game.
+
+1. The matrix with rows [2, -1], [0, 3], [-2, 0].
+2. The matrix with rows [2, 3], [4, 5], [5, 4].
+3. The matrix with rows [1, 3, -2], [-2, 9, 4], [-5, 0, 1].
+4. The matrix with rows [0, 1, 1], [0, 1, 2], [1, 2, 4],
+[3, 1, 3].
+5. The matrix with rows [2, 0, -4, 8], [0, -6, -6, 2],
+[2, -2, 4, 6], [-2, -4, -8, 0].
+6. The matrix with rows [-1, 3, 2, 4], [1, 2, 0, 5].
+7. The matrix with rows [-5, -1, -1, 3], [-10, 1, 2, -8],
+[4, 0, 1, 5], [3, -8, 0, 5].
+8. The matrix with rows [1, -3, -4, 1], [1, -4, -1, 3],
+[1, 1, -1, 1], [0, -1, 1, 1].
+
+Print page 377.
+
+SECTION 11.4 PROBLEM SET: CHAPTER REVIEW
+
+1. Determine whether the games are strictly determined. If the
+games are strictly determined, find the optimal strategies for
+each player and the value of the game.
+a. The matrix with rows [2, 3], [3, 4].
+b. The matrix with rows [0, 3, -1], [1, 3, -2], [-1, 2, -5].
+c. The matrix with rows [3, 2, -1], [5, 3, 4].
+d. The matrix with rows [4, 2], [-1, 3], [4, 3], [1, -3].
+
+2. Two players play a game which involves holding out a nickel
+or a dime simultaneously. If the sum of the coins is more than
+10 cents, Player I gets both the coins; otherwise, Player II
+gets both the coins.
+a. Write a payoff matrix for Player I.
+b. Find the optimal strategies for each player and the value of
+the game.
+
+3. Lacy's department store is thinking of having a major sale
+in the month of February, but does not know if its competitor
+store Hordstrom's is also planning one. If Lacy's has a sale
+and Hordstrom's does not, Lacy's sales go up by 30%, but if
+both stores have a sale simultaneously, Lacy's sales go up by
+only 5%. On the other hand, if Lacy's does not have a sale and
+Hordstrom's does, Lacy's loses 5% of its sales to Hordstrom's,
+and if neither of the stores has a sale, Lacy's experiences no
+gain in sales.
+a. Write a payoff matrix for Lacy's.
+b. Find the optimal strategies for both stores.
+
+4. Mr. Halsey has a choice of three investments: Investment A,
+Investment B, and Investment C. If the economy booms, then
+Investment A yields 14% return, Investment B returns 8%, and
+Investment C 11%. If the economy grows moderately, then
+Investment A yields 12% return, Investment B returns 11%, and
+Investment C 11%. If the economy experiences a recession, then
+Investment A yields a 6% return, Investment B returns 9%, and
+Investment C 10%.
+a. Write a payoff matrix for Mr. Halsey.
+b. What would you advise him?
+
+5. Mr. Thaggert is trying to decide whether to invest in stocks
+or in CD's (Certificate of deposit). If he invests in stocks
+and the interest rates go up, his stock investments go down by
+2%, but he gains 1% in his CD's. On the other hand if the
+interest rates go down, he gains 3% in his stock investments,
+but he loses 1% in his CD's.
+a. Write a payoff matrix for Mr. Thaggert.
+b. If you were his investment advisor, what strategy would you
+advise?
+
+6. Determine the optimal strategies for both the row player and
+the column player, and find the value of the game.
+a. The matrix with rows [2, -2], [-2, 2].
+b. The matrix with rows [-2, 2], [5, 0].
+c. The matrix with rows [3, 5], [4, -1].
+d. The matrix with rows [-2, 5], [4, -3].
+
+7. Find the expected payoff for the given game matrix G if the
+row player plays strategy R, and the column player plays
+strategy C.
+a. G = the matrix with rows [3, 5], [4, -1]; R = [1/2, 1/2];
+C = the column [1/4, 3/4].
+b. G = the matrix with rows [-2, 5], [4, -3]; R = [2/3, 1/3];
+C = the column [1/3, 2/3].
+
+8. A group of thieves are planning to burglarize either
+Warehouse A or Warehouse B. The owner of the warehouses has the
+manpower to secure only one of them. If Warehouse A is
+burglarized the owner will lose $20,000, and if Warehouse B is
+burglarized the owner will lose $30,000. There is a 40% chance
+that the thieves will burglarize Warehouse A and 60% chance
+they will burglarize Warehouse B. There is a 30% chance that
+the owner will secure Warehouse A and 70% chance that the owner
+will secure Warehouse B. What is the owner's expected loss?
+
+Print page 378.
+
+9. Two players play a game which involves holding out a nickel
+or a dime. If the sum of the coins is odd, Player I gets both
+the coins, and if the sum of the coins is even, Player II gets
+both the coins. Determine the optimal strategies for both the
+row player and the column player, and find the expected payoff.
+
+10. A football quarterback has to choose between a pass play or
+a run play depending on how the defending team is going to
+react. If he chooses a pass play and the defending team is
+expecting a pass, he expects to gain 4 yards, but if the
+defending team is expecting a run, he gains 20 yards. On the
+other hand, if he calls a run play and the defending team
+expects a pass, he gains 7 yards, and if he calls a run play
+and the defending team expects a run, he loses 2 yards. If you
+were the quarterback, what would your strategy be?
+
+11. The Watermans go fishing every weekend either at Eel River
+or at Snake River. Unfortunately, so do the Nelsons. If both
+families show up at Eel River, the Watermans can hope to catch
+only 3 fish, but if the Watermans fish at Eel River and the
+Nelsons at Snake River, the Watermans can catch as many as 12
+fish. On the other hand, if both families fish at Snake river,
+the Watermans can catch about 5 fish, and if Watermans fish at
+Snake river while the Nelsons fish at Eel river, the Watermans
+can catch up to 15 fish. Determine a mixed strategy for the
+Watermans, and the expected payoff.
+
+12. Terry knows there is a quiz tomorrow, but does not remember
+whether it is in his math class or in his biology class. He has
+time to study for only one subject. If he studies math and
+there is a quiz in it, he gains 10 points and even if there is
+no quiz he gains two points for acquiring the extra knowledge
+which he will apply towards the final exam. If he studies
+biology and there is a quiz in it, he gains ten points but
+there — [THE SOURCE STATEMENT ENDS HERE, mid-sentence, in both
+the web source and the printed page (folios 377-378): the
+payoff for studying biology with no quiz is never stated, so
+the game cannot be completed. The answer to this problem is
+UNAVAILABLE — see the answers section and defect D11-3. Nothing
+has been supplied or guessed.]
+
+13. Reduce the payoff matrix by dominance. Find the optimal
+strategy for each player and the value of the game.
+a. The matrix with rows [-3, 1, 2], [-3, 5, 3], [2, 4, -1].
+b. The matrix with rows [1, 2, 3], [4, 1, 4], [2, 3, 4],
+[1, 2, 2].
+c. The matrix with rows [4, 3, 9, 7], [-7, -5, -3, 5],
+[-1, 4, 5, 8], [-3, -5, 1, -1].
+d. The matrix with rows [2, 3, 1, 5], [-2, 2, 1, 3].
+e. The matrix with rows [0, 3, 2, 1], [0, 2, 1, -7],
+[-4, -9, 5, 4], [4, -7, 6, 6].
+f. The matrix with rows [1, 0, 2, 2], [2, 2, 0, 2],
+[2, -3, 0, 4], [2, -2, -3, 2].
+
+======================================================================
+
+ANSWERS — CHAPTER 11 (separated from the problem statements)
+
+Every answer below was computed independently for this edition
+in exact rational arithmetic and is marked "(computed)". The
+source publishes no answer key for this chapter. Strategies are
+given relative to the original game matrix.
+
+SECTION 11.1
+
+1. (computed) a. Strictly determined: saddle point at row 1,
+column 1; the row player always plays row 1, the column player
+always plays column 1; value 1. b. Strictly determined: saddle
+at row 1, column 2; value 3. c. NOT strictly determined (no
+saddle point). Row 1 is strictly dominated by row 3. Optimal
+mixed strategies: row player [0, 1/2, 1/2] (rows 2 and 3 equally
+likely, row 1 never); column player [5/6, 1/6, 0] (columns 1 and
+2, column 3 never); value 1/2. d. Strictly determined: saddle at
+row 2, column 3; value 2. e. Strictly determined: saddle at
+row 4, column 2; value 2. f. Strictly determined: saddle at
+row 2, column 2; value -1.
+2. (computed) a. Rows and columns in the order 1 finger, 2
+fingers: row 1: -2, 3; row 2: 3, 4. b. Strictly determined:
+Player I always shows 2 fingers, Player II always shows 1
+finger; saddle at row 2, column 1; value 3 (Player I gains 3
+per game).
+3. (computed) a. Rows Against/For (the mayor), columns
+For/Against (the opponent): row Against: 10, 5; row For: -12,
+-8 (entries are the mayor's percentage change). b. Strictly
+determined: the mayor comes out Against, the opponent comes out
+Against; saddle at row 1, column 2; value 5 (the mayor gains
+5%).
+4. (computed) a. Payoffs are negative years in prison. Rows
+Innocent/Guilty to the lesser charge, columns No witness /
+Witness: row Innocent: 0, -10; row Guilty: -1, -3. b. Strictly
+determined: saddle at row 2, column 2, value -3. Advice: plead
+guilty to the lesser charge — it guarantees at most 3 years,
+while pleading innocent risks 10 years if a witness appears.
+
+SECTION 11.2
+
+1. (computed) a. Row [1/2, 1/2], column [1/2, 1/2], value 0.
+b. Row [2/3, 1/3], column [1/6, 5/6], value -2/3. c. Row
+[2/7, 5/7], column [6/7, 1/7], value 16/7. d. Row [1/2, 1/2],
+column [3/5, 2/5], value -1.
+2. (computed) a. -5/12. b. 1/9.
+3. (computed) a. Rows and columns in the order 1 finger, 2
+fingers: row 1: 2, -3; row 2: -3, 4. b. Row [7/12, 5/12],
+column [7/12, 5/12], value -1/12.
+4. (computed) a. Rows Air/Road (U.S.), columns Airport/Road
+(Serbs): row Air: 5, 20; row Road: 35, -50. b. Advice: mix —
+send the troops by air with probability 17/20 and by road with
+probability 3/20 (the Serbs' optimal mix is Airport 7/10, Road
+3/10); the value of the game is 19/2 points to the U.S. The
+pure maximin choices are far worse (air guarantees only 5;
+road risks -50).
+
+SECTION 11.3 (each answer gives the surviving rows and columns
+after reduction by dominance, then the optimal strategies in
+the original game, then the value)
+
+1. (computed) Rows 1, 2 and columns 1, 2 survive. Row [1/2,
+1/2, 0], column [2/3, 1/3], value 1.
+2. (computed) Rows 2, 3 survive. Row [0, 1/2, 1/2], column
+[1/2, 1/2], value 9/2.
+3. (computed) Rows 1, 2 and columns 1, 3 survive. Row [2/3,
+1/3, 0], column [2/3, 0, 1/3], value 0.
+4. (computed) Rows 3, 4 and columns 1, 2 survive. Row [0, 0,
+2/3, 1/3], column [1/3, 2/3, 0, 0], value 5/3.
+5. (computed) Rows 1, 3 and columns 2, 3 survive. Row [3/5, 0,
+2/5, 0], column [0, 4/5, 1/5, 0], value -4/5.
+6. (computed) Rows 1, 2 and columns 1, 3 survive. Row [1/4,
+3/4], column [1/2, 0, 1/2, 0], value 1/2.
+7. (computed) Rows 2, 3 and columns 1, 2 survive. Row [0, 4/15,
+11/15, 0], column [1/15, 14/15, 0, 0], value 4/15.
+8. (computed) Rows 3, 4 and columns 2, 3 survive. Row [0, 0,
+1/2, 1/2], column [0, 1/2, 1/2, 0], value 0.
+
+CHAPTER REVIEW
+
+1. (computed) a. Strictly determined: saddle at row 2, column
+1; value 3. b. Strictly determined: saddle at row 1, column 3;
+value -1. c. Strictly determined: saddle at row 2, column 2;
+value 3. d. Strictly determined: saddle at row 3, column 2;
+value 3.
+2. (computed) a. Payoffs in cents to Player I, under the book's
+own coin-game convention (the winner gains the loser's coin;
+see defect D11-1). Rows and columns in the order Nickel, Dime:
+row Nickel: -5, 10; row Dime: 5, 10. b. Strictly determined:
+Player I always shows a dime, Player II always shows a nickel;
+saddle at row 2, column 1; value 5 cents to Player I.
+3. (computed) a. Rows Sale/No sale (Lacy's), columns Sale/No
+sale (Hordstrom's); entries are Lacy's percentage change: row
+Sale: 5, 30; row No sale: -5, 0. b. Strictly determined: both
+stores hold a sale; saddle at row 1, column 1; value 5 (Lacy's
+gains 5%).
+4. (computed) a. Rows A, B, C; columns Boom, Moderate growth,
+Recession: row A: 14, 12, 6; row B: 8, 11, 9; row C: 11, 11, 10
+(entries are percentage returns). b. Advice (maximin): choose
+Investment C — its worst case, 10%, is the best of the three
+worst cases (A guarantees 6%, B 9%, C 10%).
+5. (computed) a. Rows Stocks/CDs, columns Rates up/Rates down:
+row Stocks: -2, 3; row CDs: 1, -1. b. Advice: mix — invest in
+stocks with probability 2/7 and in CDs with probability 5/7;
+the value of the game is 1/7 (about a 0.14% expected gain).
+6. (computed) a. Row [1/2, 1/2], column [1/2, 1/2], value 0.
+b. Row [5/9, 4/9], column [2/9, 7/9], value 10/9. c. Row
+[5/7, 2/7], column [6/7, 1/7], value 23/7. d. Row [1/2, 1/2],
+column [4/7, 3/7], value 1.
+7. (computed) a. 19/8. b. 14/9.
+8. (computed) The owner's expected loss is $11,000: the loss
+occurs only when the thieves hit the unsecured warehouse —
+0.40 times 0.70 times $20,000 (Warehouse A) plus 0.60 times
+0.30 times $30,000 (Warehouse B) = $5,600 + $5,400.
+9. (computed) Payoffs in cents to Player I, under the book's
+coin-game convention (see defect D11-1). Rows and columns in
+the order Nickel, Dime: row Nickel: -5, 10; row Dime: 5, -10.
+Non-strictly determined. Row [1/2, 1/2], column [2/3, 1/3],
+value 0 — a fair game.
+10. (computed) Rows Pass/Run, columns Defense expects Pass /
+expects Run: row Pass: 4, 20; row Run: 7, -2. Strategy: pass
+with probability 9/25 and run with probability 16/25 (the
+defense's optimal mix is expects-Pass 22/25, expects-Run 3/25);
+expected gain 148/25 yards (5.92 yards per play).
+11. (computed) Rows Eel River/Snake River (Watermans), columns
+Eel River/Snake River (Nelsons): row Eel: 3, 12; row Snake: 15,
+5. Mixed strategy for the Watermans: Eel River with probability
+10/19, Snake River with probability 9/19 (the Nelsons' optimal
+mix is 7/19 and 12/19); expected payoff 165/19 fish (about
+8.68).
+12. UNAVAILABLE (computed nowhere — the statement is truncated
+in the source; see the problem and defect D11-3). Never guessed.
+13. (computed) a. Rows 2, 3 and columns 1, 3 survive. Row
+[0, 1/3, 2/3], column [4/9, 0, 5/9], value 1/3. b. Rows 2, 3
+survive. Row [0, 1/4, 3/4, 0], column [1/2, 1/2, 0, 0], value
+5/2. c. Rows 1, 3 and columns 1, 2 survive. Row [5/6, 0, 1/6,
+0], column [1/6, 5/6, 0, 0], value 19/6. d. Strictly determined
+after reduction (the reduction leaves rows 1, 2 and columns
+1, 3, and the reduced game has its saddle in the original at
+row 1, column 3): both players play pure — row 1, column 3;
+value 1. e. Rows 1, 4 and columns 1, 2 survive. Row [11/14, 0,
+0, 3/14], column [5/7, 2/7, 0, 0], value 6/7. f. Rows 1, 2 and
+columns 2, 3 survive. Row [1/2, 1/2, 0, 0], column [0, 1/2,
+1/2, 0], value 1.
+
+======================================================================
+
+DEFECT REGISTER AND DISCLOSURES — CHAPTER 11
+
+D11-1 (correction to the chapter's first answers record; Review problems 2 and 9). The chapter's answers record first computed
+these two coin games with payoff equal to plus or minus the sum
+of both coins. The book's own worked examples fix a different
+convention: in Example 11.1.1's printed matrix the
+quarter-quarter entry is -25 (the loser loses his own coin),
+not -50 (the pot), and Example 11.2.4's matrix is the same.
+Under the book's convention the matrices are: Review 2 —
+[[-5, 10], [5, 10]], saddle at row 2, column 1, value 5 cents;
+Review 9 — [[-5, 10], [5, -10]], row [1/2, 1/2], column
+[2/3, 1/3], value 0. The answers above use the book's
+convention; the correction and its grounds are recorded in the chapter notes.
+
+D11-2 (Section 11.3 summary, third point). The summary says a
+dominated column's entries are "smaller than the corresponding
+entry of the dominated row"; "dominated column" is meant.
+Carried as printed with the note at the summary.
+
+D11-3 (Review problem 12 truncated). The statement ends
+mid-sentence — "If he studies biology and there is a quiz in
+it, he gains ten points but there" — in both the web source and
+the printed page. The missing payoff (studying biology with no
+quiz) is never stated anywhere in the book, so the game cannot
+be set up and the answer is UNAVAILABLE. Carried exactly as far
+as the source carries it, with the disclosure at the problem.
+Never guessed.
+
+D11-4 (Example 11.2.2 prose slip). The prose computes Robert's
+expected payoff for the first move as "(0.14)(0.10) = 0.014
+cents"; the example's own table gives the consistent figure,
+1.4 cents (the payoff is 10 cents, and 0.14 of it is 1.4 cents).
+Carried with the note at the sentence; the table and the final
+-7.2 cents are unaffected.
+
+WHAT WAS CARRIED AND HOW IT WAS VERIFIED. All prose, all seven
+worked examples step by step (11.1.1, 11.1.2, 11.2.1-11.2.4,
+11.3.1), both summary/method boxes, the one content table
+(Example 11.2.2's expected-payoff table, carried row by row),
+and all 29 exercises with answers separated above, each marked
+"(computed)" except Review problem 12 (UNAVAILABLE, D11-3).
+The chapter's figures are its payoff-matrix images; the two
+§11.1 matrices were read from the printed pages (folios 366,
+367) and the §11.2 coin matrix is given in the text of Examples
+11.2.2 and 11.2.4; none is a function-backed graph, so no graph narration was used. What is NOT carried: the
+landing page's decorative thumbnail (noted at the introduction)
+and the source pages' LibreTexts license footers. Nothing else
+was omitted, and no answer was guessed.

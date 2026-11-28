@@ -1,0 +1,982 @@
+APPLIED FINITE MATHEMATICS (Sekhon and Bloom)
+
+CHAPTER 9 — MORE PROBABILITY
+Accessible spoken-math edition
+
+About this edition: This is a complete spoken-math conversion of
+Chapter 9. Probability notation is carried as the source writes it:
+"P(E)" is the probability of event E, "P(E given F)" is written
+P(E | F), unions and intersections are spoken as "E union F" and
+"E intersect F" where the compact symbols help. Every worked
+example is carried step by step, every content table row by row
+(table cells in reading order), and the complete exercise sets are
+included with all answers separated to the end of the edition. The
+source publishes no answer key for this chapter; every exercise answer was computed independently for this edition and is marked "(computed)". One answer could not be computed:
+Section 9.1 problem 6 is truncated mid-word in both the web source
+and the print PDF, so its answer is carried as UNAVAILABLE with the
+reason, never guessed — disclosed at the problem, in the answers,
+and in the defect register. Print-page markers ("Print page N.",
+the book's printed folio numbers, aligned against the print PDF)
+stand at every print-page boundary in this chapter (folios
+302-326). This chapter's six figures are all schematic tree or
+Venn diagrams with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is disclosed at
+each figure. The chapter landing page carries no thumbnail image
+in the source. Disclosures about anything not carried, and the
+register of source defects, appear in place and at the very end.
+
+======================================================================
+
+Print page 302.
+
+CHAPTER INTRODUCTION
+
+Learning Objectives
+
+In this chapter, you will learn to:
+
+Find the probability of a binomial experiment.
+
+Find probabilities using Bayes' Formula.
+
+Find the expected value or payoff in a game of chance.
+
+Find probabilities using tree diagrams.
+
+9.1: Binomial Probability
+
+9.1.1: Binomial Probability (Exercises)
+
+9.2: Bayes' Formula
+
+9.2.1: Bayes' Formula (Exercises)
+
+9.3: Expected Value
+
+9.3.1: Expected Value (Exercises)
+
+9.4: Probability Using Tree Diagrams
+
+9.4.1: Probability Using Tree Diagrams (Exercises)
+
+9.5: Chapter Review
+
+Print page 303.
+
+SECTION 9.1 — BINOMIAL PROBABILITY
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Recognize when to use the binomial probability distribution
+
+Derive the formula for the binomial probability distribution
+
+Calculate probabilities for a binomial probability experiment
+
+In this section, we consider problems that involve a sequence of trials, where each trial has only two outcomes, a success or a failure. These trials are independent, that is, the outcome of one does not affect the outcome of any other trial. The probability of success, p, and the probability of failure, (1 - p), remains the same throughout the experiment. These problems are called binomial probability problems. Since these problems were researched by Swiss mathematician Jacques Bernoulli around 1700, they are also called Bernoulli trials.
+
+We give the following definition:
+
+Binomial Experiment
+
+A binomial experiment satisfies the following four conditions:
+
+There are only two outcomes, a success or a failure, for each trial.
+
+The same experiment is repeated several times.
+
+The trials are independent; that is, the outcome of a particular trial does not affect the outcome of any other trial.
+
+The probability of success remains the same for every trial.
+
+This probability model that will give us the tools to solve many real-life problems, such as:
+
+If a coin is flipped 10 times, what is the probability that it will fall heads 3 times?
+
+If a basketball player makes 3 out of every 4 free throws, what is the probability that he will make 7 out of 10 free throws in a game?
+
+If a medicine cures 80% of the people who take it, what is the probability that among the ten people who take the medicine, 6 will be cured?
+
+If a microchip manufacturer claims that only 4% of his chips are defective, what is the probability that among the 60 chips chosen, exactly three are defective?
+
+If a telemarketing executive has determined that 15% of the people contacted will purchase the product, what is the probability that among the 12 people who are contacted, 2 will buy the product?
+
+We now consider the following example to develop a formula for finding the probability of k successes in n Bernoulli trials.
+
+------ EXAMPLE 9.1.1 ------
+
+A baseball player has a batting average of.300. If he bats four times in a game, find the probability that he will have
+
+4 hits
+
+3 hits
+
+2 hits
+
+1 hit
+
+no hits.
+
+Solution
+
+Print page 304.
+
+Let S denote that the player gets a hit, and F denote that he does not get a hit.
+
+This is a binomial experiment because it meets all four conditions. First, there are only two outcomes, S or F. Clearly the experiment is repeated four times. Lastly, if we assume that the player's skillfulness to get a hit does not change each time he comes to bat, the trials are independent with a probability of.3 of getting a hit during each trial.
+
+We draw a tree diagram to show all situations.
+
+Figure 9.1. Example 9.1.1. Tree diagram for four times at bat. Each at-bat branches to S, a hit, with probability .3, and F, no hit, with probability .7, so the tree has sixteen end branches. The six branches with exactly two hits are SSFF, SFSF, SFFS, FSSF, FSFS, and FFSS, and the prose below works from exactly those six sequences, each with probability (.3)^2(.7)^2. This figure is a schematic tree diagram; it is described here in place from the branch probabilities and outcome sequences the surrounding prose itself states. No figure narration is made for it.
+
+Let us first find the probability of getting, for example, two hits. We will have to consider the six possibilities, SSFF, SFSF, SFFS, FSSF, FSFS, FFSS, as shown in the above tree diagram. We list the probabilities of each below.
+
+P(SSFF)=(.3)(.3)(.7)(.7)=(.3)^2(.7)^2 ; P(SFSF)=(.3)(.7)(.3)(.7)=(.3)^2(.7)^2 ; P(SFFS)=(.3)(.7)(.7)(.3)=(.3)^2(.7)^2 ; P(FSSF)=(.7)(.3)(.3)(.7)=(.3)^2(.7)^2 ; P(FSFS)=(.7)(.3)(.7)(.3)=(.3)^2(.7)^2 ; P(FFSS)=(.7)(.7)(.3)(.3)=(.3)^2(.7)^2
+
+Since the probability of each of these six outcomes is (.3)^2(.7)^2, the probability of obtaining two successes is 6(.3)^2(.7)^2.
+
+The probability of getting one hit can be obtained in the same way. Since each permutation has one S and three F's, there are four such outcomes: SFFF, FSFF, FFSF, and FFFS.
+
+And since the probability of each of the four outcomes is (.3)(.7)^3, the probability of getting one hit is 4(.3)(.7)^3.
+
+The table below lists the probabilities for all cases, and shows a comparison with the binomial expansion of fourth degree. Again, p denotes the probability of success, and q = (1 - p) the probability of failure.
+
+Outcome
+
+Four Hits
+
+Three Hits
+
+Two Hits
+
+One Hit
+
+No Hits
+
+Probability
+
+(.3)^4
+
+4 (.3)^3(.7)
+
+6 (.3)^2(.7)^2
+
+4 (.3)(.7)^3
+
+(.7)^4
+
+(.3+.7)^4=(.3)^4+4(.3)^3(.7)+6(.3)^2(.7)^2+4(.3)(.7)^3+(.7)^4 ; (p+q)^4=p^4+4 p^3 q+6 p^2 q^2+4 p q^3+q^4
+
+This gives us the following theorem:
+
+Print page 305.
+
+Binomial Probability Theorem
+
+The probability of obtaining k successes in n independent Bernoulli trials is given by
+
+P(n, k ; p)=n C k p^k q^n-k
+
+where p denotes the probability of success and q = (1 - p) the probability of failure.
+
+We use the binomial probability formula to solve the following examples.
+
+------ EXAMPLE 9.1.2 ------
+
+If a coin is flipped 10 times, what is the probability that it will fall heads 3 times?
+
+Solution
+
+Let S denote the probability of obtaining a head, and F the probability of getting a tail.
+
+Clearly, n = 10, k = 3, p = 1/2, and q = 1/2.
+
+Therefore, b(10,3 ; 1 / 2)=10 C 3 (1 / 2)^3(1 / 2)^7=.1172
+
+------ EXAMPLE 9.1.3 ------
+
+If a basketball player makes 3 out of every 4 free throws, what is the probability that he will make 6 out of 10 free throws in a game?
+
+Solution
+
+The probability of making a free throw is 3/4. Therefore, p = 3/4, q = 1/4, n = 10, and k = 6.
+
+Therefore, b(10, 6; 3/4) = 10C6 (3/4)^6(1/4)^4 =.1460
+
+------ EXAMPLE 9.1.4 ------
+
+If a medicine cures 80% of the people who take it, what is the probability that of the eight people who take the medicine, 5 will be cured?
+
+Solution
+
+Here p =.80, q =.20, n = 8, and k = 5.
+
+b(8, 5;.80) = 8C5 (.80)^5(.20)^3 =.1468
+
+------ EXAMPLE 9.1.5 ------
+
+If a microchip manufacturer claims that only 4% of his chips are defective, what is the probability that among the 60 chips chosen, exactly three are defective?
+
+Solution
+
+Print page 306.
+
+If S denotes the probability that the chip is defective, and F the probability that the chip is not defective, then p =.04, q =.96, n = 60, and k = 3.
+
+b(60, 3;.04) = 60 C 3 (.04)^3(.96)^57 =.2138
+
+------ EXAMPLE 9.1.6 ------
+
+A telemarketing executive has determined that 15% of people contacted will purchase the product. 12 people are contacted about this product.
+
+Find the probability that among 12 people contacted, 2 will buy the product.
+
+Find the probability that among 12 people contacted, at most 2 will buy the product?
+
+Solution
+
+a. If S denoted the probability that a person will buy the product, and F the probability that the person will not buy the product, then p =.15, q =.85, n = 12, and k = 2.
+
+b(12, 2;.15) = 12 C 2 (.15)^2(.85)^10 =.2924.
+
+The probability that 2 people buy the product is 0.2924.
+
+b. Again p =.15, q =.85, n = 12. But to find the probability that at most 2 buy the product, we need to find the probabilities for k= 0, k=1, k=2 and add them together.
+
+b(12,0;.15)=12 C 0 (.15)^0(.85)^12=.1422 ; b(12,1;.15)=12 C 1 (.15)^1(.85)^11=.3012
+
+Adding all three probabilities gives:.1422 +0.3012 +.2924 =.7358
+
+The probability that at most 2 people buy the product is 0.7358.
+
+Print page 307.
+
+SECTION 9.1 PROBLEM SET: BINOMIAL PROBABILITY
+
+SECTION 9.1 PROBLEM SET: BINOMIAL PROBABILITY
+
+Do the following problems using the binomial probability formula.
+
+1) A coin is tossed ten times. Find the probability of getting six heads and four tails.
+2) A family has three children. Find the probability of having one boy and two girls.
+3) What is the probability of getting three aces(ones) if a die is rolled five times?
+4) A baseball player has a.250 batting average. What is the probability that he will have three hits in five times at bat?
+5) A basketball player has an 80% chance of sinking a basket on a free throw. What is the probability that he will sink at least three baskets in five free throws?
+6) With a new flu vaccination, 85% of the people in the high risk group can go through the entire winter without contracting the flu. In a group of six people who were vaccinated with this drug, what is the probabi
+7) A transistor manufacturer has known that 5% of the transistors produced are defective. What is the probability that a batch of twenty five transistors will have two defective?
+8) It has been determined that only 80% of the people wear seat belts. If a police officer stops a car with four people, what is the probability that at least one person will not be wearing a seat belt?
+Print page 308.
+
+9) What is the probability that a family of five children will have at least three boys?
+10) What is the probability that a toss of four coins will yield at most two heads?
+11) A telemarketing executive has determined that for a particular product, 20% of the people contacted will purchase the product. If 10 people are contacted, what is the probability that at most 2 will buy the product?
+12) To the problem: "Five cards are dealt from a deck of cards, find the probability that three of them are kings," the following incorrect answer was offered by a student. 5C3 (1/13)^3(12/13)^2 What change would you make in the wording of the problem for the given answer to be correct?
+13) 63% of all registered voters in a large city voted in the last election. 20 registered voters from this city are randomly selected. Find the probability that
+   (part a) exactly half of them voted in the last election
+   (part b) all of them voted
+14) 30% of customers at BigMart pay cash for their purchases. Suppose that 15 customers are randomly selected. Find the probability that
+   (part a) 5 or 6 of them pay cash
+   (part b) at most 1 pays cash
+Print page 309.
+
+15) 12% of all cars on Brighton Expressway exceed the speed limit. If 10 vehicles on this road are randomly selected and their speed is recorded by radar, find the probability that
+   (part a) none of them are exceeding the speed limit
+   (part b) 1 or 2 are exceeding the speed limit
+16) Suppose that 73% of all people taking a professional certification exam pass the exam. If 12 people who take this exam are randomly selected, find the probability that
+   (part a) exactly half of them pass the exam
+   (part b) all of them pass the exam
+   (part c) 8 or 9 of them pass the exam
+Disclosure at problem 6: the problem's text ends mid-word — "what is the probabi" — in both the web source and the print PDF (folio 307). The statement is carried above exactly as printed, cut off where the source cuts off. No target event is printed, so no answer is computed for it; the answers section carries it as UNAVAILABLE. See defect D9-1.
+
+Print page 310.
+
+SECTION 9.2 — BAYES' FORMULA
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Find probabilities using Bayes’ formula
+
+Use a probability tree to find and represent values needed when using Bayes’ formula.
+
+In this section, we will develop and use Bayes' Formula to solve an important type of probability problem. Bayes' formula is a method of calculating the conditional probability P(F | E) from P(E | F). The ideas involved here are not new, and most of these problems can be solved using a tree diagram. However, Bayes' formula does provide us with a tool with which we can solve these problems without a tree diagram.
+
+We begin with an example.
+
+------ EXAMPLE 9.2.1 ------
+
+Suppose you are given two jars. Jar I contains one black and 4 white marbles, and Jar II contains 4 black and 6 white marbles. If a jar is selected at random and a marble is chosen,
+
+What is the probability that the marble chosen is a black marble?
+
+If the chosen marble is black, what is the probability that it came from Jar I?
+
+If the chosen marble is black, what is the probability that it came from Jar II?
+
+Solution
+
+Let J I be the event that Jar I is chosen, J II be the event that Jar II is chosen, B be the event that a black marble is chosen and W the event that a white marble is chosen.
+
+We illustrate using a tree diagram.
+
+Figure 9.2. Example 9.2.1. Tree diagram for the two jars. The first branch chooses Jar I or Jar II, each with probability 1/2. From Jar I (one black and four white marbles) the branches are black with probability 1/5 and white with probability 4/5, giving branch products 1/10 for black and 4/10 for white. From Jar II (four black and six white marbles) the branches are black with probability 4/10 and white with probability 6/10, giving branch products 2/10 for black and 3/10 for white. The solution below reads P(B) = 1/10 + 2/10 = 3/10 off exactly these branches. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+
+The probability that a black marble is chosen is P(B) = 1/10 + 2/10 = 3/10.
+
+To find P(J I | B), we use the definition of conditional probability, and we get P(J I | B)=P(J I intersect B)/P(B)=1 / 10/3 / 10=1/3
+
+Similarly, P(J II | B)=\fracP(J II intersect B)P(B)=2 / 10/3 / 10=2/3
+
+Print page 311.
+
+In parts b and c, the reader should note that the denominator is the sum of all probabilities of all branches of the tree that produce a black marble, while the numerator is the branch that is associated with the particular jar in question.
+
+We will soon discover that this is a statement of Bayes' formula.
+
+Let us first visualize the problem.
+
+We are given a sample space S and two mutually exclusive events J I and J II. That is, the two events, J I and J II, divide the sample space into two parts such that JI union JII=S. Furthermore, we are given an event B that has elements in both J I and J II, as shown in the Venn diagram below.
+
+Figure 9.3. Example 9.2.1, Venn diagram. The sample space S is divided into two parts, Jar I and Jar II. The event B, a black marble, has elements in both parts, so B is drawn overlapping both partitions: B = (B intersect J I) union (B intersect J II). Schematic diagram, described in place from the prose; no figure narration.
+
+From the Venn diagram, we can see that B=(B intersect J I) union (B intersect J II) Therefore:
+
+P(B)=P(B intersect J I)+P(B intersect J I I)
+
+But the product rule in chapter 7 gives us
+
+P(B intersect J I)=P(J I) times P(B | J I) \text and P(B intersect J I I)=P(J I I) times P(B | J I I)
+
+Substituting in (above), we get
+
+P(B)=P(J I) times P(B | J I)+P(J I I) times P(B | J I I)
+
+The conditional probability formula gives us
+
+P(J I | B)=P(J I intersect B)/P(B)
+
+Therefore, P(J I | B)=P(J I) times P(B | J I)/P(B)
+
+or
+
+P(J I | B)=P(J I) times P(B | J I)/P(J I) times P(B | J I)+P(J I I) times P(B | J I I)
+
+The last statement is Bayes' Formula for the case where the sample space is divided into two partitions.
+
+Print page 312.
+
+The following is the generalization of Bayes’ formula for n partitions.
+
+Bayes' Formula for n partitions
+
+Let S be a sample space that is divided into n partitions, A_1, A_2,... A_n. If E is any event in S, then
+
+P(A_i | E)=\fracP(A_i) P(E | A_i)P(A_1) P(E | A_1)+P(A_2) P(E | A_2)+ times s+P(A_n) P(E | A_n)
+
+We begin with the following example.
+
+------ EXAMPLE 9.2.2 ------
+
+A department store buys 50% of its appliances from Manufacturer A, 30% from Manufacturer B, and 20% from Manufacturer C. It is estimated that 6% of Manufacturer A's appliances, 5% of Manufacturer B's appliances, and 4% of Manufacturer C's appliances need repair before the warranty expires. An appliance is chosen at random. If the appliance chosen needed repair before the warranty expired, what is the probability that the appliance was manufactured by Manufacturer A? Manufacturer B? Manufacturer C?
+
+Solution
+
+Let A, B and C be the events that the appliance is manufactured by Manufacturer A, Manufacturer B, and Manufacturer C, respectively. Further, suppose that the event R denotes that the appliance needs repair before the warranty expires.
+
+We need to find P(A | R), P(B | R) and P(C | R).
+
+We will do this problem both by using a tree diagram and by using Bayes' formula.
+
+We draw a tree diagram.
+
+Figure 9.4. Example 9.2.2. Tree diagram for the appliance manufacturers. The first branch is Manufacturer A with probability .50, Manufacturer B with probability .30, and Manufacturer C with probability .20. From each manufacturer a branch leads to "needs repair" with probability .06 from A, .05 from B, and .04 from C, giving the repair branch products .030, .015, and .008 that the solution below uses. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+
+The probability P(A | R), for example, is a fraction whose denominator is the sum of all probabilities of all branches of the tree that result in an appliance that needs repair before the warranty expires, and the numerator is the branch that is associated with Manufacturer A. P(B | R) and P(C | R) are found in the same way.
+
+P(A | R)=.030/(.030)+(.015)+(.008)=.030/.053=.566 ; P(B | R)=.015/.053=.283 \text and P(C | R)=.008/.053=.151
+
+Print page 313.
+
+Alternatively, using Bayes' formula,
+
+P(A | R) &=\fracP(A) P(R | A)P(A) P(R | A)+P(B) P(R | B)+P(C) P(R | C) ; &=.030/(.030)+(.015)+(.008)=.030/.053=.566
+
+P(B | R) and P(C | R) can be determined in the same manner.
+
+------ EXAMPLE 9.2.3 ------
+
+There are five Jacy's department stores in San Jose. The distribution of number of employees by gender is given in the table below.
+
+Store Number
+
+Number of Employees
+
+Percent of Women Employees
+
+1
+
+300
+
+.40
+
+2
+
+150
+
+.65
+
+3
+
+200
+
+.60
+
+4
+
+250
+
+.50
+
+5
+
+100
+
+.70
+
+Total = 1000
+
+If an employee chosen at random is a woman, what is the probability that the employee works at store III?
+
+Solution
+
+Let k = 1, 2,..., 5 be the event that the employee worked at store k, and W be the event that the employee is a woman. Since there are a total of 1000 employees at the five stores,
+
+P(1)=.30 P(2)=.15 P(3)=.20 P(4)=.25 P(5)=.10
+
+Using Bayes' formula,
+
+P(3 | W)&=\fracP(3) P(W | 3)P(1) P(W | 1)+P(2) P(W | 2)+P(3) P(W | 3)+P(4) P(W | 4)+P(5) P(W | 5) ; &=(.20)(.60)/(.30)(.40)+(.15)(.65)+(.20)(.60)+(.25)(.50)+(.10)(.70) ; &=.2254
+
+Print page 314.
+
+SECTION 9.2 PROBLEM SET: BAYES' FORMULA
+
+SECTION 9.2 PROBLEM SET: BAYES' FORMULA
+
+1) Jar I contains five red and three white marbles, and Jar II contains four red and two white marbles. A jar is picked at random and a marble is drawn. Draw a tree diagram below, and find the following probabilities.
+   (part a) P(marble is red)
+   (part b) P(It came from Jar II | marble is white)
+   (part c) P(Red | Jar I)
+2) In Mr. Symons' class, if a student does homework most days, the chance of passing the course is 90%. On the other hand, if a student does not do homework most days, the chance of passing the course is only 20%. H = event that the student did homework C = event that the student passed the course Mr. Symons claims that 80% of his students do homework on a regular basis. If a student is chosen at random from Mr. Symons' class, find the following probabilities.
+   (part a) P(C)
+   (part b) P(H|C)
+   (part c) P(C|H)
+3) A city has 60% Democrats, and 40% Republicans. In the last mayoral election, 60% of the Democrats voted for their Democratic candidate while 95% of the Republicans voted for their candidate. Which party's mayor runs city hall?
+4) In a certain population of 48% men and 52% women, 56% of the men and 8% of the women are color-blind.
+   (part a) What percent of the people are color-blind?
+   (part b) If a person is found to be color-blind, what is the probability that the person is a male?
+5) A test for a certain disease gives a positive result 95% of the time if the person actually carries the disease. However, the test also gives a positive result 3% of the time when the individual is not carrying the disease. It is known that 10% of the population carries the disease. If a person tests positive, what is the probability that he or she has the disease?
+6) A person has two coins: a fair coin and a two-headed coin. A coin is selected at random, and tossed. If the coin shows a head, what is the probability that the coin is fair?
+7) A computer company buys its chips from three different manufacturers. Manufacturer I provides 60% of the chips and is known to produce 5% defective; Manufacturer II supplies 30% of the chips and makes 4% defective; while the rest are supplied by Manufacturer III with 3% defective chips. If a chip is chosen at random, find the following probabilities:
+   (part a) P(the chip is defective)
+   (part b) P(chip is from Manufacturer II | defective)
+   (part c) P(defective |chip is from manufacturer III)
+8) Lincoln Union High School District is made up of three high schools: Monterey, Fremont, and Kennedy, with an enrollment of 500, 300, and 200, respectively. On a given day, the percentage of students absent at Monterey High School is 6%, at Fremont 4%, and at Kennedy 5%. If a student is chosen at random, find the probabilities below: Hint: Convert the enrollments into percentages.
+   (part a) P(the student is absent)
+   (part b) P(student is from Kennedy | student is absent)
+   (part c) P(student is absent | student is from Fremont)
+Print page 315.
+
+9. At a retail store, 20% of customers use the store’s online app to assist them when shopping in the store ; 80% of store shoppers don’t use the app.
+
+Of those customers that use the online app while in the store, 50% are very satisfied with their purchases, 40% are moderately satisfied, and 10% are dissatisfied.
+
+Of those customers that do not use the online app while in the store, 30% are very satisfied with their purchases, 50% are moderately satisfied and 20% are dissatisfied.
+
+Indicate the events by the following:
+
+A = shopper uses the app in the store N = shopper does not use the app in the store V = very satisfied with purchase M = moderately satisfied D = dissatisfied
+
+a. Find P(A and D), the probability that a store customer uses the app and is dissatisfied
+
+b. Find P(A|D), the probability that a store customer uses the app if the customer is dissatisfied.
+
+10. A medical clinic uses a pregnancy test to confirm pregnancy in patients who suspect they are pregnant. Historically data has shown that overall, 70% of the women at this clinic who are given the pregnancy test are pregnant, but 30% are not.
+
+The test's manufacturer indicates that if a woman is pregnant, the test will be positive 92% of the time.
+
+But if a woman is not pregnant, the test will be positive only 2% of the time and will be negative 98% of the time.
+
+a. Find the probability that a woman at this clinic is pregnant and tests positive.
+
+b. Find the probability that a woman at this clinic is actually pregnant given that she tests positive.
+
+Disclosure: problems 9 and 10 stand in paragraphs after the problem list in the source (not as list items); they are carried here in their numbered sequence, 9 and 10, exactly as printed. Print cross-check: folio 315 opens at problem 9. See defect D9-2.
+
+Print page 316.
+
+SECTION 9.3 — EXPECTED VALUE
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Find the expected value of a discrete probability distribution
+
+Interpret expected value as a long-run average
+
+An expected gain or loss in a game of chance is called Expected Value. The concept of expected value is closely related to a weighted average. Consider the following situations.
+
+1. Suppose you and your friend play a game that consists of rolling a die. Your friend offers you the following deal: If the die shows any number from 1 to 5, he will pay you the face value of the die in dollars, that is, if the die shows a 4, he will pay you $4. But if the die shows a 6, you will have to pay him $18.
+
+Before you play the game you decide to find the expected value. You analyze as follows.
+
+Since a die will show a number from 1 to 6, with an equal probability of 1/6, your chance of winning $1 is 1/6, winning $2 is 1/6, and so on up to the face value of 5. But if the die shows a 6, you will lose $18. You write the expected value.
+
+E=\$ 1(1 / 6)+\$2(1 / 6)+\$ 3(1 / 6)+\$ 4(1 / 6)+\$ 5(1 / 6)-\$ 18(1 / 6)=-\$.50
+
+This means that every time you play this game, you can expect to lose 50 cents. In other words, if you play this game 100 times, theoretically you will lose $50. Obviously, it is not to your interest to play.
+
+2. Suppose of the ten quizzes you took in a course, on eight quizzes you scored 80, and on two you scored 90. You wish to find the average of the ten quizzes. The average is
+
+A=(80)(8)+(90)(2)/10=(80) 8/10+(90) 2/10=82
+
+It should be observed that it would be incorrect to take the average of 80 and 90 because you scored 80 on eight quizzes, and 90 on only two of them. Therefore, you take a "weighted average" of 80 and 90. That is, the average of 8 parts of 80 and 2 parts of 90, which is 82.
+
+In the first situation, to find the expected value, we multiplied each payoff by the probability of its occurrence, and then added up the amounts calculated for all possible cases. In the second example, if we consider our test score a payoff, we did the same. This leads us to the following definition.
+
+Expected Value
+
+If an experiment has the following probability distribution,
+
+x_1
+
+x_2
+
+x_3
+
+...
+
+x_n
+
+p(x_1)
+
+p(x_2)
+
+p(x_3)
+
+...
+
+p(x_n)
+
+then the expected value of the experiment is
+
+\text Expected Value =x_1 p(x_1)+x_2 p(x_2)+x_3 p(x_3)+\dots+x_n p(x_n)
+
+------ EXAMPLE 9.3.1 ------
+
+Print page 317.
+
+In a town, 10% of the families have three children, 60% of the families have two children, 20% of the families have one child, and 10% of the families have no children. What is the expected number of children to a family?
+
+Solution
+
+We list the information in the following table.
+
+3
+
+2
+
+1
+
+0
+
+0.10
+
+0.60
+
+0.20
+
+0.10
+
+Expected Value = x_1p(x_1) + x_2p(x_2) + x_3p(x_3) + x_4p(x_4)
+
+E = 3(.10) + 2(.60) + 1(.20) + 0(.10) = 1.7
+
+So on average, there are 1.7 children to a family.
+
+------ EXAMPLE 9.3.2 ------
+
+To sell an average house, a real estate broker spends $1200 for advertisement expenses. If the house sells in three months, the broker makes $8,000. Otherwise, the broker loses the listing. If there is a 40% chance that the house will sell in three months, what is the expected payoff for the real estate broker?
+
+Solution
+
+The broker makes $8,000 with a probability of.40, but he loses $1200 whether the house sells or not.
+
+E = (\$8000)(.40) - (\$1200) = \$2,000.
+
+Alternatively, the broker makes $(8000 - 1200) with a probability of.40, but loses $1200 with a probability of.60. Therefore,
+
+E = (\$6800)(.40) - (\$1200)(.60) = \$2,000.
+
+------ EXAMPLE 9.3.3 ------
+
+In a town, the attendance at a football game depends on the weather. On a sunny day the attendance is 60,000, on a cold day the attendance is 40,000, and on a stormy day the attendance is 30,000. If for the next football season, the weatherman has predicted that 30% of the days will be sunny, 50% of the days will be cold, and 20% days will be stormy, what is the expected attendance for a single game?
+
+Solution
+
+Using the expected value formula, we get
+
+E = (60,000)(.30) + (40,000)(.50) + (30,000)(.20) = 44,000.
+
+------ EXAMPLE 9.3.4 ------
+
+A lottery consists of choosing 6 numbers from a total of 51 numbers. The person who matches all six numbers wins $2 million. If the lottery ticket costs $1, what is the expected payoff?
+
+Solution
+
+Print page 318.
+
+Since there are 51C6 = 18,009,460 combinations of six numbers from a total of 51 numbers, the chance of choosing the winning number is 1 out of 18,009,460.
+
+So the expected payoff is: E=(\$ 2 \text million ) (1/18009460)-\$ 1=-\$ 0.89
+
+This means that every time a person spends $1 to buy a ticket, he or she can expect to lose 89 cents.
+
+Print page 319.
+
+SECTION 9.3 PROBLEM SET: EXPECTED VALUE
+
+SECTION 9.3 PROBLEM SET: EXPECTED VALUE
+
+Do the following problems using the expected value concepts learned in this section,
+
+1) You are about to make an investment which gives you a 30% chance of making $60,000 and 70% chance of losing $ 30,000. Should you invest? Explain.
+2) In a town, 40% of the men and 30% of the women are overweight. If the town has 46% men and 54% women, what percent of the people are overweight?
+3) A game involves rolling a Korean die (4 faces). If a one, two, or three shows, the player receives the face value of the die in dollars, but if a four shows, the player is obligated to pay $4. What is the expected value of the game?
+4) A game involves rolling a single die. One receives the face value of the die in dollars. How much should one be willing to pay to roll the die to make the game fair?
+5) In a European country, 20% of the families have three children, 40% have two children, 30% have one child, and 10% have no children. On average, how many children are there to a family?
+6) A game involves drawing a single card from a standard deck. One receives 60 cents for an ace, 30 cents for a king, and 5 cents for a red card that is neither an ace nor a king. If the cost of each draw is 10 cents, should one play? Explain.
+7) Hillview Church plans to raise money by raffling a television worth $500. A total of 3000 tickets are sold at $1 each. Find the expected value of the winnings for a person who buys a ticket in the raffle.
+8) During her four years at college, Niki received A's in 30% of her courses, B's in 60% of her courses, and C's in the remaining 10%. If A = 4, B = 3, and C = 2, find her grade point average.
+9) Attendance at a Stanford football game depends upon which team Stanford is playing against. If the game is against U. C. Berkeley,attendance will be 70,000; if it is against another California team, it will be 40,000; and if it is against an out of state team, it will be 30,000. If the probability of playing against U. C. Berkeley is 10%, against a California team 50% and against an out of state team 40%, how many fans are expected to attend a game?
+10) A Texas oil drilling company has determined that it costs $25,000 to sink a test well. If oil is hit, the revenue for the company will be $500,000. If natural gas is found, the revenue will be $150,000. If the probability of hitting oil is 3% and of hitting gas is 6%, find the expected value of sinking a test well.
+11) A $1 lottery ticket offers a grand prize of $10,000; 10 runner-up prizes each pay $1000; 100 third-place prizes each pay $100; and 1,000 fourth-place prizes each pay $10. Find the expected value of entering this contest if 1 million tickets are sold.
+12) Assume that for the next heavyweight fight the odds of current champion winning are 15 to 2. A gambler bets $10 that the current champion will lose. If current champion loses, how much can the gambler hope to receive?
+Print page 320.
+
+13) In a housing development, 35% of households have no school age children, 20% of households have 1 school age child, 25% of households have 2 school age children, 15% have 3, and 5% have 4 school age children.
+   (part a) Find the average number of children per household
+   (part b) If there are 300 homes in this housing development, what is the total number of children expected to attend school?
+14) At a large community college, 30% of students take one course, 15% take two courses, 25% take three courses and 20% take four courses. The rest of the students take five courses.
+   (part a) What percent of students take 5 courses?
+   (part b) Find the average number of courses that students take.
+Print page 321.
+
+SECTION 9.4 — PROBABILITY USING TREE DIAGRAMS
+
+Learning Objectives
+
+In this section, you will learn to:
+
+Use probability trees to organize information in probability problems
+
+Use probability trees to calculate probabilities
+
+As we have already seen, tree diagrams play an important role in solving probability problems. A tree diagram helps us not only visualize, but also list all possible outcomes in a systematic fashion. Furthermore, when we list various outcomes of an experiment and their corresponding probabilities on a tree diagram, we gain a better understanding of when probabilities are multiplied and when they are added.
+
+The meanings of the words and and or become clear when we learn to multiply probabilities horizontally across branches, and add probabilities vertically down the tree.
+
+Although tree diagrams are not practical in situations where the possible outcomes become large, they are a significant tool in breaking the problem down in a schematic way. We consider some examples that may seem difficult at first, but with the help of a tree diagram, they can easily be solved.
+
+------ EXAMPLE 9.4.1 ------
+
+A person has four keys and only one key fits to the lock of a door. What is the probability that the locked door can be unlocked in at most three tries?
+
+Solution
+
+Let U be the event that the door has been unlocked and L be the event that the door has not been unlocked. We illustrate with a tree diagram.
+
+Figure 9.5. Example 9.4.1. Tree diagram for the four keys. The first try unlocks with probability 1/4, or fails with probability 3/4. After one failure, the second try unlocks with probability 1/3, or fails with probability 2/3. After two failures, the third try unlocks with probability 1/2, or fails with probability 1/2. The solution below reads the three unlocking branch products 1/4, (3/4)(1/3) = 1/4, and (3/4)(2/3)(1/2) = 1/4 off this tree. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+
+The probability of unlocking the door in the first try = 1/4
+
+Print page 322.
+
+The probability of unlocking the door in the second try = (3/4)(1/3) = 1/4
+
+The probability of unlocking the door in the third try = (3/4)(2/3)(1/2) = 1/4
+
+Therefore, the probability of unlocking the door in at most three tries = 1/4 + 1/4 + 1/4 = 3/4.
+
+------ EXAMPLE 9.4.2 ------
+
+A jar contains 3 black and 2 white marbles. We continue to draw marbles one at a time until two black marbles are drawn. If a white marble is drawn, the outcome is recorded and the marble is put back in the jar before drawing the next marble. What is the probability that we will get exactly two black marbles in at most three tries?
+
+Solution
+
+We illustrate using a tree diagram.
+
+Figure 9.6. Example 9.4.2. Tree diagram for drawing marbles (three black, two white; a white marble is recorded and put back, drawing continues until two black marbles are drawn). The branches that end with exactly two black marbles in at most three tries carry the probabilities listed beside them in the figure: two black marbles in the first two tries, 3/10; first black, second white, third black, 3/20; first white, second black, third black, 3/25. The solution below adds exactly these three values. Schematic tree diagram, described in place from the values the prose and figure state; no figure narration.
+
+The probability that we will get two black marbles in the first two tries is listed adjacent to the lowest branch, and it = 3/10.
+
+The probability of getting first black, second white, and third black = 3/20.
+
+Similarly, the probability of getting first white, second black, and third black = 3/25.
+
+Therefore, the probability of getting exactly two black marbles in at most three tries = 3/10 + 3/20 + 3/25 = 57/100.
+
+------ EXAMPLE 9.4.3 ------
+
+A circuit consists of three resistors: resistor R_1, resistor R_2, and resistor R_3, joined in a series. If one of the resistors fails, the circuit stops working. The probabilities that resistors R_1, R_2, or R_3 will fail are.07,.10, and.08, respectively. Find the probability that at least one of the resistors will fail?
+
+Solution
+
+The probability that at least one of the resistors fails = 1 - none of the resistors fails.
+
+It is quite easy to find the probability of the event that none of the resistors fails. We don't even need to draw a tree because we can visualize the only branch of the tree that assures this outcome.
+
+Print page 323.
+
+The probabilities that R_1, R_2, R_3 will not fail are .93, .90, and .92 respectively. Therefore, the probability that none of the resistors fails = (.93)(.90)(.92) =.77.
+
+Thus, the probability that at least one of them will fail = 1 -.77 =.23.
+
+Print page 324.
+
+SECTION 9.4 PROBLEM SET: PROBABILITY USING TREE DIAGRAMS
+
+SECTION 9.4 PROBLEM SET: PROBABILITY USING TREE DIAGRAM
+
+Use a tree diagram to solve the following problems.
+
+1) Suppose you have five keys and only one key fits to the lock of a door. What is the probability that you can open the door in at most three tries?
+2) A coin is tossed until a head appears. What is the probability that a head will appear in at most three tries?
+3) A basketball player has an 80% chance of making a basket on a free throw. If he makes the basket on the first throw, he has a 90% chance of making it on the second. However, if he misses on the first try, there is only a 70% chance he will make it on the second. If he gets two free throws, what is the probability that he will make at least one of them?
+4) You are to play three games. In the first game, you draw a card, and you win if the card is a heart. In the second game, you toss two coins, and you win if one head and one tail are shown. In the third game, two dice are rolled and you win if the sum of the dice is 7 or 11. What is the probability that you win all three games? What is the probability that you win exactly two games?
+5) John's car is in the garage, and he has to take a bus to get to school. He needs to make all three connections on time to get to his class. If the chance of making the first connection on time is 80%, the second 80%, and the third 70%, what is the chance that John will make it to his class on time?
+6) For a real estate exam the probability of a person passing the test on the first try is.70. The probability that a person who fails on the first try will pass on each of the successive attempts is.80. What is the probability that a person passes the test in at most three attempts?
+7) On a Christmas tree with lights, if one bulb goes out, the entire string goes out. If there are twelve bulbs on a string, and the probability of any one going out is.04, what is the probability that the string will not go out?
+8) The Long Life Light Bulbs claims that the probability that a light bulb will go out when first used is 15%, but if it does not go out on the first use the probability that it will last the first year is 95%, and if it lasts the first year, there is a 90% probability that it will last two years. Find the probability that a new bulb will last 2 years.
+9) A die is rolled until an ace (1) shows. What is the probability that an ace will show on the fourth try?
+10) If there are four people in a room, what is the probability that no two have the same birthday?
+11) Dan forgets to set his alarm 60% of the time. If he hears the alarm, he turns it off and goes back to sleep 20% of the time, and even if he does wake up on time, he is late getting ready 30% of the time. What is the probability that Dan will be late to school?
+12) It has been estimated that 20% of the athletes take some type of drugs. A drug test is 90% accurate, that is, the probability of a falsenegative is 10%. Furthermore, for this test the probability of a false-positive is 20%. If an athlete tests positive, what is the probability that he is a drug user?
+Print page 325.
+
+SECTION 9.5 — CHAPTER REVIEW
+
+SECTION 9.5 PROBLEM SET: CHAPTER REVIEW
+
+1) A coin is tossed five times. Find the following
+   (part a) P(2 heads and 3 tails)
+   (part b) P(at least 4 tails)
+2) A dandruff shampoo helps 80% of the people who use it. If 10 people apply this shampoo to their hair, what is the probability that 6 will be dandruff free?
+3) A baseball player has a.250 batting average. What is the probability that he will have 2 hits in 4 times at bat?
+4) Suppose that 60% of the voters in California intend to vote Democratic in the next election. If we choose five people at random, what is the probability that at least four will vote Democratic?
+5) A basketball player has a.70 chance of sinking a basket on a free throw. What is the probability that he will sink at least 4 baskets in six shots?
+6) During an archery competition, Stan has a 0.8 chance of hitting a target. If he shoots three times, what is the probability that he will hit the target all three times?
+7) A company finds that one out of four new applicants overstate their work experience. If ten people apply for a job at this company, what is the probability that at most two will overstate their work experience?
+8) A missile has a 70% chance of hitting a target. How many missiles should be fired to make sure that the target is destroyed with a probability of.99 or more?
+9) Jar I contains 4 red and 5 white marbles, and Jar II contains 2 red and 4 white marbles. A jar is picked at random and a marble is drawn. Draw a tree diagram and find,
+   (part a) P(Marble is red)
+   (part b) P(It is white given that it came from Jar II)
+   (part c) P(It came from Jar II knowing that the marble drawn is white)
+10) Suppose a test is given to determine if a person is infected with HIV. If a person is infected with HIV, the test will detect it in 90% of the cases; and if the person is not infected with HIV, the test will show a positive result 3% of the time. If we assume that 2% of the population is actually infected with HIV, what is the probability that a person obtaining a positive result is actually infected with HIV?
+11) A car dealer’s inventory consists of 70% cars and 30% trucks. 20% of the cars and 10% of the trucks are used vehicles. If a vehicle chosen at random is used, find the probability that it is a car.
+12) Two machines make all the products in a factory, with the first machine making 30% of the products and the second 70%. The first machine makes defective products 3% of the time and the second machine 5% of the time.
+   (part a) Overall what percent of the products made are defective?
+   (part b) If a defective product is found, what is the probability that it was made on the second machine?
+   (part c) If it was made on the second machine, what is the probability that it is defective?
+13) An instructor in a finite math course estimates that a student who does his homework has a 90% of chance of passing the course, while a student who does not do the homework has only a 20% chance of passing the course. It has been determined that 60% of the students in a large class do their homework.
+   (part a) What percent of all the students will pass?
+   (part b) If a student passes, what is the probability that he did the homework?
+14) Cars are produced at three factories. Factory I produces 10% of the cars and it is known that 2% are defective. Factory II produces 20% of the cars and 3% are defective. Factory III produces 70% of the cars and 4% of those are defective. A car is chosen at random. Find the following probabilities:
+   (part a) P(The car is defective)
+   (part b) P(The car came from Factory III | the car is defective)
+15) A stock has a 50% chance of a 10% gain, a 30% chance of no gain, and otherwise it will lose 8%. Find the expected return.
+16) A game involves rolling a pair of dice. One receives the sum of the face value of both dice in dollars. How much should one be willing to pay to roll the dice to make the game fair?
+17) A roulette wheel consists of numbers 1 through 36, 0, and 00. If the wheel shows an odd number you win a dollar, otherwise you lose a dollar. If you play the game ten times, what is your expectation?
+18) A student takes a 100-question multiple-choice exam in which there are four choices to each question. If the student is just guessing the answers, what score can he expect?
+19) Mr. Shaw invests 50% of his money in stocks, 30% in mutual funds, and the remaining 20% in bonds. If the annual yield from stocks is 10%, from mutual funds 12%, and from bonds 7%, what percent return can Mr. Shaw expect on his money?
+Print page 326.
+
+20) An insurance company is planning to insure a group of surgeons against medical malpractice. Its research shows that two surgeons in every fifteen are involved in a medical malpractice suit each year where the average award to the victim is $450,000. How much minimum annual premium should the insurance company charge each doctor?
+21) In an evening finite math class of 30 students, it was discovered that 5 students were of age 20, 8 students were about 25 years old, 10 students were close to 30, 4 students were 35, 2 students were 40 and one student 55. What is the average age of a student in this class?
+22) Jar I contains 4 marbles of which one is red, and Jar II contains 6 marbles of which 3 are red. Katy selects a jar and then chooses a marble. If the marble is red, she gets paid 3 dollars, otherwise she loses a dollar. If she plays this game ten times, what is her expected payoff?
+23) Jar I contains 1 red and 3 white, and Jar II contains 2 red and 3 white marbles. A marble is drawn from Jar I and put in Jar II. Now if one marble is drawn from Jar II, what is the probability that it is a red marble?
+24) Let us suppose there are three traffic lights between your house and the school. The chance of finding the first light green is 60%, the second 50%, and the third 30%. What is the probability that on your way to school, you will find at least two lights green?
+25) Sonya has just earned her law degree and is planning to take the bar exam. If her chance of passing the bar exam is 65% on each try, what is the probability that she will pass the exam in at least three tries?
+26) Every time a particular baseball player is at bat, his probability of getting a hit is.3, his probability of walking is.1, and his probability of being struck out is.4. If he is at bat three times, what is the probability that he will get two hits and one walk?
+27) Jar I contains 4 marbles of which none are red, and Jar II contains 6 marbles of which 4 are red. Juan first chooses a jar and then from it he chooses a marble. After the chosen marble is replaced, Mary repeats the same experiment. What is the probability that at least one of them chooses a red marble?
+28) Andre and Pete are two tennis players with equal ability. Andre makes the following offer to Pete: We will not play more than four games, and anytime I win more games than you, I am declared a winner and we stop. Draw a tree diagram and determine Andre's probability of winning.
+
+======================================================================
+
+ANSWERS TO CHAPTER 9 EXERCISES (separated from the statements)
+
+Every answer below was computed independently for this edition and is marked "(computed)". Section 9.1 problem 6 is UNAVAILABLE — see its line.
+
+== Section 9.1 Binomial Probability (16) ==
+1. C(10,6)/2^10 = 105/512 = 0.2051 (computed)
+2. C(3,1)/2^3 = 3/8 = 0.3750 (computed)
+3. C(5,3)(1/6)^3(5/6)^2 = 125/3888 = 0.032150 (computed)
+4. C(5,3)(1/4)^3(3/4)^2 = 45/512 = 0.0879 (computed)
+5. P(X>=3), n=5, p=4/5 = 2944/3125 = 0.942080 (computed)
+6. UNAVAILABLE — the problem's question is cut off mid-word in the source
+   ('...what is the probabi'), in both the web source and the print PDF (computed)
+   (folio 307). No target event is printed; not guessed. (computed)
+7. C(25,2)(1/20)^2(19/20)^23 = 0.2305 (computed)
+8. 1-(4/5)^4 = 369/625 = 0.5904 (computed)
+9. P(X>=3), n=5, p=1/2 = 1/2 = 0.5000 (computed)
+10. P(X<=2), n=4, p=1/2 = 11/16 = 0.6875 (computed)
+11. P(X<=2), n=10, p=1/5 = 0.6778 (computed)
+12. The offered answer treats the five draws as independent (p=1/13 each (computed)
+    trial). Change the wording so the draws ARE independent: e.g. 'A card (computed)
+    is drawn from a deck, replaced, and the deck reshuffled; this is done (computed)
+    five times. Find the probability that three of the draws are kings.' (computed)
+13a. C(20,10)(63/100)^10(37/100)^10 = 0.0875 (computed)
+13b. (63/100)^20 = 0.000097 (computed)
+14a. P(X=5)+P(X=6), n=15, p=3/10 = 0.3534 (computed)
+14b. P(X<=1), n=15, p=3/10 = 0.0353 (computed)
+15a. (22/25)^10 = 0.2785 (computed)
+15b. P(X=1)+P(X=2), n=10, p=3/25 = 0.6128 (computed)
+16a. C(12,6)(73/100)^6(27/100)^6 = 0.0542 (computed)
+16b. (73/100)^12 = 0.0229 (computed)
+16c. P(X=8)+P(X=9), n=12, p=73/100 = 0.4671 (computed)
+== Section 9.2 Bayes' Formula (10) ==
+1a. P(red) = 1/2*5/8+1/2*4/6 = 31/48 = 0.6458 (computed)
+1b. P(Jar II|white) = (1/2*2/6)/(17/48) = 8/17 = 0.4706 (computed)
+1c. P(Red|Jar I) = 5/8 = 0.6250 (computed)
+2a. P(C) = 19/25 = 0.7600 (computed)
+2b. P(H|C) = (0.72)/(19/25) = 18/19 = 0.9474 (computed)
+2c. P(C|H) = 9/10 = 0.9000 (computed)
+3. Dem candidate 19/50 = 0.38 vs Rep candidate 31/50 = 0.62 -> the Republican mayor runs city hall (computed)
+4a. P(color-blind) = 194/625 = 0.3104 (31.04%) (computed)
+4b. P(male|CB) = 84/97 = 0.8660 (computed)
+5. P(D|+) = 95/122 = 0.7787 (computed)
+6. P(fair|head) = 1/3 = 0.3333 (computed)
+7a. P(defective) = 9/200 = 0.0450 (computed)
+7b. P(II|def) = 4/15 = 0.2667 (computed)
+7c. P(def|III) = 3/100 = 0.0300 (computed)
+8a. P(absent) = 13/250 = 0.0520 (computed)
+8b. P(Kennedy|absent) = 5/26 = 0.1923 (computed)
+8c. P(absent|Fremont) = 4/100 = 0.0400 (computed)
+9a. P(A and D) = 1/50 = 0.0200 (computed)
+9b. P(A|D) = 1/9 = 0.1111 (computed)
+10a. P(pregnant and +) = 161/250 = 0.6440 (computed)
+10b. P(pregnant|+) = 322/325 = 0.9908 (computed)
+== Section 9.3 Expected Value (14) ==
+1. EV = 0.3*60000 - 0.7*30000 = $-3000 -> do not invest (computed)
+2. 173/500 = 34.6% overweight (computed)
+3. (1+2+3-4)/4 = $1/2 = $0.50 (computed)
+4. (1+2+3+4+5+6)/6 = $3.50 fair price (computed)
+5. 0.2*3+0.4*2+0.3*1+0.1*0 = 17/10 children (computed)
+6. E[gain] = 470/52 = 9.04 cents < 10-cent cost (net -0.96 cents) -> do not play (computed)
+7. 500/3000 - 1 = -5/6 = $-0.8333 (about -$0.83) (computed)
+8. GPA = 16/5 = 3.2 (computed)
+9. 39000 fans (computed)
+10. 0.03*500000 + 0.06*150000 - 25000 = $-1000 (expected loss) (computed)
+11. 40000/1000000 - 1 = $-0.96 (computed)
+12. Fair odds 15-to-2 against the champion losing: a $10 bet on the loser (computed)
+    returns $75 profit ($85 with the stake) if the champion loses. (Disclosed (computed)
+    reading of 'hope to receive'.) (computed)
+13a. 27/20 children per household (computed)
+13b. 300 * 27/20 = 405 children (computed)
+14a. 100-(30+15+25+20) = 10% take five courses (computed)
+14b. 53/20 courses (computed)
+== Section 9.4 Probability Using Tree Diagrams (12) ==
+1. 1/5 + (4/5)(1/4) + (4/5)(3/4)(1/3) = 3/5 = 0.6000 (computed)
+2. 1/2+1/4+1/8 = 7/8 = 0.8750 (computed)
+3. 1 - (1/5)(3/10) = 47/50 = 0.9400 (computed)
+4. win all three = 1/36 = 0.0278; exactly two = 5/24 = 0.2083 (computed)
+5. (4/5)(4/5)(7/10) = 56/125 = 0.4480 (computed)
+6. 7/10 + (3/10)(4/5) + (3/10)(1/5)(4/5) = 247/250 = 0.9880 (computed)
+7. (24/25)^12 = 0.6127 (computed)
+8. (17/20)(19/20)(9/10) = 2907/4000 = 0.726750 (computed)
+9. (5/6)^3(1/6) = 125/1296 = 0.0965 (computed)
+10. (364*363*362)/365^3 = 0.9836 (computed)
+11. 3/5 + (2/5)((1/5) + (4/5)(3/10)) = 97/125 = 0.7760 (computed)
+12. P(user|+) = (0.18)/(0.18+0.16) = 9/17 = 0.5294 (computed)
+== Section 9.5 Chapter Review (28) ==
+1a. C(5,2)/2^5 = 5/16 = 0.3125 (computed)
+1b. P(>=4 tails) = 3/16 = 0.1875 (computed)
+2. C(10,6)(4/5)^6(1/5)^4 = 0.088080 (computed)
+3. C(4,2)(1/4)^2(3/4)^2 = 27/128 = 0.2109 (computed)
+4. P(X>=4), n=5, p=3/5 = 0.336960 (computed)
+5. P(X>=4), n=6, p=7/10 = 0.744310 (computed)
+6. (4/5)^3 = 64/125 = 0.5120 (computed)
+7. P(X<=2), n=10, p=1/4 = 0.525593 (computed)
+8. smallest n with (3/10)^n <= 1/100: n = 4 missiles ((3/10)^3=0.0270 > 0.01; (3/10)^4=0.0081 <= 0.01) (computed)
+9a. P(red) = 7/18 = 0.3889 (computed)
+9b. P(white|Jar II) = 4/6 = 2/3 = 0.6667 (computed)
+9c. P(Jar II|white) = 6/11 = 0.5455 (computed)
+10. P(infected|+) = 30/79 = 0.3797 (computed)
+11. P(car|used) = 14/17 = 0.8235 (computed)
+12a. 11/250 = 4.4% defective (computed)
+12b. P(machine 2|def) = 35/44 = 0.7955 (computed)
+12c. P(def|machine 2) = 5/100 = 0.0500 (computed)
+13a. 31/50 = 62% pass (computed)
+13b. P(homework|pass) = 27/31 = 0.8710 (computed)
+14a. P(defective) = 9/250 = 0.0360 (computed)
+14b. P(Factory III|def) = 7/9 = 0.7778 (computed)
+15. 0.5*10 + 0.3*0 - 0.2*8 = 17/5% = 3.4% (computed)
+16. E[sum of two dice] = $7 fair price (computed)
+17. per play (18-20)/38 = -1/19; ten plays = -10/19 = $-0.5263 (computed)
+18. 100 * 1/4 = 25 questions (computed)
+19. 0.5*10 + 0.3*12 + 0.2*7 = 10% (computed)
+20. (2/15)*450000 = $60000 (computed)
+21. 875/30 = 29.17 years (computed)
+22. P(red) = 3/8; EV/game = $1/2; ten games = $5 (computed)
+23. (1/4)(1/2) + (3/4)(1/3) = 3/8 = 0.3750 (computed)
+24. P(>=2 green) = 9/20 = 0.4500 (computed)
+25. LITERAL reading ('at least three tries' = she fails tries 1-2): (7/20)^2 = 49/400 = 0.1225. (computed)
+    Alternative at-most-three-tries reading: 1-(7/20)^3 = 0.957125 — disclosed; conversion carries both. (computed)
+26. 3 * (3/10)^2 * (1/10) = 27/1000 = 0.0270 (computed)
+27. P(one person red) = 1/3; P(at least one of two) = 5/9 = 0.5556 (computed)
+28. Andre leads the moment his wins exceed Pete's. Winning game 1 (1/2) (computed)
+    ends it at once; the only later winning path is Pete, Andre, Andre (computed)
+    (1/8). P(Andre declared winner) = 1/2 + 1/8 = 5/8 = 0.6250. (computed)
+
+======================================================================
+
+DEFECT REGISTER AND DISCLOSURES — CHAPTER 9
+
+D9-1. Section 9.1 problem 6 is truncated mid-word ("...what is the
+probabi") in both the web source and the print PDF (folio 307). The
+statement is carried exactly as printed; no target event exists in
+any source, so its answer is UNAVAILABLE and was never guessed. Disclosed at the problem and in the answers.
+
+D9-2. Section 9.2 problems 9 and 10 stand in paragraphs after the
+section's decimal problem list in the source, not as list items.
+They are carried in sequence as problems 9 and 10. Print confirms
+the placement: folio 315 opens at problem 9.
+
+D9-3. Section 9.3 problem 12's phrase "hope to receive" is read as
+the profit on a winning $10 bet (the answers carry the reading
+explicitly: $75 profit, $85 with the stake returned).
+
+D9-4. Review problem 25 admits two readings. The answers carry the
+literal reading first ("at least three tries" = she fails tries 1
+and 2: 49/400 = 0.1225) and the alternative at-most-three-tries
+reading second (1 - (7/20)^3 = 0.957125), both marked (computed).
+
+D9-5. All six figures in this chapter are schematic tree or Venn
+diagrams. Each is described in place from the branch probabilities and values the surrounding prose itself states; no figure narration is made for any of them, and no branch value has
+been invented beyond what the prose or the worked solution states.
+
+D9-6. The chapter landing page carries no content thumbnail image
+in the source; there is no landing figure to describe.
+
+D9-7. Tables in this chapter are carried with their cells in
+reading order, row by row as the source's table structure gives
+them.
+
+What was carried: all prose, all 13 learning objectives, all 4
+definitions, all 16 worked examples step by step, all content
+tables, all 6 figures (described in place, D9-5), and all 80
+exercises with separated computed answers — 79 computed, 1
+(Section 9.1 problem 6) UNAVAILABLE for the reason at D9-1.
