@@ -7,6 +7,10 @@ narrations for the book's figures, and an offline player. It was built
 so a blind student who needs this book can have it tomorrow, not next
 semester.
 
+**Listen online:** every recording can be played right in your browser,
+chapter by chapter and page by page — no download needed:
+https://ismaelcollazo.github.io/spoken-applied-finite-mathematics/
+
 ## What's here
 
 - `book/` — the whole book: the accessible text and embedded edition,
