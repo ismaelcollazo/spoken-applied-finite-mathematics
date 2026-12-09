@@ -26,10 +26,10 @@ step by step, in exact rational arithmetic, following the book's own prose steps
 (the quotients 12 and 8, the pivot element 2, the intermediate
 basic solution x1 = 8, y1 = 4, Z = 320, the final bottom row
 20 y1 + 10 y2 + Z = 400, and the final solution x1 = 4, x2 = 8,
-Z = 400) agrees with the recomputation exactly; there is no
+Z = 400) agrees with the independent second computation exactly; there is no
 disagreement to disclose. Example 4.3.3's initial and final
 tableaux ARE printed as text in the source; they are carried as
-printed AND were recomputed — the recomputation agrees with the
+printed AND were recomputed — the second computation agrees with the
 printed final tableau entry for entry, recorded at the example.
 Section 4.3's two images are not tableaux at all: they are the
 two feasibility-region graphs of Example 4.3.2 (one for the
@@ -733,8 +733,7 @@ the next pivot identified. The only negative bottom entry is
 row 1: 4 divided by 1/2 = 8; row 2: 8 divided by 1/2 = 16. The
 smallest quotient is 8, so row 1 is identified, and the pivot
 element is the 1/2 in row 1, column x2. (The source prose for
-this step does not state the quotients; they are supplied by the
-recomputation and labeled as such.)]
+this step does not state the quotients; they are supplied by the second computation and labeled as such.)]
 
 We make the pivot element 1 by multiplying row 1 by 2, and we
 get
@@ -1017,8 +1016,8 @@ Row 1: 0, 1, 2, −1, 0, | 8.
 Row 2: 1, 0, −1, 1, 0, | 4.
 Bottom row: 0, 0, 20, 10, 1, | 400.]
 
-[Recomputation check: this dual is the same LP as
-Example 4.2.1, and the exact recomputation of its simplex run
+[Second-computation check: this dual is the same LP as
+Example 4.2.1, and the exact second computation of its simplex run
 gives the identical final tableau, entry for entry — row 1:
 0, 1, 2, −1, 0, | 8; row 2: 1, 0, −1, 1, 0, | 4; bottom row:
 0, 0, 20, 10, 1, | 400. AGREEMENT: EXACT.]
@@ -1249,7 +1248,7 @@ feasibility-region graphs of Example 4.3.2 (minimization graph
 on folio 113, dual graph on folio 114 — one image each, counted
 mechanically in the print PDF). Example 4.3.3's initial and
 final tableaux are printed as TEXT in the source and are carried
-as printed, with an exact recomputation check (agreement exact).
+as printed, with an exact second-computation check (agreement exact).
 The chapter's image count stands at 12 (10 tableaux in §4.2 +
 2 graphs in §4.3); only their description was wrong.
 

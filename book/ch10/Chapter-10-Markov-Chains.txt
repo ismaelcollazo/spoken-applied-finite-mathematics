@@ -1031,7 +1031,7 @@ large power and get the distribution.
 
 T^20 has every row [13/55, 3/11, 27/55]. (The source prints the
 result as "T^20 = [13/55, 3/11, 27/55]", a single row; the
-equilibrium vector is meant — verified by exact recomputation
+equilibrium vector is meant — verified by an exact second computation
 for this edition: [13/55, 3/11, 27/55] times T = itself.)
 
 In the long term, Company A has 13/55 (about 23.64%) of the
@@ -2198,7 +2198,7 @@ Section 10.3 summary box's second point, "V0 T^n = E", and
 Example 10.3.2's display "T^20 = [13/55, 3/11, 27/55]" are the
 book's shorthand for the limiting statements; both are carried
 as printed with a note at the site, and Example 10.3.2's
-equilibrium was verified by exact recomputation.
+equilibrium was verified by an exact second computation.
 
 D10-6 (Review problem 6(a) wording). "What is the probability
 that he handed handoff on the two plays later" is carried with

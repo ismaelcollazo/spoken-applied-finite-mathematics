@@ -43,7 +43,11 @@ lists every print page's recording, its file, and its duration, and
 `audit-receipts/COLLECTION_SHA256.csv` carries the SHA-256 hash of
 every audio file, so anyone can re-verify any file against the
 receipt. How long the book took, start to finish, is in
-`audit-receipts/PRODUCTION_TIMELINE.md`.
+`audit-receipts/PRODUCTION_TIMELINE.md`. On December 9, 2026, the
+edition was corrected in one respect (Chapter 6, below) and the whole
+corrected book was re-audited end to end; the auditor's summary covers
+that correction and re-audit as well. The book's front matter also
+tells readers how to report an error if they find one.
 
 Final count, from the auditor's own recount: 267 worked examples,
 990 exercises (every one answered, except three the book itself prints
@@ -74,8 +78,16 @@ Technology Consulting through its website: https://accessibledtc.com
   problem statements are cut off in the printed source itself
   (§9.1 Problem 6, Chapter 4 Review Problem 7, Chapter 11 Review
   Problem 12). No answers were invented for them.
-- Chapter 6's page markers follow the print book's own order,
-  including its repeated problem-set pages — exactly as printed, and
-  disclosed in the book's front matter.
+- Chapter 6 is carried exactly as printed: the print book prints
+  every Chapter 6 problem set twice — once in a collected block on
+  folios 171–178, the sets flowing one after another, and once at
+  its own section's exercises pages — and this edition reproduces
+  that duplication in full, so every page marker in the chapter
+  stands in strict folio order at the content its print page
+  carries. The first release of this edition carried each set once,
+  at its section, with the collected block's markers anchored inside
+  the section copies; that divergence was corrected on
+  December 9, 2026, and the corrected book passed a full re-audit
+  before this release (see `audit-receipts/AUDIT.md`).
 - The back matter carries the book's index twice and its glossary
   placeholder exactly as printed.

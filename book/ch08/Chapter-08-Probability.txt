@@ -113,7 +113,7 @@ The possibility BGB, for example, indicates that the first born is a boy, the se
 
 We illustrate these possibilities with a tree diagram.
 
-Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is stated here.
 
 Example 3
 
@@ -522,7 +522,7 @@ S=\1,2,3,4,5,6\, E=\2,4,6\, F=\5,6\, \text and E \cap F=\6\ .
 
 Print page 271.
 
-Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is stated here.
 
 The above figure shows S, E, F, and E \cap F.
 
@@ -872,7 +872,7 @@ Let R be the event that the marble drawn is red, and let W be the event that the
 
 We draw the following tree diagram.
 
-Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is stated here.
 
 Print page 278.
 
@@ -1204,7 +1204,7 @@ Let us now develop a formula for the conditional probability P(E | F).
 
 Suppose an experiment consists of n equally likely events. Further suppose that there are m elements in F, and c elements in E \cap F, as shown in the following Venn diagram.
 
-Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is stated here.
 
 If the event F has occurred, the set of all possible outcomes is no longer the entire sample space, but instead, the subset F. Therefore, we only look at the set F and at nothing outside of F. Since F has m elements, the denominator in the calculation of P(E | F) is m. We may think that the numerator for our conditional probability is the number of elements in E. But clearly we cannot consider the elements of E that are not in F. We can only count the elements of E that are in F, that is, the elements in E \cap F. Therefore,
 
@@ -2373,7 +2373,7 @@ D8-2. Section 8.3: the source sentence 'The is an important result, called
 the Multiplication Rule' is carried as printed (read 'This is').
 D8-3. Exercise 8.1.6: the problem (two marbles drawn from four) does not
 state ordered or unordered; the answer is given as the 6 unordered pairs
-with the ordered count (12) disclosed here.
+with the ordered count (12) stated here.
 D8-4. Review problem 14 (Supreme Court): the problem gives no per-case
 probability model; the answer reads the six cases as independent, each
 favoring the conservatives with probability 5/9 (the conservative share

@@ -1442,8 +1442,7 @@ SECTION 2.5 — APPLICATION OF MATRICES IN CRYPTOGRAPHY
 Learning objectives. [The source opens this section by repeating
 Section 2.4's objective sentence — "In this section, we will learn to
 find the inverse of a matrix, if it exists. Later, we will use matrix
-inverses to solve linear systems." — a source duplication, disclosed
-here; the section's own objectives follow.] In this section you will
+inverses to solve linear systems." — a source duplication, disclosed at this site; the section's own objectives follow.] In this section you will
 learn to:
 1. encode a message using matrix multiplication.
 2. decode a coded message using the matrix inverse and matrix

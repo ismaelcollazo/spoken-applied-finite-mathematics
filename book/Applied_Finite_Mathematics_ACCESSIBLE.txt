@@ -14,17 +14,20 @@ audio file (see PER-PAGE AUDIO below).
 
 PROVENANCE. This whole-book edition was assembled on 2026-11-25 from the converted chapter editions — front matter, Chapters 1 through 11, and back matter — carried verbatim in order. Assembly does not edit converted text: the only assembly-level additions are this front matter (title, provenance, the page index, and the per-page audio documentation) and the HTML, audio, and player files that accompany the text. Each chapter's own disclosure section stands verbatim at that chapter's end, and the back matter's disclosure closes the book.
 
+If you find an error in this spoken edition, please report it to izzy_adtc@yahoo.com so it can be corrected.
+
 PRINT-PAGE MARKERS. A spoken marker — "Print page N", using
 the book's printed folio numbers — stands at every print-page boundary
 in this edition, aligned against the print PDF (SHA256
 e390e037c34f2591ebc7c610772ee2d7d22f31bef9cec561b2d90c928657f700),
 so a listener can always find their place against the printed book.
-Chapter 6 placement note, disclosed: inside Chapter 6 the markers
-follow the print book's own content order, which deviates from strict
-folio order at two disclosed sites (folio 170's restated discount
-formula stands before folio 169's example; the aggregate problem-set
-folios 172–178 stand after the section pages they duplicate). Every folio 165–215 marker is present exactly
-once.
+Chapter 6 placement note: the print book prints every Chapter 6
+problem set twice — once in a collected block on folios 171–178, the
+sets flowing one after another, and once at its own section's
+exercises pages — and this edition reproduces that duplication in
+full. Every marker in the chapter stands in strict folio order at
+the content its print page carries, and every folio 165–215 marker
+is present exactly once.
 Printed quirk, disclosed: PDF pages 1–3 (title page, information page,
 LibreTexts OER notice) carry NO printed folio — the book's first
 printed folio is iii — so those three pages carry no marker and no
@@ -462,8 +465,7 @@ over all 415 pages, Play and Stop buttons, PREVIOUS PAGE and NEXT
 PAGE buttons that skip one page within the selected range while it
 plays, and a status line naming the page now playing. Figure
 narrations also stand alone, one file per figure, in Audio/Figures/
-(19 files; Chapter 5's four figure narrations are carried in the text only — no separate figure audio was rendered for them, disclosed
-here). Edition apparatus that belongs to no print page (separated
+(19 files; Chapter 5's four figure narrations are carried in the text only — no separate figure audio was rendered for them). Edition apparatus that belongs to no print page (separated
 answers, key terms, disclosures) is not page audio and stands in this
 text edition and the HTML edition only — disclosed in the manifest.
 
@@ -3925,8 +3927,7 @@ SECTION 2.5 — APPLICATION OF MATRICES IN CRYPTOGRAPHY
 Learning objectives. [The source opens this section by repeating
 Section 2.4's objective sentence — "In this section, we will learn to
 find the inverse of a matrix, if it exists. Later, we will use matrix
-inverses to solve linear systems." — a source duplication, disclosed
-here; the section's own objectives follow.] In this section you will
+inverses to solve linear systems." — a source duplication, disclosed at this site; the section's own objectives follow.] In this section you will
 learn to:
 1. encode a message using matrix multiplication.
 2. decode a coded message using the matrix inverse and matrix
@@ -6189,10 +6190,10 @@ step by step, in exact rational arithmetic, following the book's own prose steps
 (the quotients 12 and 8, the pivot element 2, the intermediate
 basic solution x1 = 8, y1 = 4, Z = 320, the final bottom row
 20 y1 + 10 y2 + Z = 400, and the final solution x1 = 4, x2 = 8,
-Z = 400) agrees with the recomputation exactly; there is no
+Z = 400) agrees with the independent second computation exactly; there is no
 disagreement to disclose. Example 4.3.3's initial and final
 tableaux ARE printed as text in the source; they are carried as
-printed AND were recomputed — the recomputation agrees with the
+printed AND were recomputed — the second computation agrees with the
 printed final tableau entry for entry, recorded at the example.
 Section 4.3's two images are not tableaux at all: they are the
 two feasibility-region graphs of Example 4.3.2 (one for the
@@ -6896,8 +6897,7 @@ the next pivot identified. The only negative bottom entry is
 row 1: 4 divided by 1/2 = 8; row 2: 8 divided by 1/2 = 16. The
 smallest quotient is 8, so row 1 is identified, and the pivot
 element is the 1/2 in row 1, column x2. (The source prose for
-this step does not state the quotients; they are supplied by the
-recomputation and labeled as such.)]
+this step does not state the quotients; they are supplied by the second computation and labeled as such.)]
 
 We make the pivot element 1 by multiplying row 1 by 2, and we
 get
@@ -7180,8 +7180,8 @@ Row 1: 0, 1, 2, −1, 0, | 8.
 Row 2: 1, 0, −1, 1, 0, | 4.
 Bottom row: 0, 0, 20, 10, 1, | 400.]
 
-[Recomputation check: this dual is the same LP as
-Example 4.2.1, and the exact recomputation of its simplex run
+[Second-computation check: this dual is the same LP as
+Example 4.2.1, and the exact second computation of its simplex run
 gives the identical final tableau, entry for entry — row 1:
 0, 1, 2, −1, 0, | 8; row 2: 1, 0, −1, 1, 0, | 4; bottom row:
 0, 0, 20, 10, 1, | 400. AGREEMENT: EXACT.]
@@ -7412,7 +7412,7 @@ feasibility-region graphs of Example 4.3.2 (minimization graph
 on folio 113, dual graph on folio 114 — one image each, counted
 mechanically in the print PDF). Example 4.3.3's initial and
 final tableaux are printed as TEXT in the source and are carried
-as printed, with an exact recomputation check (agreement exact).
+as printed, with an exact second-computation check (agreement exact).
 The chapter's image count stands at 12 (10 tableaux in §4.2 +
 2 graphs in §4.3); only their description was wrong.
 
@@ -8099,7 +8099,7 @@ property list. No specific function or data is stated for it, so it
 is described from the properties the source states around it: an
 increasing curve, always above the x-axis, crossing the y-axis at
 (0, a), and approaching the negative x-axis (the line y = 0) as x
-goes to negative infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+goes to negative infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is stated here.
 
 ------ Properties of Exponential Decay Functions ------
 
@@ -8137,7 +8137,7 @@ increases from left to right, crosses the y-axis at (0, a), stays
 above the x-axis, and approaches the negative x-axis as x goes to
 negative infinity; the decay curve decreases from left to right,
 crosses the y-axis at (0, a), stays above the x-axis, and approaches
-the positive x-axis as x goes to positive infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+the positive x-axis as x goes to positive infinity. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is stated here.
 
 ------ An Exponential Function is a One-to-One Function ------
 
@@ -8735,7 +8735,7 @@ described from the properties the source states: an increasing
 curve defined only for x > 0, crossing the x-axis at (1, 0), passing
 through (b, 1), hugging the y-axis (the line x = 0) downward as x
 approaches zero from the right, and rising ever more slowly as x
-increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is stated here.
 
 However if the base b is less than 1, 0 < b < 1, then the graph
 appears as below. This follows from the log property of reciprocal
@@ -8757,7 +8757,7 @@ described from the properties the source states: a decreasing curve
 defined only for x > 0, crossing the x-axis at (1, 0), passing
 through (b, 1), rising without bound along the y-axis (the line
 x = 0) as x approaches zero from the right, and falling ever more
-slowly as x increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+slowly as x increases. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is stated here.
 
 When graphing a logarithmic function, it can be helpful to remember
 that the graph will pass through the points (1, 0) and (b, 1).
@@ -8772,7 +8772,7 @@ source states in the text that follows: the exponential curve rises
 from its horizontal asymptote y = 0 through (0, 1); the logarithmic
 curve rises from its vertical asymptote x = 0 through (1, 0); and
 the two curves are mirror images of each other across the diagonal
-line y = x. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is disclosed here.
+line y = x. Computed readings are made for graphs backed by a specific function or by data, not for general schematic curves; that limit is stated here.
 
 Because the functions are inverse functions of each other, for every
 specific ordered pair (h, k) on the graph of y = b^x, we find the
@@ -9831,8 +9831,6 @@ discount rate of r per year, then the discount D is: D equals M times r
 times t (D = M · r · t). The proceeds P, the actual amount the borrower
 gets, is given by: P equals M minus D, which is M minus M r t
 (P = M − D = M − Mrt); or P equals M times the quantity one minus r t
-Print page 170.
-
 (P = M(1 − rt)), where the interest rate r is expressed in decimals.
 
 ----------------------------------------------------------------------
@@ -9905,9 +9903,11 @@ Discount and proceeds. If an amount M is borrowed for a time t at a
 discount rate of r per year, then the discount D is D equals M times r
 times t (D = M · r · t). The proceeds P, the actual amount the borrower
 gets, is given by P equals M minus D; P equals M minus M r t
-(P = M − D; P = M − Mrt); or P equals M times the quantity one minus
-r t (P = M(1 − rt)), where the interest rate r is expressed in
-decimals.
+(P = M − D; P = M − Mrt);
+Print page 170.
+
+or P equals M times the quantity one minus r t (P = M(1 − rt)), where
+the interest rate r is expressed in decimals.
 
 At the end of the loan's term, the borrower repays the entire maturity
 amount M.
@@ -9964,6 +9964,417 @@ loan he should ask for so that his proceeds are $2400.
 the amount from her bank at a discount rate of 16%. If she borrows the
 money for 10 months, find the amount of the loan she should ask for
 so that her proceeds are $750.
+
+SECTION 6.2 PROBLEM SET — COMPOUND INTEREST
+
+Problem set: Compound Interest. Do the following compound interest
+problems involving a lump-sum amount.
+
+1) What will the final amount be in 4 years if $8,000 is invested at
+9.2% compounded monthly?
+2) How much should be invested at 10.3% for it to amount to $10,000 in
+6 years?
+Print page 172.
+
+3) Lydia's aunt Rose left her $5,000. Lydia spent $1,000 on her
+wardrobe and deposited the rest in an account that pays 6.9%
+compounded daily. How much money will she have in 5 years?
+4) Thuy needs $1,850 in eight months for her college tuition. How much
+money should she deposit lump sum in an account paying 8.2%
+compounded monthly to achieve that goal?
+5) Bank A pays 5% compounded daily, while Bank B pays 5.12%
+compounded monthly. Which bank pays more? Explain.
+6) EZ Photo Company needs five copying machines in 2 1/2 years for a
+total cost of $15,000. How much money should be deposited now to pay
+for these machines, if the interest rate is 8% compounded
+semiannually?
+7) Jon's grandfather was planning to give him $12,000 in 10 years. Jon
+has convinced his grandfather to pay him $6,000 now, instead. If Jon
+invests this $6,000 at 7.5% compounded continuously, how much money
+will he have in 10 years?
+8) What will be the price of a $20,000 car in 5 years if the inflation
+rate is 6%?
+
+Do the following compound interest problems.
+
+9) At an interest rate of 8% compounded continuously, how many years
+will it take to double your money?
+10) If an investment earns 10% compounded continuously, in how many
+years will it triple?
+11) The City Library ordered a new computer system costing $158,000;
+it will be delivered in 6 months, and the full amount will be due 30
+days after delivery. How much must be deposited today into an account
+paying 7.5% compounded monthly to have $158,000 in 7 months?
+12) Mr. and Mrs. Tran are expecting a baby girl in a few days. They
+want to put away money for her college education now. How much money
+should they deposit in an account paying 10.2% so they will have
+$100,000 in 18 years to pay for their daughter's educational expenses?
+13) Find the effective interest rate for an account paying 7.2%
+compounded quarterly.
+14) If a bank pays 5.75% compounded monthly, what is the effective
+interest rate?
+15) The population of the African nation of Cameroon was 12 million
+people in the year 2015; it has been growing at the rate of 2.5% per
+year. If the population continues to grow at that rate, what will the
+population be in 2030? (Source note in the book: World Bank databank,
+accessed 4/26/2016.)
+16) According to the Law of 70, if an amount grows at an annual rate
+of 1%, then it doubles every seventy years. Suppose a bank pays 5%
+interest; how long will it take for you to double your money? How
+about at 15%?
+
+SECTION 6.3 PROBLEM SET — ANNUITIES AND SINKING FUNDS
+
+Problem set: Annuities and Sinking Funds. Each of the following
+problems involves an annuity — a sequence of payments.
+
+1) Find the future value of an annuity of $200 per month for 5 years
+at 6% compounded monthly.
+2) How much money should be deposited at the end of each month in an
+account paying 7.5% for it to amount to $10,000 in 5 years?
+3) At the end of each month Rita deposits $300 in an account that pays
+5%. What will the final amount be in 4 years?
+4) Mr. Chang wants to retire in 10 years and can save $650 every three
+months. If the interest rate is 7.8%, how much will he have (a) at the
+end of 5 years? (b) at the end of 10 years?
+Print page 173.
+
+5) A firm needs to replace most of its machinery in five years at a
+cost of $500,000. The company wishes to create a sinking fund to have
+this money available in five years. How much should the quarterly
+deposits be if the fund earns 8%?
+6) Mrs. Brown needs $5,000 in three years. If the interest rate is 9%,
+how much should she save at the end of each month to have that amount
+in three years?
+7) A company has a $120,000 note due in 4 years. How much should be
+deposited at the end of each quarter in a sinking fund to pay off the
+note in four years if the interest rate is 8%?
+8) You are now 20 years of age and decide to save $100 at the end of
+each month until you are 65. If the interest rate is 9.2%, how much
+money will you have when you are 65?
+9) Is it better to receive $400 at the beginning of each month for six
+years, or a lump sum of $25,000 today if the interest rate is 7%?
+Explain.
+10) To save money for a vacation, Jill decided to save $125 at the
+beginning of each month for the next 8 months. If the interest rate is
+7%, how much money will she have at the end of 8 months?
+11) Mrs. Gill puts $2200 at the end of each year in her IRA account
+that earns 9% per year. How much total money will she have in this
+account after 20 years?
+12) If the inflation rate stays at 6% per year for the next five
+years, how much will the price be of a $15,000 car in five years? How
+much must you save at the end of each month at an interest rate of
+7.3% to buy that car in 5 years?
+
+SECTION 6.4 PROBLEM SET — PRESENT VALUE OF AN ANNUITY AND INSTALLMENT PAYMENT
+
+Problem set: Present Value of an Annuity and Installment Payment. For
+the following problems, show all work.
+
+1) Shawn has won a lottery paying him $10,000 per month for the next
+20 years. He'd rather have the whole amount in one lump sum today. If
+the current interest rate is 8.2%, how much money can he hope to get?
+2) Sonya bought a car for $15,000. Find the monthly payment if the
+loan is to be amortized over 5 years at a rate of 10.1%.
+3) You determine that you can afford $250 per month for a car. What is
+the maximum amount you can afford to pay for a car if the interest
+rate is 9% and you want to repay the loan in 5 years?
+4) Compute the monthly payment for a house loan of $200,000 to be
+financed over 30 years at an interest rate of 10%.
+5) If the $200,000 loan in the previous problem is financed over 15
+years rather than 30 years at 10%, what will the monthly payment be?
+6) Friendly Auto offers Jennifer a car for $2000 down and $300 per
+month for 5 years. Jason wants to buy the same car but wants to pay
+cash. How much must Jason pay if the interest rate is 9.4%?
+7) The Gomez family bought a house for $450,000. They paid 20% down
+and amortized the rest at 5.2% over a 30-year period. Find their
+monthly payment.
+8) Mr. and Mrs. Wong purchased their new house for $350,000. They made
+a down payment of 15%, and amortized the rest over 30 years. If the
+interest rate is 5.8%, find their monthly payment.
+9) A firm needs a piece of machinery that has a useful life of 5
+years. It has an option of leasing it for $10,000 a year, or buying it
+for $40,000 cash. If the interest rate is 10%, which choice is better?
+10) Jackie wants to buy a $19,000 car, but she can afford to pay only
+$300 per month for 5 years. If the interest rate is 6%, how much does
+she need to put down?
+11) Vijay's tuition at college for the next year is $32,000. His
+parents have decided to pay the tuition by making nine monthly
+payments. If the interest rate is 6%, what is the monthly payment?
+12) Glen borrowed $10,000 for his college education at 8% compounded
+quarterly. Three years later, after graduating and finding a job, he
+decided to start paying off his loan. If the loan is amortized over
+five years at 9%, find his monthly payment for the next five years.
+
+Print page 174.
+
+SECTION 6.5 PROBLEM SET — MISCELLANEOUS APPLICATION PROBLEMS
+
+Problem set: Miscellaneous Application Problems. For problems 1–4,
+assume a $200,000 house loan is amortized over 30 years at an interest
+rate of 5.4%.
+
+1) Find the monthly payment.
+2) Find the balance owed after 20 years.
+3) Find the balance of the loan after 100 payments.
+4) Find the monthly payment if the original loan were amortized over
+15 years.
+5) Mr. Patel wants to pay off his car loan. The monthly payment for
+his car is $365, and he has 16 payments left. If the loan was financed
+at 6.5%, how much does he owe?
+6) An amount of $2000 is borrowed for a year at a rate of 7%. Make an
+amortization schedule showing the monthly payment, the monthly
+interest on the outstanding balance, the portion of the payment going
+toward reducing the debt, and the balance.
+7) Fourteen months after Dan bought his new car he lost his job. His
+car was repossessed by his lender after he made only 14 monthly
+payments of $376 each. If the loan was financed over a 4-year period
+at an interest rate of 6.3%, how much did the car cost the lender? In
+other words, how much did Dan still owe on the car?
+8) You have a choice of either receiving $5,000 at the end of each
+year for the next 5 years or receiving $3000 per year for the next 10
+years. If the current interest rate is 9%, which is better?
+9) Mr. Smith is planning to retire in 25 years and would like to have
+$250,000 then. What monthly payment made at the end of each month to
+an account that pays 6.5% will achieve his objective?
+10) Assume Mr. Smith has reached retirement and has $250,000 in an
+account which is earning 6.5%. He would now like to make equal monthly
+withdrawals for the next 15 years to completely deplete this account.
+Find the withdrawal payment.
+11) Mrs. Garcia is planning to retire in 20 years. She starts to save
+for retirement by depositing $2000 each quarter into a retirement
+investment account that earns 6% interest compounded quarterly. Find
+the accumulated value of her retirement savings at the end of 20
+years.
+12) Assume Mrs. Garcia has reached retirement and has accumulated the
+amount found in question 11 in a retirement savings account. (The
+source says "question 13"; the amount is the result of problem 11 of
+this set.) She would now like to make equal monthly withdrawals for
+the next 15 years to completely deplete this account. Find the
+withdrawal payment. Assume the account now pays 5.4% compounded
+monthly.
+13) A ten-year $1,000 bond pays $35 every six months. If the current
+interest rate is 8.2%, find the fair market value of the bond. Hint
+(from the book): you must do the following. a) Find the present value
+of $1000. b) Find the present value of the $35 payments. c) The fair
+market value of the bond = a + b.
+14) Find the fair market value of the ten-year $1,000 bond that pays
+$35 every six months, if the current interest rate has dropped to 6%.
+Hint (from the book): a) Find the present value of $1000. b) Find the
+present value of the $35 payments. c) The fair market value of the
+bond = a + b.
+Print page 175.
+
+15) A twenty-year $1,000 bond pays $30 every six months. If the
+current interest rate is 4.2%, find the fair market value of the bond.
+Hint (from the book): a) Find the present value of $1000. b) Find the
+present value of the $30 payments. c) The fair market value of the
+bond = a + b.
+16) Find the fair market value of the twenty-year $1,000 bond that
+pays $30 every six months, if the current interest rate has increased
+to 7.5%.
+17) Mr. and Mrs. Nguyen deposit $10,000 into a college investment
+account when their new baby grandchild is born. The account earns
+6.25% interest compounded quarterly.
+a) When their grandchild reaches the age of 18, what is the
+accumulated value of the college investment account?
+b) The Nguyens' grandchild has just reached the age of 18 and started
+college. If she is to withdraw the money in the college savings
+account in equal monthly payments over the next 4 years, how much
+money will be withdrawn each month?
+18) Mr. Singh is 38 and plans to retire at age 65. He opens a
+retirement savings account.
+a) Mr. Singh wants to save enough money to accumulate $500,000 by the
+time he retires. The retirement investment account pays 7% interest
+compounded monthly. How much does he need to deposit each month to
+achieve this goal?
+b) Mr. Singh has now reached 65 and retires. How much money can he
+withdraw each month for 25 years if the retirement investment account
+now pays 5.2% interest, compounded monthly?
+
+SECTION 6.6 PROBLEM SET — CLASSIFICATION OF FINANCE PROBLEMS
+
+Problem set: Classification of Finance Problems. Let the letters A, B,
+C, D, E and F be represented as follows: A = FV of a lump-sum; B = PV
+of a lump-sum; C = FV of an annuity; D = Sinking fund payment; E =
+Installment payment; F = PV of an annuity. Classify each by writing
+the appropriate letter, and write an equation for solution. (As in
+Section 6.6 itself, the exercise asks for the classification and the
+equation; the answers give both, in the section's own form.)
+
+1) What monthly deposits made to an account paying 9% will grow to
+$10,000 in 4 years?
+2) An amount of $4000 is invested at 6% compounded daily. What will
+the final amount be in 5 years?
+3) David has won a lottery paying him $10,000 per month for the next
+20 years. He'd rather have the whole amount in one lump sum now. If
+the current interest rate is 7%, how much money can he hope to get?
+4) Each month Linda deposits $250 in an account that pays 9%. How much
+money will she have in 4 years?
+5) Find the monthly payment for a $15,000 car if the loan is amortized
+over 4 years at a rate of 10%.
+6) What lump-sum deposited in an account paying 7% compounded daily
+will grow to $10,000 in 5 years?
+Print page 176.
+
+7) What amount of quarterly payments will amount to $250,000 in 5
+years at a rate of 8%?
+8) The Chang family bought their house 25 years ago. They had their
+loan financed for 30 years at an interest rate of 11% resulting in a
+payment of $1350 a month. Find the balance of the loan.
+9–10) A 10-year $1000 bond pays $35 every six months. If the current
+interest rate is 8%, in order to find the fair market value of the
+bond, we need to find the following. 9) The present value of $1000.
+10) The present value of the $35 per six month payments.
+11) What lump-sum deposit made today is equal to 33 monthly deposits
+of $500 if the interest rate is 8%?
+12) What monthly deposits made to an account paying 10% will
+accumulate to $10,000 in six years?
+13) A department store charges a finance charge of 1.5% per month on
+the outstanding balance. If Ned charged $400 three months ago and has
+not paid his bill, how much does he owe?
+14) What will the value of $300 monthly deposits be in 10 years if the
+account pays 12% compounded monthly?
+15) What lump-sum deposited at 6% compounded daily will grow to $2000
+in three years?
+16) A company buys an apartment complex for $5,000,000 and amortizes
+the loan over 10 years. What is the yearly payment if the interest
+rate is 14%?
+17) In 2002, a house in Rock City cost $300,000. Real estate in Rock
+City has been increasing in value at the annual rate of 5.3%. Find the
+price of that house in 2016.
+18) You determine that you can afford to pay $400 per month for a car.
+What is the maximum price you can pay for a car if the interest rate
+is 11% and you want to repay the loan in 4 years?
+19) A business needs $350,000 in 5 years. How much lump-sum should be
+put aside in an account that pays 9% so that five years from now the
+company will have $350,000?
+20) A person wishes to have $500,000 in a pension fund 20 years from
+now. How much should he deposit each month in an account paying 9%
+compounded monthly?
+
+SECTION 6.7 PROBLEM SET — CHAPTER REVIEW
+
+(The source prints these review problems as unnumbered paragraphs;
+they are numbered 1–36 here in source order. Problem 14 is printed as
+one problem spanning three paragraphs — statement, "the monthly
+payment," "the balance owed after 20 years" — and is carried as one
+problem with parts a and b.)
+
+1) Manuel borrows $800 for 6 months at 18% simple interest. How much
+does he owe at the end of 6 months?
+2) The population of a city is 65,000 and expects to grow at a rate of
+2.3% per year for the next 10 years. What will the population of this
+city be in 10 years?
+3) The Gill family is buying a $250,000 house with a 10% down payment.
+If the loan is financed over a 30-year period at an interest rate of
+4.8%, what is the monthly payment?
+4) Find the monthly payment for the house in the above problem if the
+loan was amortized over 15 years.
+5) You look at your budget and decide that you can afford $250 per
+month for a car. What is the maximum amount you can afford to pay for
+the car if the interest rate is 8.6% and you want to finance the loan
+over 5 years?
+6) Mr. Nakahama bought his house in the year 1998. He had his loan
+financed for 30 years at an interest rate of 6.2% resulting in a
+monthly payment of $1500. In 2015, 17 years later, he paid off the
+balance of the loan. How much did he pay?
+Print page 177.
+
+7) Lisa buys a car for $16,500, and receives $2400 for her old car as
+a trade-in value. Find the monthly payment for the balance if the loan
+is amortized over 5 years at 8.5%.
+8) A car is sold for $3000 cash down and $400 per month for the next 4
+years. Find the cash value of the car today if the money is worth 8.3%
+compounded monthly.
+9) An amount of $2300 is borrowed for 7 months at a simple interest
+rate of 16%. Find the discount and the proceeds.
+10) Marcus has won a lottery paying him $5000 per month for the next
+25 years. He'd rather have the whole amount in one lump sum today. If
+the current interest rate is 7.3%, how much money can he hope to get?
+11) In the year 2000, an average house in Star City cost $250,000. If
+the average annual inflation rate for the past years has been about
+4.7%, what was the price of that house in 2015?
+12) Find the fair market value of a ten-year $1000 bond which pays $30
+every six months if the current interest rate is 7%. What if the
+current interest rate is 5%?
+13) A Visa credit card company has a finance charge of 1.5% per month
+(18% per year) on the outstanding balance. John owed $3200 and has
+been delinquent for 5 months. How much total does he owe now?
+14) You want to purchase a home for $200,000 with a 30-year mortgage
+at 9.24% interest. Find a) the monthly payment; b) the balance owed
+after 20 years.
+15) When Jose bought his car, he amortized his loan over 6 years at a
+rate of 9.2%, and his monthly payment came out to be $350 per month.
+He has been making these payments for the past 40 months and now wants
+to pay off the remaining balance. How much does he owe?
+16) A lottery pays $10,000 per month for the next 20 years. If the
+interest rate is 7.8%, find both its present and future values.
+17) A corporation estimates it will need $300,000 in 8 years to
+replace its existing machinery. How much should it deposit each
+quarter in a sinking fund earning 8.4% compounded quarterly to meet
+this obligation?
+18) Our national debt in 1992 was about $4 trillion. If the annual
+interest rate was 7% then, what was the daily interest on the national
+debt?
+19) A business must raise $400,000 in 10 years. What should be the
+size of the owners' monthly payments to a sinking fund paying 6.5%
+compounded monthly?
+20) The population of a city of 80,000 is growing at a rate of 3.2%
+per year. What will the population be at the end of 10 years?
+21) A sum of $5000 is deposited in a bank today. What will the final
+amount be in 20 months if the bank pays 9% and the interest is
+compounded monthly?
+22) A manufacturing company buys a machine for $500 cash and $50 per
+month for the next 3 years. Find the cash value of the machine today
+if the money is worth 6.2% compounded monthly.
+23) The United States paid about 4 cents an acre for the Louisiana
+Purchase in 1803. Suppose the value of this property grew at a rate of
+5.5% annually. What would an acre be worth in the year 2000?
+24) What amount should be invested per month at 9.1% compounded
+monthly so that it will become $5000 in 17 months?
+25) A machine costs $8000 and has a life of 5 years. It can be leased
+for $160 per month for 5 years with a cash down payment of $750. The
+current interest rate is 8.3%. Is it cheaper to lease or to buy?
+26) If inflation holds at 5.2% per year for 5 years, what will be the
+cost in 5 years of a car that costs $16,000 today? How much will you
+need to deposit each quarter in a sinking fund earning 8.7% per year
+to purchase the new car in 5 years?
+27) City Bank pays an interest rate of 6%, while Western Bank pays
+5.8% compounded continuously. Which one is a better deal?
+Print page 178.
+
+28) Ali has inherited $20,000 and is planning to invest this amount at
+7.9% interest. At the same time he wishes to make equal monthly
+withdrawals to use up the entire sum in 5 years. How much can he
+withdraw each month?
+29) Jason has a choice of receiving $300 per month for the next 5
+years or $500 per month for the next 3 years. Which one is worth more
+if the current interest rate is 7.7%?
+30) If a bank pays 6.8% compounded continuously, how long will it take
+to double your money?
+31) A mutual fund claims a growth rate of 8.3% per year. If $500 per
+month is invested, what will the final amount be in 15 years?
+32) Mr. Vasquez has been given two choices for his compensation. He
+can have $20,000 cash plus $500 per month for 10 years, or he can
+receive $12,000 cash plus $1000 per month for 5 years. If the interest
+rate is 8%, which is the better offer?
+33) How much should Mr. Shackley deposit in a trust account so that
+his daughter can withdraw $400 per month for 4 years if the interest
+rate is 8%?
+34) Mr. Albers borrowed $425,000 from the bank for his new house at an
+interest rate of 4.7%. He will make equal monthly payments for the
+next 30 years. How much money will he end up paying the bank over the
+life of the loan, and how much is the interest?
+35) Mr. Tong puts away $500 per month for 10 years in an account that
+earns 9.3%. After 10 years, he decides to withdraw $1,000 per month.
+If the interest rate stays the same, how long will it take Mr. Tong to
+deplete the account?
+36) An amount of $5000 is borrowed for 15 months at an interest rate
+of 9%. Find the monthly payment and construct an amortization schedule
+showing the monthly payment, the monthly interest on the outstanding
+balance, the amount of payment contributing towards debt, and the
+outstanding debt.
 ======================================================================
 
 Print page 179.
@@ -10511,8 +10922,6 @@ problems involving a lump-sum amount.
 9.2% compounded monthly?
 2) How much should be invested at 10.3% for it to amount to $10,000 in
 6 years?
-Print page 172.
-
 3) Lydia's aunt Rose left her $5,000. Lydia spent $1,000 on her
 wardrobe and deposited the rest in an account that pays 6.9%
 compounded daily. How much money will she have in 5 years?
@@ -10884,8 +11293,6 @@ account paying 7.5% for it to amount to $10,000 in 5 years?
 4) Mr. Chang wants to retire in 10 years and can save $650 every three
 months. If the interest rate is 7.8%, how much will he have (a) at the
 end of 5 years? (b) at the end of 10 years?
-Print page 173.
-
 5) A firm needs to replace most of its machinery in five years at a
 cost of $500,000. The company wishes to create a sinking fund to have
 this money available in five years. How much should the quarterly
@@ -11699,8 +12106,6 @@ Rupinder Sekhon and Roberta Bloom, CC BY 4.0, via LibreTexts.]
 
 ======================================================================
 
-Print page 174.
-
 Print page 205.
 
 SECTION 6.5.1 — MISCELLANEOUS APPLICATION PROBLEMS (EXERCISES)
@@ -11759,8 +12164,6 @@ Hint (from the book): a) Find the present value of $1000. b) Find the
 present value of the $35 payments. c) The fair market value of the
 bond = a + b.
 Print page 206.
-
-Print page 175.
 
 15) A twenty-year $1,000 bond pays $30 every six months. If the
 current interest rate is 4.2%, find the fair market value of the bond.
@@ -12091,8 +12494,6 @@ money will she have in 4 years?
 over 4 years at a rate of 10%.
 6) What lump-sum deposited in an account paying 7% compounded daily
 will grow to $10,000 in 5 years?
-Print page 176.
-
 7) What amount of quarterly payments will amount to $250,000 in 5
 years at a rate of 8%?
 8) The Chang family bought their house 25 years ago. They had their
@@ -12160,8 +12561,6 @@ over 5 years?
 financed for 30 years at an interest rate of 6.2% resulting in a
 monthly payment of $1500. In 2015, 17 years later, he paid off the
 balance of the loan. How much did he pay?
-Print page 177.
-
 7) Lisa buys a car for $16,500, and receives $2400 for her old car as
 a trade-in value. Find the monthly payment for the balance if the loan
 is amortized over 5 years at 8.5%.
@@ -12223,8 +12622,6 @@ need to deposit each quarter in a sinking fund earning 8.7% per year
 to purchase the new car in 5 years?
 27) City Bank pays an interest rate of 6%, while Western Bank pays
 5.8% compounded continuously. Which one is a better deal?
-Print page 178.
-
 28) Ali has inherited $20,000 and is planning to invest this amount at
 7.9% interest. At the same time he wishes to make equal monthly
 withdrawals to use up the entire sum in 5 years. How much can he
@@ -12266,7 +12663,7 @@ The source publishes no answer key for this chapter. Every answer
 below was computed independently for this edition (exact arithmetic;
 money rounded to cents at the final step, as the chapter's examples
 do) and is marked "(computed)". Standing assumptions, applied only
-where a problem does not state them and disclosed here once: where a
+where a problem does not state them and stated here once: where a
 problem gives periodic payments and a rate but no compounding period,
 the compounding period is taken equal to the payment period (the
 chapter's own standing assumption, Sections 6.3–6.4); where a lump-sum
@@ -12645,6 +13042,30 @@ book aggregates all seven problem sets, and the original hand count
 swept in cross-listed items. The chapter totals are 35 examples and
 130 exercises; the book totals stand at 264 examples and 1,308
 exercises pending the remaining chapters' hand checks.
+
+Correction note (December 9, 2026): the print book prints every
+Chapter 6 problem set twice — once in a collected block on folios
+171–178, the sets flowing one after another, and once at its own
+section's exercises pages. The first build of this edition carried
+each set once, at its section, and anchored the collected block's
+folio markers (172–178) inside the section copies; folio 170's
+marker likewise stood at the discount formula's first statement,
+in the Section 6.1 development, instead of at the formula's
+restatement in the Summary, where print folio 170 falls. This
+edition now reproduces the print structure in full: the collected
+block stands after Section 6.1's problem set, with folios 172–178
+anchored at their content inside it; every set stands again at its
+section; and folio 170's marker stands in the Summary at the
+restatement. Every marker 165–215 now stands in strict folio
+order, each at the content its print page carries. Section 6.1's
+set stands once: in print, its collected and section printings are
+the same pages (folio 171). The distinct items are unchanged — 35
+examples and 130 exercises; exercise statements are now carried
+244 times in all, exactly as print carries them. No page audio
+changed: the page recordings were produced from the printed book
+page by page and already carry the print structure, duplication
+included; every delivered audio file stands at the hash recorded
+for it in the audit receipts' collection manifest.
 
 Assumptions in computed answers are disclosed at the answers header
 and at each affected answer: compounding period equal to the payment
@@ -14185,7 +14606,7 @@ shown in the figure below.
 carrying only the labels B and A — the corner labels of the route
 diagram; the diagram itself is the 5-by-5 block grid the text
 describes, with A at the lower left corner and B at the upper
-right. Disclosed here; nothing further is carried from the image.]
+right. Stated here; nothing further is carried from the image.]
 
 Print page 246.
 
@@ -15408,7 +15829,7 @@ The possibility BGB, for example, indicates that the first born is a boy, the se
 
 We illustrate these possibilities with a tree diagram.
 
-Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is stated here.
 
 Example 3
 
@@ -15817,7 +16238,7 @@ S=\1,2,3,4,5,6\, E=\2,4,6\, F=\5,6\, \text and E \cap F=\6\ .
 
 Print page 271.
 
-Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is stated here.
 
 The above figure shows S, E, F, and E \cap F.
 
@@ -16167,7 +16588,7 @@ Let R be the event that the marble drawn is red, and let W be the event that the
 
 We draw the following tree diagram.
 
-Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is stated here.
 
 Print page 278.
 
@@ -16499,7 +16920,7 @@ Let us now develop a formula for the conditional probability P(E | F).
 
 Suppose an experiment consists of n equally likely events. Further suppose that there are m elements in F, and c elements in E \cap F, as shown in the following Venn diagram.
 
-Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is disclosed here.
+Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is stated here.
 
 If the event F has occurred, the set of all possible outcomes is no longer the entire sample space, but instead, the subset F. Therefore, we only look at the set F and at nothing outside of F. Since F has m elements, the denominator in the calculation of P(E | F) is m. We may think that the numerator for our conditional probability is the number of elements in E. But clearly we cannot consider the elements of E that are not in F. We can only count the elements of E that are in F, that is, the elements in E \cap F. Therefore,
 
@@ -17668,7 +18089,7 @@ D8-2. Section 8.3: the source sentence 'The is an important result, called
 the Multiplication Rule' is carried as printed (read 'This is').
 D8-3. Exercise 8.1.6: the problem (two marbles drawn from four) does not
 state ordered or unordered; the answer is given as the 6 unordered pairs
-with the ordered count (12) disclosed here.
+with the ordered count (12) stated here.
 D8-4. Review problem 14 (Supreme Court): the problem gives no per-case
 probability model; the answer reads the six cases as independent, each
 favoring the conservatives with probability 5/9 (the conservative share
@@ -19703,7 +20124,7 @@ large power and get the distribution.
 
 T^20 has every row [13/55, 3/11, 27/55]. (The source prints the
 result as "T^20 = [13/55, 3/11, 27/55]", a single row; the
-equilibrium vector is meant — verified by exact recomputation
+equilibrium vector is meant — verified by an exact second computation
 for this edition: [13/55, 3/11, 27/55] times T = itself.)
 
 In the long term, Company A has 13/55 (about 23.64%) of the
@@ -20870,7 +21291,7 @@ Section 10.3 summary box's second point, "V0 T^n = E", and
 Example 10.3.2's display "T^20 = [13/55, 3/11, 27/55]" are the
 book's shorthand for the limiting statements; both are carried
 as printed with a note at the site, and Example 10.3.2's
-equilibrium was verified by exact recomputation.
+equilibrium was verified by an exact second computation.
 
 D10-6 (Review problem 6(a) wording). "What is the probability
 that he handed handoff on the two plays later" is carried with

@@ -1520,7 +1520,7 @@ shown in the figure below.
 carrying only the labels B and A — the corner labels of the route
 diagram; the diagram itself is the 5-by-5 block grid the text
 describes, with A at the lower left corner and B at the upper
-right. Disclosed here; nothing further is carried from the image.]
+right. Stated here; nothing further is carried from the image.]
 
 Print page 246.
 
