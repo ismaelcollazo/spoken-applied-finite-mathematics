@@ -433,7 +433,7 @@ we observed in the previous examples.
 In order for product AB to exist:
 - the number of columns of A must equal the number of rows of B
 - if matrix A has dimension m by n and matrix B has dimension n by p,
-  then the product AB will be a matrix with dimension m by p.
+ then the product AB will be a matrix with dimension m by p.
 
 Matrix multiplication is not commutative: if both matrix products AB
 and BA exist, most of the time AB will not equal BA.
@@ -809,17 +809,17 @@ down to the bottom. We state the Gauss-Jordan method as follows.
 Gauss-Jordan Method
 1. Write the augmented matrix.
 2. Interchange rows if necessary to obtain a non-zero number in the
-   first row, first column.
+ first row, first column.
 3. Use a row operation to get a 1 as the entry in the first row and
-   first column.
+ first column.
 4. Use row operations to make all other entries as zeros in column
-   one.
+ one.
 5. Interchange rows if necessary to obtain a nonzero number in the
-   second row, second column. Use a row operation to make this entry
-   1. Use row operations to make all other entries as zeros in column
-   two.
+ second row, second column. Use a row operation to make this entry
+ 1. Use row operations to make all other entries as zeros in column
+ two.
 6. Repeat step 5 for row 3, column 3. Continue moving along the main
-   diagonal until you reach the last row, or until the number is zero.
+ diagonal until you reach the last row, or until the number is zero.
 
 The final matrix is called the reduced row-echelon form.
 
@@ -922,11 +922,11 @@ Learning objectives. In this section, you will learn to:
 If we consider the intersection of two lines in a plane, three things
 can happen.
 - The lines intersect in exactly one point. This is called an
-  independent system.
+ independent system.
 - The lines are parallel, so they do not intersect. This is called an
-  inconsistent system.
+ inconsistent system.
 - The lines coincide; they intersect at infinitely many points. This
-  is a dependent system.
+ is a dependent system.
 
 The figures below show all three cases. [Figure 2.1 — the chapter's
 single figure (the source's Example2.3.png): a schematic diagram of
@@ -1101,16 +1101,16 @@ We rewrite the parametric solution: x = 5 − 2s + 3t, y = s, z = t.
 
 We summarize our discussion in the following table.
 - If any row of the reduced row-echelon form of the matrix gives a
-  false statement such as 0 = 1, the system is inconsistent and has no
-  solution.
+ false statement such as 0 = 1, the system is inconsistent and has no
+ solution.
 - If the reduced row echelon form has fewer equations than the
-  variables and the system is consistent, then the system has an
-  infinite number of solutions. Remember the rows that contain all
-  zeros are dropped.
+ variables and the system is consistent, then the system has an
+ infinite number of solutions. Remember the rows that contain all
+ zeros are dropped.
 - If a system has an infinite number of solutions, the solution must
-  be expressed in the parametric form.
+ be expressed in the parametric form.
 - The number of arbitrary parameters equals the number of variables
-  minus the number of equations.
+ minus the number of equations.
 
 Print page 58.
 
@@ -1241,9 +1241,9 @@ The Method for Finding the Inverse of a Matrix
 1. Write the augmented matrix [A | I sub n].
 2. Write the augmented matrix in step 1 in reduced row echelon form.
 3. If the reduced row echelon form in 2 is [I sub n | B], then B is
-   the inverse of A.
+ the inverse of A.
 4. If the left side of the row reduced echelon is not an identity
-   matrix, the inverse does not exist.
+ matrix, the inverse does not exist.
 
 ----------------------------------------------------------------------
 EXAMPLE 2.4.3
@@ -1379,17 +1379,17 @@ The Method for Finding the Inverse of a Matrix
 1. Write the augmented matrix [A | I sub n].
 2. Write the augmented matrix in step 1 in reduced row echelon form.
 3. If the reduced row echelon form in 2 is [I sub n | B], then B is
-   the inverse of A.
+ the inverse of A.
 4. If the left side of the row reduced echelon is not an identity
-   matrix, the inverse does not exist.
+ matrix, the inverse does not exist.
 
 The Method for Solving a System of Equations When a Unique Solution
 Exists
 1. Express the system in the matrix equation AX = B.
 2. To solve the equation AX = B, we multiply on both sides by A⁻¹.
-   AX = B
-   A⁻¹AX = A⁻¹B
-   IX = A⁻¹B, where I is the identity matrix.
+ AX = B
+ A⁻¹AX = A⁻¹B
+ IX = A⁻¹B, where I is the identity matrix.
 
 Print page 64.
 
@@ -1442,11 +1442,12 @@ SECTION 2.5 — APPLICATION OF MATRICES IN CRYPTOGRAPHY
 Learning objectives. [The source opens this section by repeating
 Section 2.4's objective sentence — "In this section, we will learn to
 find the inverse of a matrix, if it exists. Later, we will use matrix
-inverses to solve linear systems." — a source duplication, disclosed at this site; the section's own objectives follow.] In this section you will
+inverses to solve linear systems." — a source duplication, disclosed
+here; the section's own objectives follow.] In this section you will
 learn to:
 1. encode a message using matrix multiplication.
 2. decode a coded message using the matrix inverse and matrix
-   multiplication.
+ multiplication.
 
 Encryption dates back approximately 4000 years. Historical accounts
 indicate that the Chinese, Egyptians, Indian, and Greek encrypted
@@ -1658,20 +1659,20 @@ TO ENCODE A MESSAGE
 2. Convert each group into a string of numbers by assigning a number
 Print page 71.
 
-   to each letter of the message. Remember to assign letters to blank
-   spaces.
+ to each letter of the message. Remember to assign letters to blank
+ spaces.
 3. Convert each group of numbers into column matrices.
 4. Convert these column matrices into a new set of column matrices by
-   multiplying them with a compatible square matrix of your choice
-   that has an inverse. This new set of numbers or matrices represents
-   the coded message.
+ multiplying them with a compatible square matrix of your choice
+ that has an inverse. This new set of numbers or matrices represents
+ the coded message.
 [Disclosure: the source numbers this last step "3." a second time —
 its list runs 1, 2, 3, 3. It is step 4 in sequence and is numbered so
 here.]
 
 TO DECODE A MESSAGE
 1. Take the string of coded numbers and multiply it by the inverse of
-   the matrix that was used to encode the message.
+ the matrix that was used to encode the message.
 2. Associate the numbers with their corresponding letters.
 
 Print page 72.
@@ -1804,8 +1805,8 @@ the amount paid by each equals the amount received by each.
 
 Let us say the farmer gets paid x dollars. Let us now look at the
 farmer's expenses. The farmer uses up 40% of his own production, that
-is, of the x dollars he gets paid, he pays himself .40x dollars, he
-pays .40y dollars to the carpenter, and .30z to the tailor. Since the
+is, of the x dollars he gets paid, he pays himself.40x dollars, he
+pays.40y dollars to the carpenter, and.30z to the tailor. Since the
 expenses equal the wages, we get the following equation.
 x = .40x + .40y + .30z.
 In the same manner, we get
@@ -1817,7 +1818,7 @@ The above system can be written as
 row 2: .40, .30, .20; row 3: .20, .30, .50, times the column
 [x | y | z]. [Disclosure: the source's display of this matrix prints
 its row 1, column 3 entry as "30" without the decimal point; the entry
-is .30, as in Example 2.6.1.]
+is.30, as in Example 2.6.1.]
 This system is often referred to as X = AX.
 Simplification results in the system of equations (I − A)X = 0:
 .60x − .40y − .30z = 0
@@ -1985,12 +1986,12 @@ that matrix times the column [250 | 220 | 200], plus the column
 We summarize as follows:
 LEONTIEF'S CLOSED MODEL
 - All consumption is within the industries. There is no external
-  demand.
+ demand.
 - Input = Output
 - X = AX or (I − A)X = 0
 LEONTIEF'S OPEN MODEL
 - In addition to internal consumption, there is an outside demand by
-  the consumer.
+ the consumer.
 - Input = Output
 - X = AX + D or X = (I − A)⁻¹ D
 
@@ -2144,7 +2145,8 @@ and then provide one particular solution.
 [SOURCE DUPLICATION DISCLOSED IN PLACE: problems 10(a) and 10(b) are,
 in the source, the SAME two systems as problems 9(a) and 9(b),
 repeated word for word under a second, nearly identical instruction
-line. The duplication is in the source itself (verified in the source page). It is carried here — not silently deduplicated — and
+line. The duplication is in the source itself (verified in the staged
+page at census). It is carried here — not silently deduplicated — and
 the answers are the same as problem 9's, as recorded there.]
 
 Problem 11. Solve the following systems. If a system has an infinite
@@ -2227,54 +2229,54 @@ row 3: 6, 4, and F is the matrix with row 1: 8, 7; row 2: 6, 7;
 row 3: 6, 5 (sales in hundreds).
 
 1. J + F is the matrix with row 1: 18, 15; row 2: 14, 13; row 3: 12, 9
-   (hundreds). (computed)
+ (hundreds). (computed)
 2. J − F is the matrix with row 1: 2, 1; row 2: 2, −1; row 3: 0, −1
-   (hundreds). (computed)
+ (hundreds). (computed)
 3. With P the column matrix 3, 2 (prices in dollars), (J + F)P is the
-   column matrix 84, 68, 54 — revenue, in hundreds of dollars, of
-   $8,400 at Place I, $6,800 at Place II, and $5,400 at Place III for
-   the two months combined. (computed)
+ column matrix 84, 68, 54 — revenue, in hundreds of dollars, of
+ $8,400 at Place I, $6,800 at Place II, and $5,400 at Place III for
+ the two months combined. (computed)
 4. M = RF is the 1 by 2 matrix 22.9, 21.75 — expected March sales
-   totaling 2,290 hot dogs and 2,175 corn dogs across the three
-   places (the hint's product RF totals the places; sales are in
-   hundreds: 229/10 and 87/4 exactly). (computed)
+ totaling 2,290 hot dogs and 2,175 corn dogs across the three
+ places (the hint's product RF totals the places; sales are in
+ hundreds: 229/10 and 87/4 exactly). (computed)
 5. MP is the 1 by 1 matrix 112.2 — expected total March revenue of
-   $11,220 (exactly 561/5 hundreds of dollars). (computed)
+ $11,220 (exactly 561/5 hundreds of dollars). (computed)
 6. 3A − 2B is the matrix with row 1: 7, 20, −1; row 2: −2, −5, 5;
-   row 3: 0, 10, 1. (computed)
+ row 3: 0, 10, 1. (computed)
 7. AB is the matrix with row 1: 12, 22, 19; row 2: 10, 7, 5; row 3: 9,
-   15, 13. (computed)
+ 15, 13. (computed)
 8. BA is the matrix with row 1: 7, 13, 0; row 2: 7, 18, 15; row 3: 11,
-   23, 7. (computed)
+ 23, 7. (computed)
 9. AB + BA is the matrix with row 1: 19, 35, 19; row 2: 17, 25, 20;
-   row 3: 20, 38, 20. (computed)
+ row 3: 20, 38, 20. (computed)
 10. A squared is the matrix with row 1: 11, 28, 22; row 2: 6, 13, 6;
-    row 3: 8, 20, 15. (computed)
+ row 3: 8, 20, 15. (computed)
 11. 2BC is the column matrix 10, 30, 16. (computed)
 12. 2CD + 3AB is the matrix with row 1: 40, 72, 61; row 2: 38, 33, 23;
-    row 3: 39, 63, 51. (computed)
+ row 3: 39, 63, 51. (computed)
 13. A squared times B is the matrix with row 1: 105, 123, 100; row 2:
-    37, 52, 44; row 3: 73, 87, 71. (computed)
+ 37, 52, 44; row 3: 73, 87, 71. (computed)
 14. EF is the matrix with row 1: ma + nc, mb + nd; row 2: pa + qc,
-    pb + qd. (computed)
+ pb + qd. (computed)
 15. FE is the matrix with row 1: am + bp, an + bq; row 2: cm + dp,
-    cn + dq. (computed)
+ cn + dq. (computed)
 16. GH is the column matrix with entries 3x + 6y + z, y + 3z,
-    2x + 4y + z. (computed)
+ 2x + 4y + z. (computed)
 17. HG does not exist: H is 3 by 1 and G is 3 by 3, so the number of
-    columns of H (1) does not equal the number of rows of G (3); the
-    inner dimensions do not match. (computed)
+ columns of H (1) does not equal the number of rows of G (3); the
+ inner dimensions do not match. (computed)
 18. A is the matrix with row 1: 4, −5; row 2: 5, −6; X is the column
-    matrix x, y; B is the column matrix 6, 7. (computed)
+ matrix x, y; B is the column matrix 6, 7. (computed)
 19. A is the matrix with row 1: 1, −2, 2; row 2: 1, −3, 4; row 3: 1,
-    −2, −3; X is the column matrix x, y, z; B is the column matrix
-    3, 7, −12. (computed)
+ −2, −3; X is the column matrix x, y, z; B is the column matrix
+ 3, 7, −12. (computed)
 20. A is the matrix with row 1: 2, 0, 3; row 2: 3, −2, 0; row 3: 0, 5,
-    2; X is the column matrix x, y, z; B is the column matrix 17, 10,
-    11. (computed)
+ 2; X is the column matrix x, y, z; B is the column matrix 17, 10,
+ 11. (computed)
 21. A is the matrix with row 1: 1, 2, 3, 2; row 2: 1, −2, −1, 0;
-    row 3: 0, 1, −2, 4; row 4: 1, 0, 3, 3; X is the column matrix
-    x, y, z, w; B is the column matrix 14, −5, 9, 15. (computed)
+ row 3: 0, 1, −2, 4; row 4: 1, 0, 3, 3; X is the column matrix
+ x, y, z, w; B is the column matrix 14, −5, 9, 15. (computed)
 
 Answers — Section 2.2.1
 
@@ -2283,219 +2285,219 @@ Answers — Section 2.2.1
 3. x = 2, y = −1, z = 3. (computed)
 4. x = 2, y = −1, z = 4. (computed)
 5. An apple costs $0.40 (2/5 of a dollar) and a banana costs $0.30
-   (3/10 of a dollar). (computed)
+ (3/10 of a dollar). (computed)
 6. One bowl of corn flakes provides 3 grams of protein, one cup of
-   milk 5 grams, and one egg 8 grams. (computed)
+ milk 5 grams, and one egg 8 grams. (computed)
 7. x = 4, y = 3, z = 2, w = 1. (computed)
 8. x = 2, y = 8, z = 1, w = 4. (computed)
 
 Answers — Section 2.3.1
 
 1. Dependent — infinitely many solutions: the second equation is the
-   first divided by 2. Parametric form: x = 4 − 3t, y = t. (computed)
+ first divided by 2. Parametric form: x = 4 − 3t, y = t. (computed)
 2. The two conditions give the same equation (the second is 11 times
-   the digit-sum equation), so the number is not unique: any two-digit
-   number whose digits sum to 9 works — 18, 27, 36, 45, 54, 63, 72,
-   81, and 90. (computed)
+ the digit-sum equation), so the number is not unique: any two-digit
+ number whose digits sum to 9 works — 18, 27, 36, 45, 54, 63, 72,
+ 81, and 90. (computed)
 3. No solution — the system is inconsistent (row reduction gives
-   0 = 35/2 form; the lines are parallel and distinct). (computed)
+ 0 = 35/2 form; the lines are parallel and distinct). (computed)
 4. Infinitely many solutions. Parametric form: x = 2 + t, y = 4 − 2t,
-   z = t. (computed)
+ z = t. (computed)
 5. Infinitely many solutions. Parametric form: x = 3 − (4/7)t,
-   y = −1 + (16/7)t, z = t. (computed)
+ y = −1 + (16/7)t, z = t. (computed)
 6. The system reduces to: nickels = 3t − 6, dimes = 21 − 4t,
-   quarters = t. Nonnegative whole-number solutions require t from 2
-   to 5, giving FOUR solutions (the problem statement says three; the
-   fourth is genuine): (nickels, dimes, quarters) = (0, 13, 2),
-   (3, 9, 3), (6, 5, 4), (9, 1, 5). (computed)
+ quarters = t. Nonnegative whole-number solutions require t from 2
+ to 5, giving FOUR solutions (the problem statement says three; the
+ fourth is genuine): (nickels, dimes, quarters) = (0, 13, 2),
+ (3, 9, 3), (6, 5, 4), (9, 1, 5). (computed)
 7. No — the reports are inconsistent: the system has no solution
-   (row reduction ends in 0 = 1 form). (computed)
+ (row reduction ends in 0 = 1 form). (computed)
 8. Homogeneous and dependent: infinitely many solutions, parametric
-   form x = −3t, y = t, z = t. Three solutions, for example:
-   (0, 0, 0), (−3, 1, 1), (−6, 2, 2). (computed)
+ form x = −3t, y = t, z = t. Three solutions, for example:
+ (0, 0, 0), (−3, 1, 1), (−6, 2, 2). (computed)
 9. y = 3 and x = 6 − z, so with z = t: x = 6 − t, y = 3, z = t. Three
-   solutions, for example: (6, 3, 0), (5, 3, 1), (4, 3, 2).
-   (computed)
+ solutions, for example: (6, 3, 0), (5, 3, 1), (4, 3, 2).
+ (computed)
 10. (a) No solution for every k except k = 10 (the second equation's
-    left side is twice the first's, so consistency needs k = 2 · 5).
-    (b) Infinitely many solutions exactly when k = 10. (computed)
+ left side is twice the first's, so consistency needs k = 2 · 5).
+ (b) Infinitely many solutions exactly when k = 10. (computed)
 11. One equation in three unknowns: infinitely many solutions with
-    two parameters: x = 5 − 3s + t, y = s, z = t. (computed)
+ two parameters: x = 5 − 3s + t, y = s, z = t. (computed)
 12. Two distinct solutions of a linear system would make the whole
-    line through them solutions: if two points satisfy every
-    equation, every point on the line joining them does too (each
-    equation's left side is linear, so it stays constant along the
-    line, equal to the right side). Geometrically, lines and planes
-    meet in a point, not at all, or in a whole line or plane — never
-    in exactly two points. So a linear system has zero, one, or
-    infinitely many solutions. (computed)
+ line through them solutions: if two points satisfy every
+ equation, every point on the line joining them does too (each
+ equation's left side is linear, so it stays constant along the
+ line, equal to the right side). Geometrically, lines and planes
+ meet in a point, not at all, or in a whole line or plane — never
+ in exactly two points. So a linear system has zero, one, or
+ infinitely many solutions. (computed)
 
 Answers — Section 2.4.1
 
 1. Yes — both products equal the 2 by 2 identity:
-   [7, 3 | 2, 1] [1, −3 | −2, 7] = [1, 0 | 0, 1], and the reverse
-   product likewise. (computed)
+ [7, 3 | 2, 1] [1, −3 | −2, 7] = [1, 0 | 0, 1], and the reverse
+ product likewise. (computed)
 2. Yes — both products equal the 3 by 3 identity (verified entry by
-   entry for this edition). (computed)
+ entry for this edition). (computed)
 3. The inverse is the matrix with row 1: 2, 5; row 2: 1, 3.
-   (computed)
+ (computed)
 4. The inverse is the matrix with row 1: 1, 0, −2; row 2: 0, 1, −4;
-   row 3: 0, 0, 1. (computed)
+ row 3: 0, 0, 1. (computed)
 5. The inverse is the matrix with row 1: 1, 2, −1; row 2: −1, −3, 2;
-   row 3: −1, −1, 1. (computed)
+ row 3: −1, −1, 1. (computed)
 6. The inverse is the matrix with row 1: −1, 1/2, 1/2; row 2: 3, −1/2,
-   −3/2; row 3: −1, 0, 1. (computed)
+ −3/2; row 3: −1, 0, 1. (computed)
 7. AX = B with A as in problem 3 and B the column matrix 2, 0.
-   x = 4, y = 2. (computed)
+ x = 4, y = 2. (computed)
 8. AX = B with A as in problem 4 and B the column matrix 8, 8, 3.
-   x = 2, y = −4, z = 3. (computed)
+ x = 2, y = −4, z = 3. (computed)
 9. AX = B with A as in problem 5 and B the column matrix 2, 7, 13.
-   x = 3, y = 3, z = 4. (computed)
+ x = 3, y = 3, z = 4. (computed)
 10. AX = B with A as in problem 6 and B the column matrix 2, 7, 3.
-    x = 3, y = −2, z = 1. (computed)
+ x = 3, y = −2, z = 1. (computed)
 11. An inverse must satisfy AB = BA = I with both products defined
-    and square: a non-square A (say m by n with m ≠ n) gives systems
-    with unequal numbers of equations and unknowns, so the identity
-    cannot be reached from both sides; in system terms, a unique
-    solution for every right-hand side requires exactly as many
-    equations as unknowns. (computed)
+ and square: a non-square A (say m by n with m ≠ n) gives systems
+ with unequal numbers of equations and unknowns, so the identity
+ cannot be reached from both sides; in system terms, a unique
+ solution for every right-hand side requires exactly as many
+ equations as unknowns. (computed)
 12. Use the Gauss-Jordan method instead, which works whether or not
-    A⁻¹ exists. If A has no inverse, the system does not have a
-    unique solution: it has either no solution or infinitely many,
-    which row reduction distinguishes. (computed)
+ A⁻¹ exists. If A has no inverse, the system does not have a
+ unique solution: it has either no solution or infinitely many,
+ which row reduction distinguishes. (computed)
 
 Answers — Section 2.5.1 (coded messages are read as number strings in
 groups, as in the section)
 
 1. WATCH OUT encodes, in pairs, as: 71 24, 66 23, 78 35, 87 36,
-   114 47 — the string 71, 24, 66, 23, 78, 35, 87, 36, 114, 47.
-   (computed)
+ 114 47 — the string 71, 24, 66, 23, 78, 35, 87, 36, 114, 47.
+ (computed)
 2. HELP IS ON THE WAY encodes as: 34, 13, 68, 28, 99, 36, 111, 46,
-   73, 29, 121, 47, 34, 13, 127, 50, 53, 26. (computed)
+ 73, 29, 121, 47, 34, 13, 127, 50, 53, 26. (computed)
 3. The message decodes to: RETURN HOME (with the final space the
-   instructions anticipate). (computed)
+ instructions anticipate). (computed)
 4. The message decodes to: YOU ARE RIGHT (with a final space).
-   (computed)
+ (computed)
 5. LUCK IS ON YOUR SIDE encodes, in triplets, as: 12, 51, 9, 11, 67,
-   2, 19, 95, 4, 14, 105, −11, 15, 87, −3, 27, 91, 18, 4, 67, −23
-   (the message is padded with one final space to complete the last
-   triplet). (computed)
+ 2, 19, 95, 4, 14, 105, −11, 15, 87, −3, 27, 91, 18, 4, 67, −23
+ (the message is padded with one final space to complete the last
+ triplet). (computed)
 6. MAY THE FORCE BE WITH YOU encodes as: 13, 77, −12, 27, 90, 19, 5,
-   49, −1, 15, 54, 12, 5, 41, 3, 5, 83, −18, 9, 54, 1, 27, 109, 12,
-   21, 123, −6 (padded with two final spaces). (computed)
+ 49, −1, 15, 54, 12, 5, 41, 3, 5, 83, −18, 9, 54, 1, 27, 109, 12,
+ 21, 123, −6 (padded with two final spaces). (computed)
 7. The message decodes to: HEAD FOR THE HILLS. (computed)
 8. The message decodes to: LOOK BEFORE YOU LEAP (with a final space).
-   (computed)
+ (computed)
 
 Answers — Section 2.6.1
 
 1. Homogeneous with infinitely many solutions: x = t, y = −2t, z = t.
-   (computed)
+ (computed)
 2. Homogeneous with infinitely many solutions: x = (5/2)t,
-   y = (3/2)t, z = t. (computed)
+ y = (3/2)t, z = t. (computed)
 3. Closed model: Chris's pay x and Ed's pay y satisfy x = (5/4)y.
-   Keeping the total at the agreed $2,000 (about $1,000 each): Chris
-   gets 10000/9 dollars, about $1,111.11, and Ed gets 8000/9 dollars,
-   about $888.89. (computed)
+ Keeping the total at the agreed $2,000 (about $1,000 each): Chris
+ gets 10000/9 dollars, about $1,111.11, and Ed gets 8000/9 dollars,
+ about $888.89. (computed)
 4. Closed model ratios: Chris : Ed : Paul = 26 : 30 : 23 (that is,
-   Chris = (26/23)t, Ed = (30/23)t, Paul = t). Scaled so the three
-   total $3,000 (about $1,000 each): Chris about $987.34, Ed about
-   $1,139.24, Paul about $873.42. (computed)
+ Chris = (26/23)t, Ed = (30/23)t, Paul = t). Scaled so the three
+ total $3,000 (about $1,000 each): Chris about $987.34, Ed about
+ $1,139.24, Paul about $873.42. (computed)
 5. X is the column matrix 13875/44, 16875/44, 19375/44 — about
-   315.34, 383.52, 440.34. (computed)
+ 315.34, 383.52, 440.34. (computed)
 6. X is the column matrix 25350/311, 84225/622, 86425/622 — about
-   81.51, 135.41, 138.94. (computed)
+ 81.51, 135.41, 138.94. (computed)
 7. Total production: food $11,500,000/57, about $201,754.39; building
-   $17,500,000/57, about $307,017.54. (computed)
+ $17,500,000/57, about $307,017.54. (computed)
 8. Total production, in millions of dollars: food 1,202,000/3897
-   million, about $308.44 million; building 1,694,000/3897 million,
-   about $434.69 million; clothing 518,000/1299 million, about
-   $398.77 million. (computed)
+ million, about $308.44 million; building 1,694,000/3897 million,
+ about $434.69 million; clothing 518,000/1299 million, about
+ $398.77 million. (computed)
 9. A is the matrix with row 1: 3/10, 1/12, 2/11; row 2: 1/5, 1/4,
-   2/11; row 3: 1/10, 1/12, 3/11 — in decimals, row 1: .3000, .0833,
-   .1818; row 2: .2000, .2500, .1818; row 3: .1000, .0833, .2727.
-   (computed)
+ 2/11; row 3: 1/10, 1/12, 3/11 — in decimals, row 1: .3000, .0833,
+ .1818; row 2: .2000, .2500, .1818; row 3: .1000, .0833, .2727.
+ (computed)
 10. Total output X is the column matrix 1400/9, 192, 1628/9 — about
-    155.56, 192.00, 180.89. The internal use AX is the column matrix
-    860/9, 112, 728/9 — about 95.56, 112.00, 80.89 (and X − AX =
-    60, 80, 100, the new demand, as a check). (computed)
+ 155.56, 192.00, 180.89. The internal use AX is the column matrix
+ 860/9, 112, 728/9 — about 95.56, 112.00, 80.89 (and X − AX =
+ 60, 80, 100, the new demand, as a check). (computed)
 
 Answers — Section 2.7 (Chapter Review)
 
 1. (a) The 2 by 3 matrix with row 1 (Supplement A): 1000, 400, 15;
-   row 2 (Supplement B): 800, 500, 20.
-   (b) The row matrix 30, 50.
-   (c) The product is the row matrix 70,000, 37,000, 1,450: the two
-   bottles together contain 70,000 mg of calcium, 37,000 mg of
-   magnesium, and 1,450 mg of zinc. (computed)
+ row 2 (Supplement B): 800, 500, 20.
+ (b) The row matrix 30, 50.
+ (c) The product is the row matrix 70,000, 37,000, 1,450: the two
+ bottles together contain 70,000 mg of calcium, 37,000 mg of
+ magnesium, and 1,450 mg of zinc. (computed)
 2. (a) (1/2)(A + B) is the matrix with row 1: 2, 1, 1; row 2: 2, 1, −1.
-   (b) As printed, "3A = 2B" is an equation, and it is false: 3A is
-   the matrix with row 1: 3, −3, 9; row 2: 9, −6, 3, while 2B is the
-   matrix with row 1: 6, 6, −2; row 2: 2, 8, −6. The two are not
-   equal; both are given here so the printed item is answered either
-   way it is read. (computed)
+ (b) As printed, "3A = 2B" is an equation, and it is false: 3A is
+ the matrix with row 1: 3, −3, 9; row 2: 9, −6, 3, while 2B is the
+ matrix with row 1: 6, 6, −2; row 2: 2, 8, −6. The two are not
+ equal; both are given here so the printed item is answered either
+ way it is read. (computed)
 3. (a) 2(C − D) is the matrix with row 1: −2, 8, 0; row 2: −2, 4, 6;
-   row 3: −4, 6, 6.
-   (b) C − 3D is the matrix with row 1: −5, 10, 2; row 2: −7, 4, 7;
-   row 3: −8, 9, 7. (computed)
+ row 3: −4, 6, 6.
+ (b) C − 3D is the matrix with row 1: −5, 10, 2; row 2: −7, 4, 7;
+ row 3: −8, 9, 7. (computed)
 4. (a) 2EF is the matrix with row 1: 2, −2, 4; row 2: 14, 16, −22;
-   row 3: 8, 10, −14.
-   (b) 3FE is the matrix with row 1: 9, −3; row 2: 6, −3. (computed)
+ row 3: 8, 10, −14.
+ (b) 3FE is the matrix with row 1: 9, −3; row 2: 6, −3. (computed)
 5. (a) 2GH is the matrix with row 1: 2a − 2c + 6e, 2b − 2d + 6f;
-   row 2: 6a + 4c + 2e, 6b + 4d + 2f.
-   (b) HG is the matrix with row 1: a + 3b, −a + 2b, 3a + b; row 2:
-   c + 3d, −c + 2d, 3c + d; row 3: e + 3f, −e + 2f, 3e + f.
-   (computed)
+ row 2: 6a + 4c + 2e, 6b + 4d + 2f.
+ (b) HG is the matrix with row 1: a + 3b, −a + 2b, 3a + b; row 2:
+ c + 3d, −c + 2d, 3c + d; row 3: e + 3f, −e + 2f, 3e + f.
+ (computed)
 6. (a) x = 2, y = 1, z = −1.
-   (b) x = 3, y = 2, z = 1.
-   (c) An apple costs $0.50 (1/2), a banana $0.30 (3/10), and an
-   orange $0.40 (2/5). (computed)
+ (b) x = 3, y = 2, z = 1.
+ (c) An apple costs $0.50 (1/2), a banana $0.30 (3/10), and an
+ orange $0.40 (2/5). (computed)
 7. (a) Infinitely many solutions: the reduced form gives x + z = 6
-   and y = 0, so x = 6 − t, y = 0, z = t. One particular solution:
-   (6, 0, 0). (computed)
-   (b) No solution — the system is inconsistent. (computed)
+ and y = 0, so x = 6 − t, y = 0, z = t. One particular solution:
+ (6, 0, 0). (computed)
+ (b) No solution — the system is inconsistent. (computed)
 8. With quarters = t, the system reduces to dimes = 24 − 4t and
-   nickels = 3t − 12. Nonnegative whole-number solutions require
-   t = 4, 5, 6, giving (nickels, dimes, quarters) = (0, 8, 4),
-   (3, 4, 5), (6, 0, 6). All possible solutions are those three.
-   (computed)
+ nickels = 3t − 12. Nonnegative whole-number solutions require
+ t = 4, 5, 6, giving (nickels, dimes, quarters) = (0, 8, 4),
+ (3, 4, 5), (6, 0, 6). All possible solutions are those three.
+ (computed)
 9. (a) Homogeneous, infinitely many solutions: x = (1/2)t, y = t,
-   z = t. One particular solution: (1, 2, 2).
-   (b) No solution — the system is inconsistent. (computed)
+ z = t. One particular solution: (1, 2, 2).
+ (b) No solution — the system is inconsistent. (computed)
 10. Identical to problem 9 by the source's duplication (disclosed at
-    the problem): (a) x = (1/2)t, y = t, z = t, e.g. (1, 2, 2);
-    (b) no solution. (computed)
+ the problem): (a) x = (1/2)t, y = t, z = t, e.g. (1, 2, 2);
+ (b) no solution. (computed)
 11. Identical to problems 9 and 10 by the source's triplication
-    (disclosed at the problem): (a) x = (1/2)t, y = t, z = t, e.g.
-    (1, 2, 2); (b) no solution. (computed)
+ (disclosed at the problem): (a) x = (1/2)t, y = t, z = t, e.g.
+ (1, 2, 2); (b) no solution. (computed)
 12. (a) The inverse is the matrix with row 1: 5, −3; row 2: −3, 2.
-    (b) The inverse is the matrix with row 1: 1, −2, 1; row 2: −1, 1,
-    0; row 3: 1, 1, −1. (computed)
+ (b) The inverse is the matrix with row 1: 1, −2, 1; row 2: −1, 1,
+ 0; row 3: 1, 1, −1. (computed)
 13. (a) x = −1, y = 4, z = 2.
-    (b) DISCLOSED SOURCE DEFECT: the first equation's right-hand side
-    is garbled in the source — the printed system reads "2x + 3y − z
-    + w = " with no legible value, and a stray "= 0" trails the
-    fourth equation. The remaining equations are x − z = 4,
-    x − 2y + z = 0, y − 2z + w = −11. Solving with the first
-    equation's right-hand side called r gives x = (19 + r)/5,
-    y = (9 + r)/5, z = (r − 1)/5, w = (r − 66)/5; under the natural
-    completion r = 0, the solution is x = 19/5, y = 9/5, z = −1/5,
-    w = −66/5. The answer is given in this disclosed parametric-in-r
-    form rather than guessed silently. (computed)
+ (b) DISCLOSED SOURCE DEFECT: the first equation's right-hand side
+ is garbled in the source — the printed system reads "2x + 3y − z
+ + w = " with no legible value, and a stray "= 0" trails the
+ fourth equation. The remaining equations are x − z = 4,
+ x − 2y + z = 0, y − 2z + w = −11. Solving with the first
+ equation's right-hand side called r gives x = (19 + r)/5,
+ y = (9 + r)/5, z = (r − 1)/5, w = (r − 66)/5; under the natural
+ completion r = 0, the solution is x = 19/5, y = 9/5, z = −1/5,
+ w = −66/5. The answer is given in this disclosed parametric-in-r
+ form rather than guessed silently. (computed)
 14. (a) TAKE IT AND RUN encodes, in triplets, as: 22, 33, 1, 59, 68,
-    27, 74, 75, 27, 22, 49, 4, 60, 74, 21.
-    (b) GET OUT QUICK encodes as: 17, 37, 5, 57, 78, 15, 74, 91, 27,
-    39, 42, 9, 65, 92, 27 (padded with one final space). (computed)
+ 27, 74, 75, 27, 22, 49, 4, 60, 74, 21.
+ (b) GET OUT QUICK encodes as: 17, 37, 5, 57, 78, 15, 74, 91, 27,
+ 39, 42, 9, 65, 92, 27 (padded with one final space). (computed)
 15. (a) The message decodes to: NO PAIN NO GAIN.
-    (b) The message decodes to: GO FOR THE GOLD. (computed)
+ (b) The message decodes to: GO FOR THE GOLD. (computed)
 16. Closed model: the hours satisfy Chris = (40/33)t, Bob = (12/11)t,
-    Matt = t — ratios Chris : Bob : Matt = 40 : 36 : 33. Scaled so
-    the three total 99 hours (about 33 each): Chris about 36.33
-    hours, Bob about 32.70 hours, Matt about 29.97 hours. (computed)
+ Matt = t — ratios Chris : Bob : Matt = 40 : 36 : 33. Scaled so
+ the three total 99 hours (about 33 each): Chris about 36.33
+ hours, Bob about 32.70 hours, Matt about 29.97 hours. (computed)
 17. Open model with demand (tutoring) 12, 12, 10 hours: total hours
-    X is the column matrix 580/17, 290/9, 3595/102 — Chris about
-    34.12 hours, Bob about 32.22 hours, Matt about 35.25 hours.
-    (computed)
+ X is the column matrix 580/17, 290/9, 3595/102 — Chris about
+ 34.12 hours, Bob about 32.22 hours, Matt about 35.25 hours.
+ (computed)
 
 ======================================================================
 
@@ -2517,7 +2519,7 @@ prose. Section 2.5 carries no tagged key terms in the source.]
 
 ======================================================================
 
-DISCLOSURES AND SOURCE-DEFECT REGISTER — CHAPTER 2
+NOTES AND SOURCE-DEFECT REGISTER — CHAPTER 2
 
 What was carried: all prose of the chapter landing page and Sections
 2.1–2.6; all 36 worked examples step by step (2.1: 12, 2.2: 5, 2.3: 5,
@@ -2531,54 +2533,58 @@ and marked "(computed)" — no answer key exists in the source.
 
 Figure 2.1 (Section 2.3's Example2.3.png): a schematic three-panel
 diagram of the independent / inconsistent / dependent cases. It is
-not backed by a function or data, so no figure narration applies: the edition describes it from the three cases
+not backed by a function or data, so no figure readings applies
+: the edition describes it from the three cases
 the prose itself states, in place, and claims nothing from the pixels
 beyond them. No figure audio is owed for it beyond the page audio,
 where the description is read as part of the page text.
 
 Source defects disclosed in place (register):
-D2-1. Chapter overview: Section 2.5's summary repeats Section 2.4's
-  sentence word for word (carried as printed; disclosed at the
-  overview and again in Section 2.5).
-D2-2. Example 2.1.8, solution (a): the prose names F's second column
-  as [1 | −2]; the column is [−1 | 2] and the source's own computation
-  uses it correctly (disclosed in place; computation governs).
-D2-3. Section 2.3.1, problem 6: the statement asks for "all three
-  solutions"; the system has four — all four are given in the
-  answers, with the discrepancy disclosed at the problem and here.
-D2-4. Example 2.4.6: the source's matrix-equation display prints a
-  minus sign for the equals sign, and its multiplication display
-  prints the coefficient matrix with the −1 entries as 1's (disclosed
-  in place; the stated system and solution are the source's and are
-  correct).
-D2-5. Section 2.5, TO ENCODE summary: the steps are numbered 1, 2, 3,
-  3 in the source; the fourth step is numbered 4 here and the defect
-  disclosed in place.
-D2-6. Example 2.6.1: the prose sends the carpenter's last 30% "to the
-  carpenter" and the tailor's last 20% "to the tailor"; the source's
-  table (which the matrix follows) sends them to the tailor and the
-  carpenter respectively (disclosed in place; table governs).
-D2-7. Example 2.6.2: the X = AX display prints the entry .30 as "30"
-  (disclosed in place).
-D2-8. Section 2.7, problems 9, 10, 11: the same pair of systems is
-  printed THREE times in the source under three near-identical
-  instruction lines (verified against the source page's list structure at conversion; an earlier working note suspected a duplication — conversion confirms a triplication). Carried in full at all three slots —
-  never silently deduplicated — and disclosed at problems 10 and 11.
-D2-9. Section 2.7, problem 13(b): the first equation's right-hand
-  side is garbled/illegible in the source (a stray "= 0" trails the
-  fourth equation). The answer is given in parametric-in-r form with
-  the natural completion r = 0 also stated; nothing was guessed
-  silently.
-D2-10. Section 2.7, problem 2(b): printed as the equation "3A = 2B",
-  which is false as an equation; both 3A and 2B are given in the
-  answers so the item is answered either way it is read.
-D2-11. Section 2.5.1, problem 7: the coded string prints spaced minus
-  signs ("47 - 2", "102 -12"); read as negative numbers in groups of
-  three it decodes to clean English (HEAD FOR THE HILLS), confirming
-  the reading; disclosed at the problem.
-D2-12. Example 2.6.3's closing sentence prints the tailor's output as
-  $84.813 against the computed column's 84.8138 (carried as printed;
-  the verification note in the example records the exact value).
+Defect 2.1. Chapter overview: Section 2.5's summary repeats Section 2.4's
+ sentence word for word (carried as printed; disclosed at the
+ overview and again in Section 2.5).
+Defect 2.2. Example 2.1.8, solution (a): the prose names F's second column
+ as [1 | −2]; the column is [−1 | 2] and the source's own computation
+ uses it correctly (disclosed in place; computation governs).
+Defect 2.3. Section 2.3.1, problem 6: the statement asks for "all three
+ solutions"; the system has four — all four are given in the
+ answers, with the discrepancy disclosed at the problem and here.
+Defect 2.4. Example 2.4.6: the source's matrix-equation display prints a
+ minus sign for the equals sign, and its multiplication display
+ prints the coefficient matrix with the −1 entries as 1's (disclosed
+ in place; the stated system and solution are the source's and are
+ correct).
+Defect 2.5. Section 2.5, TO ENCODE summary: the steps are numbered 1, 2, 3,
+ 3 in the source; the fourth step is numbered 4 here and the defect
+ disclosed in place.
+Defect 2.6. Example 2.6.1: the prose sends the carpenter's last 30% "to the
+ carpenter" and the tailor's last 20% "to the tailor"; the source's
+ table (which the matrix follows) sends them to the tailor and the
+ carpenter respectively (disclosed in place; table governs).
+Defect 2.7. Example 2.6.2: the X = AX display prints the entry.30 as "30"
+ (disclosed in place).
+Defect 2.8. Section 2.7, problems 9, 10, 11: the same pair of systems is
+ printed THREE times in the source under three near-identical
+ instruction lines (verified against the staged page's list
+ structure at conversion; the census flag in the run-8 addendum
+ suspected a duplication at flat-dump entries 20/21 — conversion
+ confirms a triplication). Carried in full at all three slots —
+ never silently deduplicated — and disclosed at problems 10 and 11.
+Defect 2.9. Section 2.7, problem 13(b): the first equation's right-hand
+ side is garbled/illegible in the source (a stray "= 0" trails the
+ fourth equation). The answer is given in parametric-in-r form with
+ the natural completion r = 0 also stated; nothing was guessed
+ silently.
+Defect 2.10. Section 2.7, problem 2(b): printed as the equation "3A = 2B",
+ which is false as an equation; both 3A and 2B are given in the
+ answers so the item is answered either way it is read.
+Defect 2.11. Section 2.5.1, problem 7: the coded string prints spaced minus
+ signs ("47 - 2", "102 -12"); read as negative numbers in groups of
+ three it decodes to clean English (HEAD FOR THE HILLS), confirming
+ the reading; disclosed at the problem.
+Defect 2.12. Example 2.6.3's closing sentence prints the tailor's output as
+ $84.813 against the computed column's 84.8138 (carried as printed;
+ the verification note in the example records the exact value).
 
 Verification notes: every reduced row-echelon form the source prints
 in Sections 2.3 and 2.6 and every inverse and Leontief result quoted

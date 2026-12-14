@@ -6,7 +6,10 @@ About this edition: This is a complete spoken-math conversion of Chapter 3.
 Equations are given in spoken words first, with the compact printed notation
 after in parentheses. Every worked example is carried step by step, every
 table row by row, and the complete exercise sets are included, with all
-answers separated to the end of the edition. The feasibility-region graphs are computed exactly (rational arithmetic) from the constraint data; each graph reading below was computed from that data, not copied from the picture. Audio readings of every graph reading are available as the
+answers separated to the end of the edition. The feasibility-region graphs
+are read by an exact linear-programming engine (rational arithmetic); each
+graph reading below was computed from the constraint data, not copied from
+the picture. Audio readings of every graph reading are available as the
 companion MP3 files named Finite_Math_Ch3_Graph_<example>.mp3.
 Disclosures about anything not carried appear at the very end.
 
@@ -36,7 +39,9 @@ solutions is depicted in yellow and forms a polygon, a 2-dimensional
 polytope. The linear cost function is represented by the red line and the
 arrow: the red line is a level set of the cost function, and the arrow
 indicates the direction in which we are optimizing. (Caption as printed in
-the source; image credit CC0, Ylloh via Wikipedia.) This is a schematic illustration; every data-backed graph in this chapter is read in full where it occurs.
+the source; image credit CC0, Ylloh via Wikipedia.) This is a schematic
+illustration; the engine reads graphs backed by data, and every data-backed
+graph in this chapter is read in full where it occurs.
 
 ======================================================================
 Print page 85.
@@ -141,18 +146,18 @@ which satisfies the inequality part of the constraint. A test point is used
 to determine which portion of the plane to shade to satisfy the inequality.
 Any point on the plane that is not on the line can be used as a test point.
 - If the test point satisfies the inequality, then the region of the plane
-  that satisfies the inequality is the region that contains the test point.
+ that satisfies the inequality is the region that contains the test point.
 - If the test point does not satisfy the inequality, then the region that
-  satisfies the inequality lies on the opposite side of the line from the
-  test point.
+ satisfies the inequality lies on the opposite side of the line from the
+ test point.
 
 In the graph below, after the lines representing the constraints were
 graphed using an appropriate method from Chapter 1, the point (0, 0) was
 used as a test point to determine that:
 - (0, 0) satisfies the constraint x + y ≤ 12 because 0 + 0 < 12 (zero plus
-  zero is less than twelve);
+ zero is less than twelve);
 - (0, 0) satisfies the constraint 2x + y ≤ 16 because 2(0) + 0 < 16 (two
-  times zero, plus zero, is less than sixteen).
+ times zero, plus zero, is less than sixteen).
 Therefore, in this example, we shade the region that is below and to the
 left of both constraint lines, but also above the x-axis and to the right
 of the y-axis, in order to further satisfy the constraints x ≥ 0 and y ≥ 0.
@@ -160,10 +165,10 @@ of the y-axis, in order to further satisfy the constraints x ≥ 0 and y ≥ 0.
 Figure for Example 3.1.1 (source figure file Example3.1.1.png). The printed
 figure shows the two constraint lines labeled "2x + y = 16" and "x + y = 12",
 with the shaded feasibility region and the labeled corners (0, 12), (4, 8),
-and (8, 0). The computed reading of the same constraint system follows; it
+and (8, 0). The engine reading of the same constraint system follows; it
 agrees with the printed figure on every labeled corner and line.
 
-GRAPH READING (computed exactly from the constraints):
+GRAPH READING (computed by the LP engine from the constraints):
 Figure 3.1. Example 3.1.1. Feasible region for the two-jobs income problem. The region is defined by four constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is less than or equal to twelve. Its boundary line crosses the x-axis at twelve and crosses the y-axis at twelve. The line falls as x increases. Constraint four: two x plus y is less than or equal to sixteen. Its boundary line crosses the x-axis at eight and crosses the y-axis at sixteen. The line falls as x increases. The feasible region is a quadrilateral. Its corner points, going around the boundary, are (zero, zero), (eight, zero), (four, eight), (zero, twelve). The region is bounded; it closes completely. The objective, I equals forty x plus thirty y, takes these values at the corners: at (zero, zero) it equals zero; at (eight, zero) it equals three hundred twenty; at (four, eight) it equals four hundred; at (zero, twelve) it equals three hundred sixty. The objective is maximized at the corner (four, eight), where it equals four hundred.
 
 Print page 87.
@@ -241,9 +246,10 @@ constraints are satisfied.
 Figure for Example 3.1.2 (source figure file Example3.1.2.png). The printed
 figure shows the lines labeled "2x + y = 12", "x + 2y = 12", and "x + y = 7",
 with the shaded feasibility region and the labeled corners (0, 0), (0, 6),
-(2, 5), (5, 2), and (6, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on every labeled corner and line.
+(2, 5), (5, 2), and (6, 0). The engine reading of the same constraint system
+follows; it agrees with the printed figure on every labeled corner and line.
 
-GRAPH READING (computed exactly from the constraints):
+GRAPH READING (computed by the LP engine from the constraints):
 Figure 3.2. Example 3.1.2. Feasible region for the gadgets profit problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is less than or equal to seven. Its boundary line crosses the x-axis at seven and crosses the y-axis at seven. The line falls as x increases. Constraint four: x plus two y is less than or equal to twelve. Its boundary line crosses the x-axis at twelve and crosses the y-axis at six. The line falls as x increases. Constraint five: two x plus y is less than or equal to twelve. Its boundary line crosses the x-axis at six and crosses the y-axis at twelve. The line falls as x increases. The feasible region is a pentagon. Its corner points, going around the boundary, are (zero, zero), (six, zero), (five, two), (two, five), (zero, six). The region is bounded; it closes completely. The objective, P equals twenty x plus thirty y, takes these values at the corners: at (zero, zero) it equals zero; at (six, zero) it equals one hundred twenty; at (five, two) it equals one hundred sixty; at (two, five) it equals one hundred ninety; at (zero, six) it equals one hundred eighty. The objective is maximized at the corner (two, five), where it equals one hundred ninety.
 
 Since the extreme value of the objective function always takes place at the
@@ -271,7 +277,7 @@ gadgets daily to obtain the maximum profit of $190.
 So far we have focused on "standard maximization problems" in which:
 - The objective function is to be maximized.
 - All constraints are of the form ax + by ≤ c (a x plus b y is less than or
-  equal to c).
+ equal to c).
 - All variables are constrained to be non-negative (x ≥ 0, y ≥ 0).
 
 We will next consider an example where that is not the case. Our next
@@ -295,9 +301,10 @@ The graph is shown below.
 Figure for Example 3.1.3 (source figure file Example3.1.3.png). The printed
 figure shows the lines labeled "2x + y = 6", "x + 2y = 6", and "x + y = 1",
 with the shaded feasibility region and the labeled corners (0, 3), (2, 2),
-(0, 1), (1, 0), and (3, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on every labeled corner and line.
+(0, 1), (1, 0), and (3, 0). The engine reading of the same constraint system
+follows; it agrees with the printed figure on every labeled corner and line.
 
-GRAPH READING (computed exactly from the constraints):
+GRAPH READING (computed by the LP engine from the constraints):
 Print page 89.
 Figure 3.3. Example 3.1.3. Feasible region for the mixed-constraints problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: x plus y is greater than or equal to one. Its boundary line crosses the x-axis at one and crosses the y-axis at one. The line falls as x increases. Constraint four: x plus two y is less than or equal to six. Its boundary line crosses the x-axis at six and crosses the y-axis at three. The line falls as x increases. Constraint five: two x plus y is less than or equal to six. Its boundary line crosses the x-axis at three and crosses the y-axis at six. The line falls as x increases. The feasible region is a pentagon. Its corner points, going around the boundary, are (zero, one), (one, zero), (three, zero), (two, two), (zero, three). The region is bounded; it closes completely. The objective, P equals ten x plus fifteen y, takes these values at the corners: at (zero, one) it equals fifteen; at (one, zero) it equals ten; at (three, zero) it equals thirty; at (two, two) it equals fifty; at (zero, three) it equals forty-five. The objective is maximized at the corner (two, two), where it equals fifty.
 
@@ -352,21 +359,21 @@ printed figure shows the Example 3.1.2 feasibility region (lines labeled
 corner the moving line touches is (2, 5). In maximization problems, as the
 line is being moved away from the origin, this optimum point is the
 farthest critical point. The underlying region is the Example 3.1.2 region,
-whose full computed reading appears with that example above.
+whose full engine reading appears with that example above.
 
 Print page 91.
 We summarize — The Maximization Linear Programming Problems:
 1. Write the objective function.
 2. Write the constraints. For the standard maximization linear programming
-   problems, constraints are of the form ax + by ≤ c. Since the variables
-   are non-negative, we include the constraints x ≥ 0; y ≥ 0.
+ problems, constraints are of the form ax + by ≤ c. Since the variables
+ are non-negative, we include the constraints x ≥ 0; y ≥ 0.
 3. Graph the constraints.
 4. Shade the feasibility region.
 5. Find the corner points.
 6. Determine the corner point that gives the maximum value. This is done by
-   finding the value of the objective function at each corner point. This
-   can also be done by moving the line associated with the objective
-   function.
+ finding the value of the objective function at each corner point. This
+ can also be done by moving the line associated with the objective
+ function.
 
 ======================================================================
 Print page 92.
@@ -488,12 +495,13 @@ shaded the feasibility region, where all constraints are satisfied.
 Figure for Example 3.2.1 (source figure file Example3.2.1.png). The printed
 figure shows the lines labeled "x = 1", "y = 1", and "20x + 30y = 110", with
 the shaded unbounded feasibility region extending up and to the right, and
-the labeled corners (1, 3) and (4, 1). The computed reading of the same constraint system follows; it agrees with the printed figure on every
+the labeled corners (1, 3) and (4, 1). The engine reading of the same
+constraint system follows; it agrees with the printed figure on every
 labeled corner and line, and it also states what the picture shows but the
 text does not say in so many words: the non-negativity constraints x ≥ 0
 and y ≥ 0 are redundant here, because x ≥ 1 and y ≥ 1 are stronger.
 
-GRAPH READING (computed exactly from the constraints):
+GRAPH READING (computed by the LP engine from the constraints):
 Figure 3.4. Example 3.2.1. Feasible region for the paper-grading cost problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. The constraint x is greater than or equal to zero does not cut the region any further; no corner lies on its boundary line, so it is redundant. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. The constraint y is greater than or equal to zero does not cut the region any further; no corner lies on its boundary line, so it is redundant. Constraint three: x is greater than or equal to one. Its boundary line is vertical; it crosses the x-axis at one and does not cross the y-axis. Constraint four: y is greater than or equal to one. Its boundary line is horizontal; it crosses the y-axis at one and does not cross the x-axis. Constraint five: twenty x plus thirty y is greater than or equal to one hundred ten. Its boundary line crosses the x-axis at eleven halves and crosses the y-axis at eleven thirds. The line falls as x increases. The feasible region is unbounded, with two corner points. Its corner points, going along the boundary, are (one, three), (four, one). From the corner (one, three), the boundary runs straight up, with x staying the same and y increasing without end. From the corner (four, one), the boundary runs straight to the right, with y staying the same and x increasing without end. The region is unbounded; it does not close completely. The objective, C equals fifteen x plus twenty-five y, takes these values at the corners: at (one, three) it equals ninety; at (four, one) it equals eighty-five. The objective is minimized at the corner (four, one), where it equals eighty-five.
 
 If we used test point (0, 0) that does not lie on any of the constraints,
@@ -584,10 +592,11 @@ Figure for Example 3.2.2 (source figure file Example3.2.3.png). The printed
 figure shows the lines labeled "60x + 40y = 960", "2x + 2y = 40", and
 "x + 2y = 25" — the last is the protein line 8x + 16y = 200 divided through
 by 8, the same line — with the shaded unbounded feasibility region and the
-labeled corners (0, 24), (8, 12), (15, 5), and (25, 0). The computed reading of the same constraint system follows; it agrees with the printed figure on
+labeled corners (0, 24), (8, 12), (15, 5), and (25, 0). The engine reading
+of the same constraint system follows; it agrees with the printed figure on
 every labeled corner and line.
 
-GRAPH READING (computed exactly from the constraints):
+GRAPH READING (computed by the LP engine from the constraints):
 Figure 3.5. Example 3.2.2. Feasible region for the pasta and tofu diet problem. The region is defined by five constraints. Constraint one: x is greater than or equal to zero. Its boundary line is the y-axis itself. Constraint two: y is greater than or equal to zero. Its boundary line is the x-axis itself. Constraint three: eight x plus sixteen y is greater than or equal to two hundred. Its boundary line crosses the x-axis at twenty-five and crosses the y-axis at twenty-five halves. The line falls as x increases. Constraint four: sixty x plus forty y is greater than or equal to nine hundred sixty. Its boundary line crosses the x-axis at sixteen and crosses the y-axis at twenty-four. The line falls as x increases. Constraint five: two x plus two y is greater than or equal to forty. Its boundary line crosses the x-axis at twenty and crosses the y-axis at twenty. The line falls as x increases. The feasible region is unbounded, with four corner points. Its corner points, going along the boundary, are (zero, twenty-four), (eight, twelve), (fifteen, five), (twenty-five, zero). From the corner (zero, twenty-four), the boundary runs straight up, with x staying the same and y increasing without end. From the corner (twenty-five, zero), the boundary runs straight to the right, with y staying the same and x increasing without end. The region is unbounded; it does not close completely. The objective, C equals sixty x plus fifty y, takes these values at the corners: at (zero, twenty-four) it equals one thousand two hundred; at (eight, twelve) it equals one thousand eighty; at (fifteen, five) it equals one thousand one hundred fifty; at (twenty-five, zero) it equals one thousand five hundred. The objective is minimized at the corner (eight, twelve), where it equals one thousand eighty.
 
 Print page 96.
@@ -617,22 +626,22 @@ and Tofu 12 days.
 We must be aware that in some cases, a linear program may not have an
 optimal solution.
 - A linear program can fail to have an optimal solution if there is not a
-  feasibility region. If the inequality constraints are not compatible,
-  there may not be a region in the graph that satisfies all the constraints.
-  If the linear program does not have a feasible solution satisfying all
-  constraints, then it cannot have an optimal solution.
+ feasibility region. If the inequality constraints are not compatible,
+ there may not be a region in the graph that satisfies all the constraints.
+ If the linear program does not have a feasible solution satisfying all
+ constraints, then it cannot have an optimal solution.
 - A linear program can fail to have an optimal solution if the feasibility
-  region is unbounded. The two minimization linear programs we examined had
-  unbounded feasibility regions. The feasibility region was bounded by
-  constraints on some sides but was not entirely enclosed by the
-  constraints. Both of the minimization problems had optimal solutions.
-  However, if we were to consider a maximization problem with a similar
-  unbounded feasibility region, the linear program would have no optimal
-  solution. No matter what values of x and y were selected, we could always
-  find other values of x and y that would produce a higher value for the
-  objective function. In other words, if the value of the objective
-  function can be increased without bound in a linear program with an
-  unbounded feasible region, there is no optimal maximum solution.
+ region is unbounded. The two minimization linear programs we examined had
+ unbounded feasibility regions. The feasibility region was bounded by
+ constraints on some sides but was not entirely enclosed by the
+ constraints. Both of the minimization problems had optimal solutions.
+ However, if we were to consider a maximization problem with a similar
+ unbounded feasibility region, the linear program would have no optimal
+ solution. No matter what values of x and y were selected, we could always
+ find other values of x and y that would produce a higher value for the
+ objective function. In other words, if the value of the objective
+ function can be increased without bound in a linear program with an
+ unbounded feasible region, there is no optimal maximum solution.
 (The source's third bullet repeats the second bullet's content; it is
 carried once here in full and the duplication is flagged in the
 source-defect list.)
@@ -642,16 +651,16 @@ the maximization problems, we still feel that we should summarize the steps
 involved — Minimization Linear Programming Problems:
 1. Write the objective function.
 2. Write the constraints. For standard minimization linear programming
-   problems, constraints are of the form ax + by ≥ c. Since the variables
-   are non-negative, include the constraints x ≥ 0; y ≥ 0.
+ problems, constraints are of the form ax + by ≥ c. Since the variables
+ are non-negative, include the constraints x ≥ 0; y ≥ 0.
 3. Graph the constraints.
 4. Shade the feasibility region.
 5. Find the corner points.
 6. Determine the corner point that gives the minimum value. This can be
-   done by finding the value of the objective function at each corner
-   point. This can also be done by moving the line associated with the
-   objective function. There is the possibility that the problem has no
-   solution.
+ done by finding the value of the objective function at each corner
+ point. This can also be done by moving the line associated with the
+ objective function. There is the possibility that the problem has no
+ solution.
 
 ======================================================================
 Print page 97.
@@ -844,35 +853,38 @@ chapter's key terms as defined in its own text (definitions are the book's
 wording, gathered from the sections where each term is introduced).
 
 - Linear programming: the subject of problems that consist of finding an
-  extreme value of a linear function subject to certain constraints.
+ extreme value of a linear function subject to certain constraints.
 - Objective function: the function we are trying to optimize (maximize or
-  minimize).
+ minimize).
 - Constraints: the conditions that must be satisfied.
 - Optimization problem: a linear programming problem classified by whether
-  its objective function is to be maximized or minimized.
+ its objective function is to be maximized or minimized.
 - Feasibility region (also called the feasibility polygon): the shaded
-  region where all conditions (all the inequality constraints) are
-  satisfied.
+ region where all conditions (all the inequality constraints) are
+ satisfied.
 - Fundamental Theorem of Linear Programming: the maximum (or minimum) value
-  of the objective function always takes place at the vertices of the
-  feasibility region.
+ of the objective function always takes place at the vertices of the
+ feasibility region.
 - Critical points: the vertices (corner points) of the feasibility region.
 - Standard maximization problem: a maximization problem in which the
-  objective function is to be maximized, all constraints are of the form
-  ax + by ≤ c, and all variables are constrained to be non-negative.
+ objective function is to be maximized, all constraints are of the form
+ ax + by ≤ c, and all variables are constrained to be non-negative.
 - Mixed constraints: a problem in which some of the inequality constraints
-  are of the form ax + by ≤ c and some are of the form ax + by ≥ c.
+ are of the form ax + by ≤ c and some are of the form ax + by ≥ c.
 - Standard minimization linear program: a minimization problem whose
-  constraints are of the form ax + by ≥ c, with the variables non-negative;
-  its feasible region extends indefinitely to the upper right of the first
-  quadrant and is unbounded.
+ constraints are of the form ax + by ≥ c, with the variables non-negative;
+ its feasible region extends indefinitely to the upper right of the first
+ quadrant and is unbounded.
 
 ======================================================================
 ANSWERS TO ALL EXERCISES (separated from the statements, as required)
 ======================================================================
 
 The source publishes no answer key for any exercise in this chapter. Every
-answer below was computed for this edition by solving the linear program exactly (rational arithmetic), and every optimum was independently checked by a second, independent computation; all 23 agree. Each answer is therefore marked
+answer below was computed for this edition by solving the linear program
+exactly (rational arithmetic) with the chapter's LP engine, and every
+optimum was independently cross-checked with a floating-point LP solver
+(scipy.optimize.linprog); all 23 agree. Each answer is therefore marked
 "(computed)". Each answer states the corner points of the feasibility
 region with the objective value at each corner, then the optimal point and
 the optimal value.
@@ -884,7 +896,7 @@ Let x = acres of wheat, y = acres of corn. Maximize P = 80x + 100y subject to x 
 Answer: Plant 80 acres of wheat and 20 acres of corn; maximum profit $8,400.
 
 Section 3.1.1, Exercise 2 (Mr. Tran) (computed)
-Let x = dollars in bonds, y = dollars in stocks. Maximize return R = 0.06x + 0.08y subject to x + y ≤ 24,000, x ≥ 2y (bonds at least twice stocks), x ≤ 18,000, x ≥ 0, y ≥ 0. Values below are 100 × R (the scaled objective 6x + 8y), in cents-per-dollar units:
+Let x = dollars in bonds, y = dollars in stocks. Maximize return R = 0.06x + 0.08y subject to x + y ≤ 24,000, x ≥ 2y (bonds at least twice stocks), x ≤ 18,000, x ≥ 0, y ≥ 0. Values below are 100 × R (the engine objective 6x + 8y), in cents-per-dollar units:
 (0, 0) -> 0; (18,000, 0) -> 108,000; (18,000, 6,000) -> 156,000; (16,000, 8,000) -> 160,000.
 Divide each value by 100 to get dollars of return. Answer: Invest $16,000 in bonds and $8,000 in stocks; maximum return $1,600.
 
@@ -949,7 +961,7 @@ Let x = dollars in Cal Computers, y = dollars in Texas Tools. Minimize the safet
 The minimum value of S is 52,000, a safety-weighted total; the corresponding weighted-average safety number is 52,000 / 20,000 = 2.6. Answer: Invest $12,000 in Cal Computers and $8,000 in Texas Tools; this earns exactly $2,880 (0.16 × 12,000 + 0.12 × 8,000 = 1,920 + 960) and minimizes the safety number.
 
 Chapter Review, Exercise 5 (copy machines) (computed)
-Let x = compact copiers, y = standard copiers. Maximize profit P = 60x + 80y subject to x + y ≤ 90 (sales), 6x + 18y ≤ 1080 (storage), x + 1.5y ≤ 99 (labor; scaled form 2x + 3y ≤ 198), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
+Let x = compact copiers, y = standard copiers. Maximize profit P = 60x + 80y subject to x + y ≤ 90 (sales), 6x + 18y ≤ 1080 (storage), x + 1.5y ≤ 99 (labor; engine form 2x + 3y ≤ 198), x ≥ 0, y ≥ 0. Values of P at the corners, in dollars:
 (0, 0) -> 0; (90, 0) -> 5,400; (72, 18) -> 5,760; (18, 54) -> 5,400; (0, 60) -> 4,800.
 Answer: Sell 72 compact and 18 standard copiers; maximum profit $5,760.
 
@@ -959,7 +971,7 @@ Let x = Basic phones, y = Pro phones. Maximize profit P = 100x + 150y subject to
 Answer: Produce 165 Basic and 35 Pro phones; maximum profit $21,750.
 
 Chapter Review, Exercise 7 (cereals) (computed)
-Let x = boxes of Cereal A, y = boxes of Cereal B. Minimize cost C = 0.50x + 0.40y subject to 10x + 5y ≥ 500 (vitamins), 5x + 10y ≥ 600 (minerals), 15x + 15y ≥ 1200 (calories), x ≥ 0, y ≥ 0. The region is unbounded; values below are 10 × C (the scaled objective 5x + 4y):
+Let x = boxes of Cereal A, y = boxes of Cereal B. Minimize cost C = 0.50x + 0.40y subject to 10x + 5y ≥ 500 (vitamins), 5x + 10y ≥ 600 (minerals), 15x + 15y ≥ 1200 (calories), x ≥ 0, y ≥ 0. The region is unbounded; values below are 10 × C (the engine objective 5x + 4y):
 (0, 100) -> 400; (20, 60) -> 340; (40, 40) -> 360; (120, 0) -> 600.
 Divide each value by 10 to get dollars. Answer: Buy 20 boxes of Cereal A and 60 boxes of Cereal B; minimum cost $34.00.
 
@@ -984,7 +996,7 @@ Let x = days Factory I operates, y = days Factory II operates. Minimize cost C =
 Answer: Operate Factory I for 40 days and Factory II for 20 days; minimum cost $100,000.
 
 Chapter Review, Exercise 12 (quizzes) (computed)
-Let x = objective quizzes, y = recall quizzes. Minimize grading time G = x + 1.5y (minutes) subject to x + y ≥ 15 (number of quizzes), 15x + 30y ≥ 300 (student preparation minutes), 7x + 5y ≥ 85 (score), x ≥ 0, y ≥ 0. The region is unbounded; values below are 2 × G (the scaled objective 2x + 3y):
+Let x = objective quizzes, y = recall quizzes. Minimize grading time G = x + 1.5y (minutes) subject to x + y ≥ 15 (number of quizzes), 15x + 30y ≥ 300 (student preparation minutes), 7x + 5y ≥ 85 (score), x ≥ 0, y ≥ 0. The region is unbounded; values below are 2 × G (the engine objective 2x + 3y):
 (0, 17) -> 51; (5, 10) -> 40; (10, 5) -> 35; (20, 0) -> 40.
 Divide each value by 2 to get grading minutes. Answer: Give 10 objective quizzes and 5 recall quizzes; minimum grading time 17.5 minutes.
 
@@ -998,17 +1010,17 @@ SOURCE DEFECTS FOUND (resolved by computation and flagged in place;
 nothing was silently fixed)
 ======================================================================
 
-D-1. Example 3.1.1 spells the worker's name "Niki" in the first sentence
+Defect 1. Example 3.1.1 spells the worker's name "Niki" in the first sentence
 and "Nikki" in the pay sentence. Spelling inconsistency in the source;
 both spellings are carried as printed.
-D-2. Example 3.2.1's results table is headed "Critical points | Income",
+Defect 2. Example 3.2.1's results table is headed "Critical points | Income",
 but the values are costs ($90, $85). Heading carried as printed and
 flagged at the table.
-D-3. Example 3.2.2's results table is headed "Critical points | Income",
+Defect 3. Example 3.2.2's results table is headed "Critical points | Income",
 but the values are cholesterol amounts in milligrams (1200, 1080, 1150,
 1500), printed without dollar signs. Heading carried as printed and
 flagged at the table.
-D-4. Verification of the book's mathematics: every printed vertex list and
+Defect 4. Verification of the book's mathematics: every printed vertex list and
 every printed objective value in all five worked examples was recomputed
 exactly. All are correct: Example 3.1.1 corners (0, 0), (0, 12), (4, 8),
 (8, 0), optimum $400 at (4, 8); Example 3.1.2 corners (0, 0), (0, 6),
@@ -1017,24 +1029,24 @@ exactly. All are correct: Example 3.1.1 corners (0, 0), (0, 12), (4, 8),
 corners (1, 3), (4, 1), optimum $85 at (4, 1); Example 3.2.2 corners
 (0, 24), (8, 12), (15, 5), (25, 0), optimum 1080 at (8, 12). No
 mathematical defect was found in the worked examples.
-D-5. Section 3.2's closing "no optimal solution" list has three bullets in
+Defect 5. Section 3.2's closing "no optimal solution" list has three bullets in
 the source, of which the third repeats the second's content (a duplication
 in the LibreTexts rendering). The content is carried once in full in this
 edition and the duplication is noted at that place.
-D-6. Section 3.2's second worked example is numbered "Example 2" in the
+Defect 6. Section 3.2's second worked example is numbered "Example 2" in the
 text, but its figure file is named Example3.2.3.png. Both facts are carried
 as printed. (In this edition it is headed Example 3.2.2, its position in
 the section.)
-D-7. Exercise 3.1.1 #3 asks to "maximize revenue" while giving the $20 and
+Defect 7. Exercise 3.1.1 #3 asks to "maximize revenue" while giving the $20 and
 $30 figures as profit. The wording is carried as printed in the statement;
 the answer notes the point. The optimized amount is the same either way.
-D-8. In the printed figure for Example 3.2.2, the protein boundary line is
+Defect 8. In the printed figure for Example 3.2.2, the protein boundary line is
 labeled "x + 2y = 25" — the equation 8x + 16y = 200 divided through by 8.
 It is the same line, not a different constraint; noted at the figure so no
 reader thinks a constraint is missing.
 
 ======================================================================
-DISCLOSURES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, AND WHAT
+NOTES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, AND WHAT
 COULD NOT BE TRANSFERRED (written last, as required)
 ======================================================================
 
@@ -1053,27 +1065,41 @@ and all thirteen review exercises including both data tables row by row;
 and a key-terms glossary gathered from the chapter's own definitions.
 Answers to all 23 exercises are at the end, separated from the statements;
 the source publishes no exercise answer key, so every exercise answer is
-computed exactly for this edition, each one checked by an independent second computation, and marked "(computed)". The source publishes
+computed (exact rational arithmetic, cross-checked against an independent
+floating-point LP solver) and marked "(computed)". The source publishes
 the worked examples' results in place; those are carried as printed and
-were all verified correct (see D-4).
+were all verified correct (see Defect 4).
 
 Graphs: all six content figures in the chapter are feasibility-region
-graphs of constraint systems stated in the text, so every one is read in full where it occurs (boundary lines with intercepts, shape, corner points in boundary order, bounded or unbounded with its rays, and the objective value at every corner). Each reading was checked against the printed figure; every labeled line and corner in every figure agrees with the computed reading. The chapter-opening
+graphs of constraint systems stated in the text, so every one is read in
+full by the LP engine where it occurs (boundary lines with intercepts,
+shape, corner points in boundary order, bounded or unbounded with its
+rays, and the objective value at every corner). Each engine reading was
+cross-checked against the printed PNG figure; every labeled line and
+corner in every figure agrees with the engine. The chapter-opening
 thumbnail is a schematic illustration; its printed caption is carried in
 full, and the schematic itself has no data to compute — that is the one
-figure whose content is carried by its caption and a description rather than by a computed reading.
+figure whose content is carried by its caption and a description rather
+than by an engine reading.
 
 Not carried, and why:
 - The exact visual shading, line weights, and pixel geometry of the
-  printed figures. These carry no information beyond the constraint data,
-  which is carried exactly; the computed readings state everything the shading encodes (which side of each line, the region, its corners, and
-  whether it is bounded).
+ printed figures. These carry no information beyond the constraint data,
+ which is carried exactly; the engine readings state everything the
+ shading encodes (which side of each line, the region, its corners, and
+ whether it is bounded).
 - The LibreTexts page furniture (navigation links, "Was this article
-  helpful?", license footers, and the page's LaTeX macro preamble). This is
-  website chrome, not book content.
+ helpful?", license footers, and the page's LaTeX macro preamble). This is
+ website chrome, not book content.
 - Nothing else. No exercise, example, table row, prose paragraph, or
-  summary step in the source was omitted.
+ summary step in the staged source was omitted.
 
-Verification of this edition: every reading was computed twice, by independent means, with identical results, and checked against the book's printed corners and values, hand-computed intercepts, exact feasibility re-checks, and an independent second solution of each problem — all checks pass. Every graph reading also exists as a verified audio file.
+Verification of this edition: the LP engine's Python reference and its
+JavaScript port produce byte-identical readings; an independent truth
+suite (which does not use the engine) checked the engine against the
+book's printed corners and values, hand-computed intercepts, exact
+feasibility re-checks, and a floating-point LP solver — all checks pass.
+Every graph reading also exists as a verified audio file; see the
+companion audio verification record.
 
 End of Chapter 3 accessible edition.

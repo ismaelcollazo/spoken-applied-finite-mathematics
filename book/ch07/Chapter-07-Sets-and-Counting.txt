@@ -20,7 +20,11 @@ answer was computed independently for this edition and is marked
 printed folio numbers, aligned against the print PDF) stand at
 every print-page boundary in this chapter. This chapter's nine
 figures are all schematic diagrams — Venn diagrams, tree diagrams,
-a circle-seating diagram, and a deck-of-cards diagram — with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is disclosed at each figure. The chapter
+a circle-seating diagram, and a deck-of-cards diagram — with no
+function or data behind them that a graph engine could read, so
+each is described in place from the values the surrounding worked
+examples themselves state; no figure readings is made for any of
+them, and that limit is disclosed at each figure. The chapter
 landing page carries no thumbnail image in the source. Section 7.7
 carries no list of learning objectives in the source; that absence
 is disclosed at the section. Disclosures about anything not
@@ -61,7 +65,7 @@ SECTION 7.1 — SETS AND COUNTING
 
 Learning objectives. In this section, you will learn to:
 - Use set notation to represent unions, intersections, and
-  complements of sets.
+ complements of sets.
 - Use Venn diagrams to solve counting problems.
 
 Introduction to Sets
@@ -247,7 +251,8 @@ example — two overlapping circles, for automatic and for standard
 transmissions, inside a rectangle for the universal set; the
 overlap region carries the number 12, as the solution states. The
 diagram is a schematic with no function or data behind it, so it
-is described from the values the solution itself gives, and no computed reading is made for it.
+is described from the values the solution itself gives, and no
+engine reading is made for it.
 
 Because 30 people drove cars with automatic transmissions, the
 circle A must contain 30 elements. This means that
@@ -283,7 +288,7 @@ Figure 7.2 (described in place): the Venn diagram for this
 example — two overlapping circles, for Disneyland and for Knott's
 Berry Farm, inside a rectangle for the universal set of 100
 people. The diagram is a schematic; the region values are the ones
-the solution computes next, and no computed reading is made for it.
+the solution computes next, and no engine reading is made for it.
 
 Print page 221.
 
@@ -328,7 +333,8 @@ for this example — three overlapping circles, for jogging,
 swimming, and cycling, inside a rectangle for the universal set,
 shown at successive stages of the solution as the region numbers
 are filled in. The diagrams are schematics; every region value is
-stated in the solution text that follows, and no computed reading is made for them.
+stated in the solution text that follows, and no engine reading is
+made for them.
 
 Print page 222.
 
@@ -362,9 +368,9 @@ In figure V, all the information is sorted out, and the questions
 can readily be answered.
 - The number of people who jog but do not swim or cycle is 30.
 - The number who take part in only one of these activities is
-  30 + 12 + 22 = 64.
+ 30 + 12 + 22 = 64.
 - The number of people who do not take part in any of these
-  activities is 12.
+ activities is 12.
 
 
 ======================================================================
@@ -378,9 +384,9 @@ Find the indicated sets.
 1. List all subsets of the following set. { Al, Bob }
 2. List all subsets of the following set. { Al, Bob, Chris }
 3. List the elements of the following set.
-   { Al, Bob, Chris, Dave } ∩ { Bob, Chris, Dave, Ed }
+ { Al, Bob, Chris, Dave } ∩ { Bob, Chris, Dave, Ed }
 4. List the elements of the following set.
-   { Al, Bob, Chris, Dave } ∪ { Bob, Chris, Dave, Ed }
+ { Al, Bob, Chris, Dave } ∪ { Bob, Chris, Dave, Ed }
 
 Problems 5–8: Let Universal set U = { a, b, c, d, e, f, g, h, i, j },
 sets V = { a, e, i, f, h }, W = { a, c, e, g, i }. List the members
@@ -388,10 +394,10 @@ of the following sets.
 
 5. (a) V ∪ W (b) V ∩ W
 6. (a) V ∪ W (b) V ∩ W
-   [Disclosed in place — defect D7-1: the source prints problems 5
-   and 6 as the same pair of requests in two sibling lettered
-   lists; both are carried as printed, and the computed answers
-   give both parts for each.]
+ [Disclosed in place — defect Defect 7.1: the source prints problems 5
+ and 6 as the same pair of requests in two sibling lettered
+ lists; both are carried as printed, and the computed answers
+ give both parts for each.]
 7. The complement of (V ∪ W).
 8. The complement of V, intersected with the complement of W.
 
@@ -414,9 +420,9 @@ taking neither history nor English.
 14. In a survey of 1200 college students, 700 used Spotify to
 listen to music and 400 used iTunes to listen to music; of these,
 100 used both.
-   (a) Draw a Venn Diagram and find the number of people in each
-   region of the diagram.
-   (b) How many used either Spotify or iTunes?
+ (a) Draw a Venn Diagram and find the number of people in each
+ region of the diagram.
+ (b) How many used either Spotify or iTunes?
 Print page 224.
 
 15. A survey of athletes revealed that for their minor aches and
@@ -427,46 +433,46 @@ services they subscribed to. Suppose the survey showed that 50 use
 Amazon Prime, 30 use Netflix, 20 use Hulu. Of those, 13 use Amazon
 Prime and Netflix, 9 use Amazon Prime and Hulu, 7 use Netflix and
 Hulu. 3 students use all three services.
-   (a) Draw a Venn Diagram and use it to determine the number of
-   people in each region of the diagram.
-   (b) How many use at least one of these?
-   (c) How many use none of these?
+ (a) Draw a Venn Diagram and use it to determine the number of
+ people in each region of the diagram.
+ (b) How many use at least one of these?
+ (c) How many use none of these?
 17. A survey of 100 students at a college finds that 50 take math,
 40 take English, and 30 take history. Of these 15 take English and
 math, 10 take English and history, 10 take math and history, and
 5 take all three subjects. Draw a Venn diagram and find the
 numbers in each region. Use the diagram to answer the questions
 below.
-   (a) Find the number of students taking math but not the other
-   two subjects.
-   (b) The number of students taking English or math but not
-   history.
-   (c) The number of students taking none of these subjects.
+ (a) Find the number of students taking math but not the other
+ two subjects.
+ (b) The number of students taking English or math but not
+ history.
+ (c) The number of students taking none of these subjects.
 18. In a survey of investors it was found that 100 invested in
 stocks, 60 in mutual funds, and 50 in bonds. Of these, 35 invested
 in stocks and mutual funds, 30 in mutual funds and bonds, 28 in
 stocks and bonds, and 20 in all three. Draw a Venn diagram and
 find the numbers in each region. Use the diagram to answer the
 questions below.
-   (a) Find the number of investors that participated in the
-   survey.
-   (b) How many invested in stocks or mutual funds but not in
-   bonds?
-   (c) How many invested in exactly one type of investment?
+ (a) Find the number of investors that participated in the
+ survey.
+ (b) How many invested in stocks or mutual funds but not in
+ bonds?
+ (c) How many invested in exactly one type of investment?
 19. A survey of 100 students at a college finds that 50 take math,
 40 take English, and 30 take history. Of these 15 take English and
 math, 10 take English and history, 10 take math and history, and
 5 take all three subjects. (This question relates back to question
 #17.) For each of the following draw a Venn Diagram and shade the
 indicated sets and determine the number of students in the set.
-   (a) Students who take at least one of these classes
-   (b) Students who take exactly one of these classes
-   (c) Students who take at least two of these classes
-   (d) Students who take exactly two of these classes
-   (e) Students who take at most two of these classes
-   (f) Students who take English or Math but not both
-   (g) Students who take Math or History but not English
-   (h) Students who take all of these classes
+ (a) Students who take at least one of these classes
+ (b) Students who take exactly one of these classes
+ (c) Students who take at least two of these classes
+ (d) Students who take exactly two of these classes
+ (e) Students who take at most two of these classes
+ (f) Students who take English or Math but not both
+ (g) Students who take Math or History but not English
+ (h) Students who take all of these classes
 20. In a survey of investors it was found that 100 invested in
 stocks, 60 in mutual funds, and 50 in bonds. Of these, 35 invested
 in stocks and mutual funds, 30 in mutual funds and bonds, 28 in
@@ -474,17 +480,17 @@ stocks and bonds, and 20 in all three. (This question relates back
 to question #18.) For each of the following draw a Venn Diagram
 and shade the indicated sets and determine the number of students
 in the set.
-   (a) Investors who invested in mutual funds only
-   (b) Investors who invested in stocks and bonds but not mutual
-   funds
+ (a) Investors who invested in mutual funds only
+ (b) Investors who invested in stocks and bonds but not mutual
+ funds
 Print page 225.
 
-   (c) Investors who invested in exactly one of these investments
-   (d) Investors who invested in exactly two of these investments
-   (e) Investors who invested in at least two of these investments
-   (f) Investors who invested in at most two of these investments
-   (g) Investors who did not invest in bonds
-   (h) Investors who invested in all three investments
+ (c) Investors who invested in exactly one of these investments
+ (d) Investors who invested in exactly two of these investments
+ (e) Investors who invested in at least two of these investments
+ (f) Investors who invested in at most two of these investments
+ (g) Investors who did not invest in bonds
+ (h) Investors who invested in all three investments
 
 ======================================================================
 
@@ -495,7 +501,7 @@ SECTION 7.2 — TREE DIAGRAMS AND THE MULTIPLICATION AXIOM
 Learning objectives. In this section you will learn to:
 - Use trees to count possible outcomes in a multi-step process.
 - Use the multiplication axiom to count possible outcomes in a
-  multi-step process.
+ multi-step process.
 
 In this chapter, we are trying to develop counting techniques that
 will be used in the next chapter to study probability. One of the
@@ -522,7 +528,8 @@ Figure 7.5 (described in place): the tree diagram for this
 example — a first branching into the two blouses, and from each
 blouse a branching into the three skirts, giving the six outfits
 listed above as the six end branches. The diagram is a schematic;
-the six outcomes are listed in the text, and no computed reading is made for it.
+the six outcomes are listed in the text, and no engine reading is
+made for it.
 
 The tree diagram gives us all six possibilities. The method
 involves two steps. First the woman chooses a blouse. She has two
@@ -558,7 +565,8 @@ The following tree diagram results.
 Figure 7.6 (described in place): the tree diagram for this
 example — branchings for blouse (2), then skirt (3), then pumps
 (2), giving twelve end branches. The diagram is a schematic; the
-count and one sample outfit are stated in the text, and no computed reading is made for it.
+count and one sample outfit are stated in the text, and no engine
+reading is made for it.
 
 We count the number of branches in the tree, and see that there
 are 12 different possibilities.
@@ -702,7 +710,8 @@ Figure 7.7 (described in place): the tree diagram for this
 example — a first branching into the three letters A, B, C; from
 each, a branching into the two remaining letters; from each of
 those, the one remaining letter — six end branches in all, the six
-sequences counted above. The diagram is a schematic, and no computed reading is made for it.
+sequences counted above. The diagram is a schematic, and no engine
+reading is made for it.
 
 
 ======================================================================
@@ -787,9 +796,9 @@ SECTION 7.3 — PERMUTATIONS
 
 Learning objectives. In this section you will learn to:
 - Count the number of possible permutations (ordered arrangement)
-  of n items taken r at a time.
+ of n items taken r at a time.
 - Count the number of possible permutations when there are
-  conditions imposed on the arrangements.
+ conditions imposed on the arrangements.
 - Perform calculations using factorials.
 
 In Example 7.2.6 of section 7.2, we were asked to find the word
@@ -1010,7 +1019,7 @@ counters?
 wish to choose a president, and a secretary. How many different
 ways can this be done?
 4. Compute the following.
-   (a) 9P2 (b) 6P4 (c) 8P3 (d) 7P4
+ (a) 9P2 (b) 6P4 (c) 8P3 (d) 7P4
 5. In how many ways can the letters of the word CUPERTINO be
 arranged if each letter is used only once in each arrangement?
 6. How many permutations of the letters of the word PROBLEM end in
@@ -1072,15 +1081,15 @@ ELEMENTS
 
 Learning objectives. In this section you will learn to:
 - Count the number of possible permutations of items arranged in a
-  circle.
+ circle.
 - Count the number of possible permutations when there are
-  repeated items.
+ repeated items.
 
 In this section we will address the following two problems.
 - In how many different ways can five people be seated in a
-  circle?
+ circle?
 - In how many different ways can the letters of the word
-  MISSISSIPPI be arranged?
+ MISSISSIPPI be arranged?
 
 The first problem comes under the category of Circular
 Permutations, and the second under Permutations with Similar
@@ -1097,7 +1106,7 @@ Figure 7.8 (described in place): the diagram for this section —
 three people, A, B, and C, seated around a circle, illustrating
 that rotating the whole seating does not produce a new
 arrangement. The diagram is a schematic; the count it illustrates
-is stated in the text, and no computed reading is made for it.
+is stated in the text, and no engine reading is made for it.
 
 It happens that there are only two ways we can seat three people
 in a circle, relative to each other's positions. This kind of
@@ -1178,7 +1187,7 @@ L E2 M E3 N E1 T
 L E3 M E2 N E1 T
 L E3 M E1 N E2 T
 
-[Disclosed in place — defect D7-2: in the source's printed list,
+[Disclosed in place — defect Defect 7.2: in the source's printed list,
 the third and fourth arrangements drop the final T and the sixth
 subscript prints as a capital I; the list is carried here in its
 evident intended form, with all six arrangements ending in T and
@@ -1310,17 +1319,17 @@ section.
 table?
 3. In how many different ways can six children ride a "Merry Go
 Around" with six horses?
-   [Answer reading disclosed: the computed answer follows the
-   section's own stated circular rule, (n − 1)! — see the answers
-   and defect D7-4.]
+ [Answer reading disclosed: the computed answer follows the
+ section's own stated circular rule, (n − 1)! — see the answers
+ and defect Defect 7.4.]
 4. In how many ways can three couples be seated at a round table,
 so that men and women sit alternately?
 5. In how many ways can six trinkets be arranged on a chain?
-   [Answer reading disclosed: answered by the section's stated
-   circular rule (n − 1)!; the section states no flip
-   identification for a chain — see defect D7-4.]
+ [Answer reading disclosed: answered by the section's stated
+ circular rule (n − 1)!; the section states no flip
+ identification for a chain — see defect Defect 7.4.]
 6. In how many ways can five keys be put on a key ring?
-   [Answer reading disclosed: as problem 5 — see defect D7-4.]
+ [Answer reading disclosed: as problem 5 — see defect Defect 7.4.]
 7. Find the number of different permutations of the letters of the
 word MASSACHUSETTS.
 8. Find the number of different permutations of the letters of the
@@ -1351,7 +1360,7 @@ SECTION 7.5 — COMBINATIONS
 
 Learning objectives. In this section you will learn to:
 1. Count the number of combinations of r out of n items
-   (selections without regard to arrangement).
+ (selections without regard to arrangement).
 2. Use factorials to perform calculations involving combinations.
 
 Suppose we have a set of three letters { A, B, C }, and we are
@@ -1520,7 +1529,7 @@ shown in the figure below.
 carrying only the labels B and A — the corner labels of the route
 diagram; the diagram itself is the 5-by-5 block grid the text
 describes, with A at the lower left corner and B at the upper
-right. Stated here; nothing further is carried from the image.]
+right. noted here; nothing further is carried from the image.]
 
 Print page 246.
 
@@ -1556,7 +1565,7 @@ Solution
 
 First we solve this problem using section 6.5 technique —
 permutations with similar elements. [Disclosed in place — defect
-D7-3: the technique named is this book's Section 7.4 material; the
+Defect 7.3: the technique named is this book's Section 7.4 material; the
 source's "section 6.5" reference is carried as printed and flagged
 here.]
 
@@ -1607,7 +1616,7 @@ players?
 3. In how many ways can a person chose to vote for three out of
 five candidates on a ballot for a school board election?
 4. Compute the following:
-   (a) 9C2 (b) 6C4 (c) 8C3 (d) 7C4
+ (a) 9C2 (b) 6C4 (c) 8C3 (d) 7C4
 5. How many 5-card hands can be chosen from a deck of cards?
 6. How many 13-card bridge hands can be chosen from a deck of
 cards?
@@ -1657,7 +1666,7 @@ SECTION 7.6 — COMBINATIONS INVOLVING SEVERAL SETS
 Learning objectives. In this section you will learn to:
 - Count the number of items selected from more than one set.
 - Count the number of items selected when there are restrictions
-  on the selections.
+ on the selections.
 
 So far we have solved the basic combination problem of r objects
 chosen from n different objects. Now we will consider certain
@@ -1801,7 +1810,7 @@ Figure 7.9 (described in place): the deck-of-cards diagram for
 this section — the 52 cards of a standard deck displayed by suit.
 The diagram's full content is the display table that follows in
 the text, carried row by row below; the diagram itself adds
-nothing beyond it, and no computed reading is made for it.
+nothing beyond it, and no engine reading is made for it.
 
 Each suit is associated with a color, either black (spades, clubs)
 or red (diamonds, hearts).
@@ -1880,15 +1889,15 @@ Find the number of different ways draw a 5-card hand from a deck
 to have the following combinations.
 
 19. Three face cards.
-   [Answer reading disclosed: read as exactly three face cards,
-   the other two cards non-face — see defect D7-6.]
+ [Answer reading disclosed: read as exactly three face cards,
+ the other two cards non-face — see defect Defect 7.6.]
 20. A heart flush (all hearts).
 Print page 254.
 
 21. Two hearts and three diamonds.
 22. Two cards of one suit, and three of another suit.
 23. Two kings and three queens. [The source prints "queesns"; the
-   word is queens.]
+ word is queens.]
 24. 2 cards of one value and 3 of another value.
 
 The party affiliation of the 100 United States Senators in the
@@ -1931,7 +1940,9 @@ Print page 255.
 
 SECTION 7.7 — BINOMIAL THEOREM
 
-[Disclosure: this section carries NO list of learning objectives in the source — verified in the source. None is invented here.]
+[Disclosure: this section carries NO list of learning objectives
+in the source — verified in the staged source at census. None is
+invented here.]
 
 We end this chapter with one more application of combinations.
 Combinations are used in determining the coefficients of a
@@ -1948,7 +1959,7 @@ Binomial Theorem, however, consider the following expansions.
 (x + y)^6 = x^6 + 6x^5 y + 15x^4 y^2 + 20x^3 y^3 + 15x^2 y^4 +
 6x y^5 + y^6
 
-[Disclosed in place — defect D7-5: in the source's printed list,
+[Disclosed in place — defect Defect 7.5: in the source's printed list,
 the (x + y)^4 line prints the second term as "4 x^2 y" and the
 (x + y)^6 line prints its first term as "x 6"; both are carried
 here in their correct forms, 4x^3 y and x^6, which the list's own
@@ -1958,14 +1969,14 @@ We make the following observations.
 - There are n + 1 terms in the expansion (x + y)^n.
 - The sum of the powers of x and y is n.
 - The powers of x begin with n and decrease by one with each
-  successive term. The powers of y begin with 0 and increase by
-  one with each successive term.
+ successive term. The powers of y begin with 0 and increase by
+ one with each successive term.
 
 Suppose we want to expand (x + y)^3. We first write the expansion
 without the coefficients. We temporarily substitute a blank in
 place of the coefficients.
 
-(x + y)^3 = □ x^3 + □ x^2 y + □ x y^2 + □ y^3   (I)
+(x + y)^3 = □ x^3 + □ x^2 y + □ x y^2 + □ y^3 (I)
 
 Our next job is to replace each of the blanks in equation (I) with
 the corresponding coefficients that belong to this expansion.
@@ -2121,10 +2132,10 @@ English class?
 magazine, 175 had read Newsweek, 100 had read U. S. News, 75 had
 read Time and Newsweek, 60 had read Newsweek and U. S. News, 55
 had read Time and U. S. News, and 25 had read all three.
-   (a) How many had read Time but not the other two?
-   (b) How many had read Time or Newsweek but not the U. S. News
-   And World Report?
-   (c) How many had read none of these three magazines?
+ (a) How many had read Time but not the other two?
+ (b) How many had read Time or Newsweek but not the U. S. News
+ And World Report?
+ (c) How many had read none of these three magazines?
 3. At a manufacturing plant, a product goes through assembly,
 testing, and packing. If a plant has three assembly stations, two
 testing stations, and two packing stations, in how many different
@@ -2146,7 +2157,7 @@ can play any of the three positions?
 9. How many three digit even numbers can be formed from the digits
 1, 2, 3, 4, 5 if no repetitions are allowed?
 10. Compute:
-    (a) 9C4 (b) 8P3 (c) 10! divided by (4! (10 − 4)!)
+ (a) 9C4 (b) 8P3 (c) 10! divided by (4! (10 − 4)!)
 11. In how many ways can 3 English, 3 Math, and 4 Spanish books be
 set on a shelf if the books are grouped by subject?
 12. In how many ways can a 10-question multiple choice test with
@@ -2169,8 +2180,8 @@ vertices, how many different triangles can be drawn?
 18. A club consists of six men and nine women. In how many ways
 can a president, a vice president and a treasurer be chosen if
 the two of the officers must be women?
-    [Answer reading disclosed: read as exactly two of the three
-    officers women — see defect D7-7.]
+ [Answer reading disclosed: read as exactly two of the three
+ officers women — see defect Defect 7.7.]
 19. Of its 12 sales people, a company wants to assign 4 to its
 Western territory, 5 to its Northern territory, and 3 to its
 Southern territory. How many ways can this be done?
@@ -2180,13 +2191,13 @@ consonants in the first and last place?
 COMMUNICATION?
 22. How many five-card poker hands consisting of the following
 distribution are there?
-    (a) A flush (all five cards of a single suit)
-    (b) Three of a kind (e.g. three aces and two other cards)
-    (c) Two pairs (e.g. two aces, two kings and one other card)
-    (d) A straight (all five cards in a sequence)
-    [Answer readings disclosed: the flush and straight are counted
-    on the plain stated distributions, with no exclusion of
-    straight flushes stated — see defect D7-7.]
+ (a) A flush (all five cards of a single suit)
+ (b) Three of a kind (e.g. three aces and two other cards)
+ (c) Two pairs (e.g. two aces, two kings and one other card)
+ (d) A straight (all five cards in a sequence)
+ [Answer readings disclosed: the flush and straight are counted
+ on the plain stated distributions, with no exclusion of
+ straight flushes stated — see defect Defect 7.7.]
 23. Company stocks on an exchange are given symbols consisting of
 three letters. How many different three-letter symbols are
 possible?
@@ -2195,17 +2206,17 @@ possible?
 line? In a circle?
 26. A United Nations delegation consists of 6 Americans, 5
 Russians, and 4 Chinese. Answer the following questions.
-    (a) How many committees of five people are there?
-    (b) How many committees of three people consisting of at least
-    one American are there?
+ (a) How many committees of five people are there?
+ (b) How many committees of three people consisting of at least
+ one American are there?
 Print page 260.
 
-    (c) How many committees of four people having no Russians are
-    there?
-    (d) How many committees of three people have more Americans
-    than Russians?
-    (e) How many committees of three people do not have all three
-    Americans?
+ (c) How many committees of four people having no Russians are
+ there?
+ (d) How many committees of three people have more Americans
+ than Russians?
+ (e) How many committees of three people do not have all three
+ Americans?
 27. If a coin is flipped five times, in how many different ways
 can it show up three heads?
 28. To reach his destination, a man is to walk three blocks north
@@ -2233,7 +2244,7 @@ arithmetic and Venn region arithmetic for Section 7.1; exact
 integer counting for Sections 7.2–7.6 and the review; term-by-term
 binomial expansions for Section 7.7) and is marked "(computed)".
 Readings adopted where a statement admits two are disclosed at the
-problem and in the defect register (D7-4, D7-6, D7-7).
+problem and in the defect register (Defect 7.4, Defect 7.6, Defect 7.7).
 
 SECTION 7.1 — SETS AND COUNTING
 1. Subsets of {Al, Bob}: the empty set, {Al}, {Bob}, {Al, Bob} —
@@ -2244,9 +2255,9 @@ SECTION 7.1 — SETS AND COUNTING
 3. Intersection: {Bob, Chris, Dave} (computed)
 4. Union: {Al, Bob, Chris, Dave, Ed} (computed)
 5. (a) V union W = {a, c, e, f, g, h, i} (computed)
-   (b) V intersect W = {a, e, i} (computed)
+ (b) V intersect W = {a, e, i} (computed)
 6. (a) V union W = {a, c, e, f, g, h, i} (computed)
-   (b) V intersect W = {a, e, i} (computed)
+ (b) V intersect W = {a, e, i} (computed)
 7. Complement of (V union W) = {b, d, j} (computed)
 8. Complement of V, intersect complement of W = {b, d, j}
 (computed)
@@ -2260,43 +2271,43 @@ SECTION 7.1 — SETS AND COUNTING
 English only 14, both 4) (computed)
 14. (a) Regions: Spotify only 600, iTunes only 300, both 100,
 neither 200 (computed)
-    (b) Either Spotify or iTunes: 1000 (computed)
+ (b) Either Spotify or iTunes: 1000 (computed)
 15. Athletes surveyed: 30 + 50 − 15 = 65 (computed)
 16. (a) Regions (Prime, Netflix, Hulu): only Prime 31, only
 Netflix 13, only Hulu 7, Prime and Netflix only 10, Prime and Hulu
 only 6, Netflix and Hulu only 4, all three 3, none 6 (computed)
-    (b) At least one: 74 (computed)
-    (c) None: 6 (computed)
+ (b) At least one: 74 (computed)
+ (c) None: 6 (computed)
 17. Regions (Math, English, History): only Math 30, only English
 20, only History 15, Math and English only 10, Math and History
 only 5, English and History only 5, all three 5, none 10
 (computed)
-    (a) Math but not the other two: 30 (computed)
-    (b) English or Math but not History: 60 (computed)
-    (c) None of these: 10 (computed)
+ (a) Math but not the other two: 30 (computed)
+ (b) English or Math but not History: 60 (computed)
+ (c) None of these: 10 (computed)
 18. Regions (Stocks, Funds, Bonds): only Stocks 57, only Funds 15,
 only Bonds 12, Stocks and Funds only 15, Stocks and Bonds only 8,
 Funds and Bonds only 10, all three 20 (computed)
-    (a) Survey participants (invested in at least one): 137
-    (computed)
-    (b) Stocks or Funds but not Bonds: 87 (computed)
-    (c) Exactly one type: 84 (computed)
+ (a) Survey participants (invested in at least one): 137
+ (computed)
+ (b) Stocks or Funds but not Bonds: 87 (computed)
+ (c) Exactly one type: 84 (computed)
 19. (a) At least one class: 90 (computed)
-    (b) Exactly one class: 65 (computed)
-    (c) At least two classes: 25 (computed)
-    (d) Exactly two classes: 20 (computed)
-    (e) At most two classes: 95 (computed)
-    (f) English or Math but not both: 60 (computed)
-    (g) Math or History but not English: 50 (computed)
-    (h) All three classes: 5 (computed)
+ (b) Exactly one class: 65 (computed)
+ (c) At least two classes: 25 (computed)
+ (d) Exactly two classes: 20 (computed)
+ (e) At most two classes: 95 (computed)
+ (f) English or Math but not both: 60 (computed)
+ (g) Math or History but not English: 50 (computed)
+ (h) All three classes: 5 (computed)
 20. (a) Mutual funds only: 15 (computed)
-    (b) Stocks and Bonds but not Funds: 8 (computed)
-    (c) Exactly one investment: 84 (computed)
-    (d) Exactly two investments: 33 (computed)
-    (e) At least two investments: 53 (computed)
-    (f) At most two investments: 117 (computed)
-    (g) Did not invest in Bonds: 87 (computed)
-    (h) All three investments: 20 (computed)
+ (b) Stocks and Bonds but not Funds: 8 (computed)
+ (c) Exactly one investment: 84 (computed)
+ (d) Exactly two investments: 33 (computed)
+ (e) At least two investments: 53 (computed)
+ (f) At most two investments: 117 (computed)
+ (g) Did not invest in Bonds: 87 (computed)
+ (h) All three investments: 20 (computed)
 
 SECTION 7.2 — TREE DIAGRAMS AND THE MULTIPLICATION AXIOM
 1. Outfits: 3 × 2 = 6 (computed)
@@ -2352,7 +2363,7 @@ P(6,3) = 4,800 (computed)
 21. QUIETLY with QU block: 6! = 720 (computed)
 22. (a) ABCDEXY, X and Y adjacent (either order): 2 × 6! = 1,440
 (computed)
-    (b) ABCDEXY, X and Y not adjacent: 7! − 1440 = 3,600 (computed)
+ (b) ABCDEXY, X and Y not adjacent: 7! − 1440 = 3,600 (computed)
 
 SECTION 7.4 — CIRCULAR PERMUTATIONS AND PERMUTATIONS WITH
 SIMILAR ELEMENTS
@@ -2493,9 +2504,9 @@ SECTION 7.8 — CHAPTER REVIEW
 Newsweek 65, only U.S. News 10, Time and Newsweek only 50, Time
 and U.S. News only 30, Newsweek and U.S. News only 35, all three
 25, none 15 (computed)
-   (a) Time but not the other two: 20 (computed)
-   (b) Time or Newsweek but not U.S. News: 135 (computed)
-   (c) None of the three: 15 (computed)
+ (a) Time but not the other two: 20 (computed)
+ (b) Time or Newsweek but not U.S. News: 135 (computed)
+ (c) None of the three: 15 (computed)
 3. Product routes through the plant: 3 × 2 × 2 = 12 (computed)
 4. Six people, three together: 3! × 4! = 144 (computed)
 5. Four-letter sequences from CUPERTINO (9 distinct letters):
@@ -2530,26 +2541,26 @@ C(6,3) − 0 = 20 (all-history impossible with only 2 History books)
 21. COMMUNICATION (13 letters; C 2, O 2, M 2, N 2, I 2): 13!
 divided by (2! 2! 2! 2! 2!) = 194,594,400 (computed)
 22. (a) Flush: 4 × C(13,5) = 5,148 (computed)
-    (b) Three of a kind: 13 × C(4,3) × C(12,2) × 4 × 4 = 54,912
-    (computed)
-    (c) Two pairs: C(13,2) × C(4,2) × C(4,2) × 11 × 4 = 123,552
-    (computed)
-    (d) Straight: 10 × 4^5 = 10,240 (computed)
+ (b) Three of a kind: 13 × C(4,3) × C(12,2) × 4 × 4 = 54,912
+ (computed)
+ (c) Two pairs: C(13,2) × C(4,2) × C(4,2) × 11 × 4 = 123,552
+ (computed)
+ (d) Straight: 10 × 4^5 = 10,240 (computed)
 23. Three-letter symbols: 26^3 = 17,576 (computed)
 24. Four-digit odd numbers: 9 × 10 × 10 × 5 = 4,500 (computed)
 25. Seven people in a line: 7! = 5,040; in a circle: (7 − 1)! =
 720 (computed)
 26. (a) Committees of five from 15 delegates: C(15,5) = 3,003
-    (computed)
-    (b) Committees of three with at least one American: C(15,3) −
-    C(9,3) = 371 (computed)
-    (c) Committees of four with no Russians: C(10,4) = 210
-    (computed)
-    (d) Committees of three with more Americans than Russians:
-    C(6,3) + C(6,2) C(5,1) + C(6,2) C(4,1) + C(6,1) C(4,2) = 191
-    (computed)
-    (e) Committees of three not all American: C(15,3) − C(6,3) =
-    435 (computed)
+ (computed)
+ (b) Committees of three with at least one American: C(15,3) −
+ C(9,3) = 371 (computed)
+ (c) Committees of four with no Russians: C(10,4) = 210
+ (computed)
+ (d) Committees of three with more Americans than Russians:
+ C(6,3) + C(6,2) C(5,1) + C(6,2) C(4,1) + C(6,1) C(4,2) = 191
+ (computed)
+ (e) Committees of three not all American: C(15,3) − C(6,3) =
+ 435 (computed)
 27. Three heads in five flips: C(5,3) = 10 (computed)
 28. Routes, 3 north and 4 west: C(7,3) = 35 (computed)
 29. Volleyball photo, teams together: 2! × 3! × 3! = 72 (computed)
@@ -2565,23 +2576,23 @@ divided by (2! 2! 2! 2! 2!) = 194,594,400 (computed)
 DEFECT REGISTER — CHAPTER 7 (each defect is also disclosed at its
 site in the edition above)
 
-D7-1. Section 7.1 problems 5 and 6: the source prints the same pair
+Defect 7.1. Section 7.1 problems 5 and 6: the source prints the same pair
 of requests (V ∪ W and V ∩ W) twice, as two sibling lettered lists
 under the shared Problems 5–8 instruction. Both are carried as
 printed, and the computed answers give both parts for each
 problem; problems 7 and 8 (the two complement requests) follow
 without duplication.
-D7-2. Section 7.4, the ELEMENT permutations list: in the source's
+Defect 7.2. Section 7.4, the ELEMENT permutations list: in the source's
 printed list of the six arrangements of the labeled E's, the third
 and fourth arrangements drop the final T and the sixth subscript
 prints as a capital I. The list is carried in its evident intended
 form (six arrangements, each ending in T, numbered subscripts);
 the surrounding text counts exactly these six.
-D7-3. Example 7.5.7: the source directs solving "using section 6.5
+Defect 7.3. Example 7.5.7: the source directs solving "using section 6.5
 technique — permutations with similar elements." Permutations with
 similar elements is this book's Section 7.4 material; the "section
 6.5" reference is carried as printed and flagged here.
-D7-4. Section 7.4 problems 3, 5, and 6 (disclosed readings, flagged
+Defect 7.4. Section 7.4 problems 3, 5, and 6 (disclosed readings, flagged
 for the auditor): the answers follow the section's own stated
 circular rule, (n − 1)!. Problem 3's merry-go-round is the
 section's own circular-permutation illustration, whose passage
@@ -2589,21 +2600,22 @@ states that rotation does not generate a new permutation; the
 section states no flip identification for problem 5's chain or
 problem 6's key ring, so those are answered by the book's rule
 rather than by the necklace refinement (which would halve them).
-D7-5. Section 7.7's opening expansion list: the (x + y)^4 line
+Defect 7.5. Section 7.7's opening expansion list: the (x + y)^4 line
 prints its second term as "4 x^2 y" and the (x + y)^6 line prints
 its first term as "x 6". Both are carried corrected (4x^3 y;
 x^6), as the list's own stated observations require, and disclosed
 in place.
-D7-6. Section 7.6 problem 19 (disclosed reading): "Three face
+Defect 7.6. Section 7.6 problem 19 (disclosed reading): "Three face
 cards" in a 5-card hand is read as exactly three face cards, the
 other two cards non-face: C(12,3) × C(40,2) = 171,600.
-D7-7. Chapter review problems 18 and 22 (disclosed readings):
+Defect 7.7. Chapter review problems 18 and 22 (disclosed readings):
 problem 18's "the two of the officers must be women" is read as
 exactly two of the three officers women; problem 22's flush and
 straight are counted on the plain stated distributions (4 ×
 C(13,5) and 10 × 4^5), with no exclusion of straight flushes,
 because the statements state no exclusion.
-D7-8. Section 7.7 carries no list of learning objectives in the source (verified); none is invented in this edition.
+Defect 7.8. Section 7.7 carries no list of learning objectives in the
+source (verified at census); none is invented in this edition.
 The chapter landing page likewise carries no thumbnail image in
 the source; none is described.
 
@@ -2619,7 +2631,9 @@ computed answers separated above, each marked "(computed)"; and
 all 9 figures, described in place as Figures 7.1–7.9 from the
 values the surrounding worked examples and text themselves state
 (§7.1's four Venn diagrams, §7.2's three tree diagrams, §7.4's
-circle-seating diagram, §7.6's deck diagram). No figure in this chapter is backed by a function or data a reading could be computed from, so no figure narration was made for any of them; that limit is
+circle-seating diagram, §7.6's deck diagram). No figure in this
+chapter is backed by a function or data a graph engine could read,
+so no figure readings was made for any of them; that limit is
 disclosed at each figure. What could not be transferred: the
 diagrams' drawn geometry beyond the values the text states — the
 descriptions carry every number and relation the solutions depend

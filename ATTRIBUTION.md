@@ -1,5 +1,10 @@
 # Attribution
 
-Applied Finite Mathematics by Rupinder Sekhon and Roberta Bloom, licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0). Spoken edition produced by Accessible Diabetes Technology Consulting (ADTC): accessible text, per-page audio, and figure narration added; original text unaltered apart from disclosed apparatus.
+*Applied Finite Mathematics* by Rupinder Sekhon and Roberta Bloom,
+via LibreTexts, licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
 
-The source text is the LibreTexts edition of *Applied Finite Mathematics* (Sekhon & Bloom), as recorded in the production source record. License terms: see `LICENSE` in this repository.
+This spoken edition is a derivative accessibility conversion of that
+text, produced by Accessible Diabetes Technology Consulting (ADTC).
+No part of the source text's authorship is claimed by ADTC; the
+conversion, recordings, and audit are ADTC's work.

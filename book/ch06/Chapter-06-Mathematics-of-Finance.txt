@@ -26,9 +26,9 @@ In this chapter, you will learn to:
 - Solve financial problems that involve simple interest.
 - Solve problems involving compound interest.
 - Find the future value of an annuity, and the amount of payments to a
-  sinking fund.
+ sinking fund.
 - Find the present value of an annuity, and an installment payment on a
-  loan.
+ loan.
 
 The chapter contains: Section 6.1, Simple Interest and Discount; Section
 6.1.1, Simple Interest and Discount (Exercises); Section 6.2, Compound
@@ -877,7 +877,7 @@ power 365 times 5. $5000 equals P times 1.568225. $3188.32 equals P.
 ($5000 = P(1 + .09/365)^(365×5); $5000 = P(1.568225); $3188.32 = P.)
 
 $3188.32 invested into an account paying 9% compounded daily will
-accumulate to $5,000 in five years. (Defect D6-1: the source prints
+accumulate to $5,000 in five years. (Defect Defect 6.1: the source prints
 this amount once as "$3188,32" with a comma; the computed value, and
 the source's own preceding line, give $3188.32.)
 
@@ -992,7 +992,7 @@ the quantity one plus 0.0725 over 2, squared, minus 1, which is 0.0738.
 Print page 183.
 
 The effective interest rate is 7.38%.
-(Defect D6-2: the source's printed formula for Bank B uses 0.072 over
+(Defect Defect 6.2: the source's printed formula for Bank B uses 0.072 over
 2, copied from Bank A; with Bank B's stated 7.25% rate the value is
 0.0725 over 2, and the source's stated result, 0.0738, is the one that
 0.0725 gives — (1 + 0.0725/2)^2 − 1 = 0.07376… — so the formula is
@@ -1241,7 +1241,7 @@ future value is given by A equals P times e to the power r t
 
 If a bank pays an interest rate r per year, compounded continuously,
 then the effective interest rate is given by r effective equals e to
-the power r, minus 1 (r_EFF = e^r − 1). (Defect D6-3: the source's
+the power r, minus 1 (r_EFF = e^r − 1). (Defect Defect 6.3: the source's
 summary prints this line with the discrete case's wording, "compounded
 n times a year"; the formula e^r − 1 is the continuous case, as the
 section's own Example 6.2.7 shows, and it is carried that way here.)
@@ -1352,7 +1352,7 @@ has first term a equals 2 and common ratio x equals 3.
 
 37 plus 3.7 plus 0.37 plus 0.037 plus 0.0037
 (37 + 3.7 + 0.37 + 0.037 + 0.0037). This series has first term a equals
-37 and common ratio x equals 0.1. (Defect D6-4: the source prints the
+37 and common ratio x equals 0.1. (Defect Defect 6.4: the source prints the
 first term here as "a = 35"; the series it prints begins at 37, and
 each term is the preceding term times 0.1, so a = 37 is carried and
 the defect disclosed.)
@@ -1484,7 +1484,7 @@ m = 5000/40.5356 = $123.35.)
 
 Robert needs to deposit $123.35 at the end of each month for 3 years
 into an account paying 8% compounded monthly in order to have $5,000
-at the end of 3 years. (Defect D6-5: the source's closing sentence
+at the end of 3 years. (Defect Defect 6.5: the source's closing sentence
 says "at the end of 5 years"; the problem and its computation are for
 three years, and 3 years is carried.)
 
@@ -2013,9 +2013,9 @@ SECTION 6.5 — MISCELLANEOUS APPLICATION PROBLEMS
 Learning objectives. In this section, you will learn to apply the
 concepts for compound interest for savings and annuities to:
 1. Find the outstanding balance, partway through the term of a loan,
-   of the future payments still remaining on the loan.
+ of the future payments still remaining on the loan.
 2. Perform financial calculations in situations involving several
-   stages of savings and/or annuities.
+ stages of savings and/or annuities.
 3. Find the fair market value of a bond.
 4. Construct an amortization schedule for a loan.
 
@@ -2056,7 +2056,7 @@ mentioned in the problem. That is because we don't need to know that
 to find the balance.
 
 The original loan was for 30 years. 20 years have passed, so there are
-10 years still remaining. (Defect D6-6: the source's sentence reads
+10 years still remaining. (Defect Defect 6.6: the source's sentence reads
 "20 years have past so there are years still remaining" — the number
 of years is missing in the source; 10 is what its own next line uses:
 12 times 10 equals 120 payments still remain to be paid on this loan.)
@@ -2347,7 +2347,7 @@ power, equals $25 times the quantity, the quantity one plus 0.04 over
 P_2(1.18114) = $1014.20; P_2 = $559.90.)
 
 The present value of the lump-sum $1,000 is $552.07. The present value
-of the $25 semi-annual payments is $559.90. (Defect D6-7: the source's
+of the $25 semi-annual payments is $559.90. (Defect Defect 6.7: the source's
 summary line at this point says "the $30 semi-annual payments"; the
 payments in this example are $25, as its own computation shows, and
 $25 is carried.)
@@ -2544,7 +2544,7 @@ Learning objectives. In this section, you will review the concepts of
 Chapter 6 to:
 1. Re-examine the types of financial problems and classify them.
 2. Re-examine the vocabulary words used in describing financial
-   calculations.
+ calculations.
 
 We'd like to remind the reader that the hardest part of solving a
 finance problem is determining the category it falls into. So in this
@@ -2759,7 +2759,7 @@ Row: r over n — Interest rate per compounding period — If a bank
 account pays 3% interest compounded quarterly, then r over n equals
 0.03 over 4, which is 0.0075, corresponding to a rate of 0.75% per
 quarter. Some Finite Math books use the symbol i to represent r over
-n. (Defect D6-8: the source prints this quotient as "0.075"; 0.03
+n. (Defect Defect 6.8: the source prints this quotient as "0.075"; 0.03
 divided by 4 is 0.0075, which is also what its own "0.75% per quarter"
 says, and 0.0075 is carried.)
 Row: r effective — Effective Rate, Effective Annual Interest Rate,
@@ -3006,7 +3006,7 @@ The source publishes no answer key for this chapter. Every answer
 below was computed independently for this edition (exact arithmetic;
 money rounded to cents at the final step, as the chapter's examples
 do) and is marked "(computed)". Standing assumptions, applied only
-where a problem does not state them and stated here once: where a
+where a problem does not state them and noted here once: where a
 problem gives periodic payments and a rate but no compounding period,
 the compounding period is taken equal to the payment period (the
 chapter's own standing assumption, Sections 6.3–6.4); where a lump-sum
@@ -3333,7 +3333,7 @@ a constant payment at regular intervals. (The full vocabulary table
 of Section 6.6, carried there in full, is the chapter's own glossary.)
 
 ======================================================================
-DISCLOSURES AND SOURCE-DEFECT REGISTER — CHAPTER 6
+NOTES AND SOURCE-DEFECT REGISTER — CHAPTER 6
 ======================================================================
 
 What was carried: all six sections in full (prose, derivations,
@@ -3342,35 +3342,38 @@ glossary in full), all six problem sets in full (16 + 16 + 12 + 12 +
 18 + 20 items), and the Chapter Review's 36 problems in full. Every
 exercise answer was computed independently for this edition and is
 marked "(computed)"; the source publishes no answer key for this
-chapter.
+chapter. The computation script is preserved at work/compute_answers.py.
 
 The chapter's single figure — the Section 6.4 timeline diagram — is
 described in place (Figure 6.1) from the values stated in the prose
 around it ($1000 payments at the ends of years 1 and 2; present
 values $961.54 and $924.56; deposit $1886.10). No other figure exists
-in the chapter; no figure narration was needed, because no figure in this chapter is a function graph. No audio is attached to this chapter beyond the book's per-page audio, produced from this edition after its print-page markers are placed.
+in the chapter; no figure readings was needed, because no figure in
+this chapter is a function graph. No audio is attached to this chapter
+beyond the book's the standard per-page audio, produced from this edition
+after its the standard markers are placed.
 
 Source defects found and disclosed in place (never silently fixed):
-D6-1 (§6.2, Example 6.2.2): the result printed once as "$3188,32"
+Defect 6.1 (§6.2, Example 6.2.2): the result printed once as "$3188,32"
 with a comma; $3188.32 carried.
-D6-2 (§6.2, Example 6.2.5): Bank B's printed formula uses Bank A's
+Defect 6.2 (§6.2, Example 6.2.5): Bank B's printed formula uses Bank A's
 0.072; Bank B's stated rate is 7.25% and its stated result (0.0738)
 is the 0.0725 value; the formula is carried corrected and the defect
 disclosed at the site.
-D6-3 (§6.2 Summary): the continuous-compounding effective-rate line
+Defect 6.3 (§6.2 Summary): the continuous-compounding effective-rate line
 is printed with the discrete case's wording ("compounded n times a
 year"); the formula e^r − 1 is the continuous case and is carried as
 such.
-D6-4 (§6.3): the third geometric-series example's first term printed
+Defect 6.4 (§6.3): the third geometric-series example's first term printed
 as "a = 35"; the printed series begins at 37, and a = 37 is carried.
-D6-5 (§6.3, Example 6.3.3): the closing sentence says "at the end of
+Defect 6.5 (§6.3, Example 6.3.3): the closing sentence says "at the end of
 5 years" for a three-year problem; 3 years carried.
-D6-6 (§6.5, Example 6.5.1): the sentence "20 years have past so there
+Defect 6.6 (§6.5, Example 6.5.1): the sentence "20 years have past so there
 are years still remaining" omits the number of years; 10 is supplied
 from the source's own next line (12 × 10 = 120 payments).
-D6-7 (§6.5, Example 6.5.5): a summary line says "the $30 semi-annual
+Defect 6.7 (§6.5, Example 6.5.5): a summary line says "the $30 semi-annual
 payments" in the $25-payment example; $25 carried.
-D6-8 (§6.6 glossary): the r/n row prints 0.03/4 as "0.075"; the
+Defect 6.8 (§6.6 glossary): the r/n row prints 0.03/4 as "0.075"; the
 quotient is 0.0075 (as the same row's "0.75% per quarter" confirms),
 and 0.0075 is carried.
 Also carried with notes at their sites: §6.2 Example 6.2.3's
@@ -3380,35 +3383,38 @@ shorthand "A = (1 + r)^t" (the principal factor belongs in it);
 6.5.2's printed factor "1 + 05/2" (0.05 meant); §6.5 problem 12's
 cross-reference to "question 13" (the amount is problem 11's result).
 
-Count correction recorded during this conversion: §6.1's problem set has 16 items, not the 36 first counted — every exercises page in this
+Census correction recorded during this conversion (see
+CENSUS_ADDENDUM.md, run-3 correction): §6.1's problem set has 16
+items, not the addendum's original 36 — every exercises page in this
 book aggregates all seven problem sets, and the original hand count
 swept in cross-listed items. The chapter totals are 35 examples and
 130 exercises; the book totals stand at 264 examples and 1,308
 exercises pending the remaining chapters' hand checks.
 
-Correction note (December 9, 2026): the print book prints every
-Chapter 6 problem set twice — once in a collected block on folios
-171–178, the sets flowing one after another, and once at its own
-section's exercises pages. The first build of this edition carried
-each set once, at its section, and anchored the collected block's
-folio markers (172–178) inside the section copies; folio 170's
-marker likewise stood at the discount formula's first statement,
-in the Section 6.1 development, instead of at the formula's
-restatement in the Summary, where print folio 170 falls. This
-edition now reproduces the print structure in full: the collected
-block stands after Section 6.1's problem set, with folios 172–178
-anchored at their content inside it; every set stands again at its
-section; and folio 170's marker stands in the Summary at the
-restatement. Every marker 165–215 now stands in strict folio
-order, each at the content its print page carries. Section 6.1's
-set stands once: in print, its collected and section printings are
-the same pages (folio 171). The distinct items are unchanged — 35
-examples and 130 exercises; exercise statements are now carried
-244 times in all, exactly as print carries them. No page audio
-changed: the page recordings were produced from the printed book
-page by page and already carry the print structure, duplication
+Cure note (2026-12-09, follow-along cure): the print book
+prints every Chapter 6 problem set twice — once in a collected
+block on folios 171–178, the sets flowing one after another, and
+once at its own section's exercises pages. The first build of this
+edition carried each set once, at its section, and anchored the
+collected block's folio markers (172–178) inside the section
+copies; folio 170's marker likewise stood at the discount formula's
+first statement, in the Section 6.1 development, instead of at the
+formula's restatement in the Summary, where print folio 170 falls.
+This edition now reproduces the print structure in full: the
+collected block stands after Section 6.1's problem set, with folios
+172–178 anchored at their content inside it; every set stands
+again at its section; and folio 170's marker stands in the Summary
+at the restatement. Every marker 165–215 now stands in strict
+folio order, each at the content its print page carries. Section
+6.1's set stands once: in print, its collected and section printings
+are the same pages (folio 171). The distinct items are unchanged
+— 35 examples and 130 exercises; exercise statements are now
+carried 244 times in all, exactly as print carries them. No page
+audio changed: the the standard page audio was produced from the print
+PDF page by page (see the chapter's page notes and audio/the audio notes,
+run 7) and already carries the print structure, duplication
 included; every delivered audio file stands at the hash recorded
-for it in the audit receipts' collection manifest.
+for it in the assembly's COLLECTION_SHA256.csv.
 
 Assumptions in computed answers are disclosed at the answers header
 and at each affected answer: compounding period equal to the payment

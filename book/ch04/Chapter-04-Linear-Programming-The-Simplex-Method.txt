@@ -10,31 +10,37 @@ subscripts), slack variables y1, y2, and the objective value is Z
 example is carried step by step, and the complete exercise sets
 are included with all answers separated to the end of the
 edition. The source publishes no answer key for this chapter;
-every exercise answer was computed independently for this edition in exact rational arithmetic and is marked
+every exercise answer was computed independently for this edition
+in exact rational arithmetic and is marked
 "(computed)". One answer could not be computed: Section 4.4
 review problem 7 prints its first constraint with no relation and
 no right-hand side — in the web source AND on the printed page
-itself (verified by a visual check of printed folio 117) — so its answer is carried as UNAVAILABLE with the
+itself (verified by a visual check of printed folio 117, build
+run 19) — so its answer is carried as UNAVAILABLE with the
 reason, never guessed; disclosed at the problem, in the answers,
-and in the defect register (D4-1).
+and in the defect register (Defect 4.1).
 
 THE TABLEAUX. Section 4.2's worked example (Example 4.2.1) is
 solved in the source through ten tableau IMAGES whose entries
 exist in no text source. No tableau entry in this edition was
 read from any image. Every tableau below was RECOMPUTED exactly,
-step by step, in exact rational arithmetic, following the book's own prose steps, and is labeled "(recomputed)". Every value the prose itself states
+step by step, in exact rational arithmetic, following the book's
+own prose steps (work/recompute_tableaux.py, ), and
+is labeled "(recomputed)". Every value the prose itself states
 (the quotients 12 and 8, the pivot element 2, the intermediate
 basic solution x1 = 8, y1 = 4, Z = 320, the final bottom row
 20 y1 + 10 y2 + Z = 400, and the final solution x1 = 4, x2 = 8,
-Z = 400) agrees with the independent second computation exactly; there is no
+Z = 400) agrees with the recomputation exactly; there is no
 disagreement to disclose. Example 4.3.3's initial and final
 tableaux ARE printed as text in the source; they are carried as
-printed AND were recomputed — the second computation agrees with the
+printed AND were recomputed — the recomputation agrees with the
 printed final tableau entry for entry, recorded at the example.
 Section 4.3's two images are not tableaux at all: they are the
 two feasibility-region graphs of Example 4.3.2 (one for the
 minimization problem, one for its dual), described in place from
-the corner points and values the prose itself states (the chapter notes correct an earlier working description of them as tableaux). The chapter landing page's
+the corner points and values the prose itself states (the census
+addendum's description of them as tableaux is corrected in the
+chapter notes, ). The chapter landing page's
 thumbnail (a 3D polyhedron of the simplex algorithm, CC BY-SA
 3.0, Sdo via Wikipedia) is decorative and is not carried beyond
 this note.
@@ -141,7 +147,7 @@ describe mathematical modelling techniques that may include
 linear programming and related methods. [The source prints
 "industrial engineering hand management science"; "hand" is a
 source typo for "and", carried corrected here and registered as
-defect D4-6.]
+defect Defect 4.6.]
 
 In the rest of this section we'll explore six real world
 applications, and investigate what they are trying to accomplish
@@ -733,7 +739,8 @@ the next pivot identified. The only negative bottom entry is
 row 1: 4 divided by 1/2 = 8; row 2: 8 divided by 1/2 = 16. The
 smallest quotient is 8, so row 1 is identified, and the pivot
 element is the 1/2 in row 1, column x2. (The source prose for
-this step does not state the quotients; they are supplied by the second computation and labeled as such.)]
+this step does not state the quotients; they are supplied by the
+recomputation and labeled as such.)]
 
 We make the pivot element 1 by multiplying row 1 by 2, and we
 get
@@ -789,9 +796,10 @@ none will be left.
 [Tableau-count note: the web source names ten tableau images for
 this example (a, b, c, e, f, g, h, i, j, k — there is no "d" file
 in the source). The print PDF carries nine small tableau images
-across folios 107–110 (counted mechanically; image entries were not read). Every prose step of the example is
+across folios 107–110 (counted mechanically, ; image
+entries were not read). Every prose step of the example is
 covered by a recomputed tableau above regardless of the count
-difference, which is registered as defect D4-5.]
+difference, which is registered as defect Defect 4.5.]
 
 Print page 111.
 
@@ -962,7 +970,7 @@ Example 4.1.1 in section 4.1, where we solved it by the simplex
 method. [The cross-reference is the source's own error: the
 simplex solution is Example 4.2.1 in Section 4.2 — there is no
 Example 4.1.1; Section 4.1 carries no numbered examples.
-Registered as defect D4-3.]
+Registered as defect Defect 4.3.]
 
 We observe that the minimum value of the minimization problem is
 the same as the maximum value of the maximization problem; in
@@ -996,7 +1004,7 @@ Subject to: y1 + y2 ≤ 12; 2 y1 + y2 ≤ 16; y1 ≥ 0; y2 ≥ 0.
 
 Recall that we solved the above problem by the simplex method in
 Example 4.1.1, section 4.1. [Source cross-reference error again:
-Example 4.2.1, Section 4.2 — defect D4-3.] Therefore, we only
+Example 4.2.1, Section 4.2 — defect Defect 4.3.] Therefore, we only
 show the initial and final simplex tableau.
 
 The initial simplex tableau is [printed as text in the source;
@@ -1016,8 +1024,8 @@ Row 1: 0, 1, 2, −1, 0, | 8.
 Row 2: 1, 0, −1, 1, 0, | 4.
 Bottom row: 0, 0, 20, 10, 1, | 400.]
 
-[Second-computation check: this dual is the same LP as
-Example 4.2.1, and the exact second computation of its simplex run
+[Recomputation check : this dual is the same LP as
+Example 4.2.1, and the exact recomputation of its simplex run
 gives the identical final tableau, entry for entry — row 1:
 0, 1, 2, −1, 0, | 8; row 2: 1, 0, −1, 1, 0, | 4; bottom row:
 0, 0, 20, 10, 1, | 400. AGREEMENT: EXACT.]
@@ -1046,7 +1054,7 @@ and columns.
 4. Now write the dual problem associated with the transpose.
 5. Solve the dual problem by the simplex method learned in
 section 4.1. [Source error: the simplex method for maximization
-was learned in Section 4.2 — defect D4-3.]
+was learned in Section 4.2 — defect Defect 4.3.]
 6. The optimal solution is found in the bottom row of the final
 matrix in the columns corresponding to the slack variables, and
 the minimum value of the objective function is the same as the
@@ -1114,9 +1122,9 @@ Problem 6. Minimize z = 12 x1 + 10 x2 subject to x1 + x2 ≥ 6;
 Problem 7. Minimize z = 4 x1 + 6 x2 + 7 x3 subject to
 x1 + x2 + 2 x3 [the first constraint ends here — no relation and
 no right-hand side, in the web source and on the printed page
-itself (folio 117, visually verified); the problem
+itself (folio 117, visually verified ); the problem
 as printed is underdetermined and its answer is UNAVAILABLE —
-defect D4-1]; x1 + 2 x2 + x3 ≥ 30; x1, x2, x3 ≥ 0.
+defect Defect 4.1]; x1 + 2 x2 + x3 ≥ 30; x1, x2, x3 ≥ 0.
 
 Problem 8. Minimize z = 40 x1 + 48 x2 + 30 x3 subject to
 2 x1 + 2 x2 + x3 ≥ 25; x1 + 3 x2 + 2 x3 ≥ 30; x1, x2, x3 ≥ 0.
@@ -1185,7 +1193,7 @@ in every chapter of this edition.]
 
 ANSWERS — CHAPTER 4 (all computed for this edition in exact
 rational arithmetic; every result verified by substitution into
-the original constraints)
+the original constraints; )
 
 Section 4.2 problem set:
 1. Maximum z = 27 at x1 = 0, x2 = 9, x3 = 3. (computed)
@@ -1216,9 +1224,10 @@ Section 4.4 chapter review:
 6. Minimum z = 64 at x1 = 2, x2 = 4. (computed)
 7. UNAVAILABLE — the problem's first constraint prints with no
 relation and no right-hand side in the web source, and the
-printed page (folio 117) shows the same omission (visually verified): the constraint reads "x1 + x2 + 2 x3"
+printed page (folio 117) shows the same omission (visually
+verified, ): the constraint reads "x1 + x2 + 2 x3"
 and stops. As printed the problem is underdetermined; the
-answer is not guessed. (Defect D4-1.)
+answer is not guessed. (Defect Defect 4.1.)
 8. Minimum z = 570 at x1 = 15/4, x2 = 35/4, x3 = 0. (computed)
 9. Maximum profit $23,000 at 0 small ovens, 80 medium ovens, and
 100 large ovens. (computed)
@@ -1234,38 +1243,43 @@ recall quizzes, and 10 recall-plus quizzes. (computed)
 DEFECT REGISTER — CHAPTER 4 (each defect is also disclosed at
 its site in the edition above)
 
-D4-1. Section 4.4 review problem 7: the first constraint prints
+Defect 4.1. Section 4.4 review problem 7: the first constraint prints
 as "x1 + x2 + 2 x3" with NO relation and NO right-hand side —
 in the web source, in the print PDF's text layer, and on the
-printed page itself (folio 117 rendered and read: the printed array shows the constraint ending at "2 x3" with
+printed page itself (folio 117 rendered and read, :
+the printed array shows the constraint ending at "2 x3" with
 blank space where the relation and right-hand side would stand;
 the second constraint prints completely, "x1 + 2 x2 + x3 ≥ 30").
 The problem as printed is underdetermined; its answer is
 carried UNAVAILABLE, never guessed.
 
-D4-2. Count correction: an earlier working note describes Section 4.3's two images as the initial and final tableaux of Example 4.3.3. They are not: they are the two
+Defect 4.2. Census correction : the run-18 census
+addendum describes Section 4.3's two images as the initial and
+final tableaux of Example 4.3.3. They are not: they are the two
 feasibility-region graphs of Example 4.3.2 (minimization graph
 on folio 113, dual graph on folio 114 — one image each, counted
 mechanically in the print PDF). Example 4.3.3's initial and
 final tableaux are printed as TEXT in the source and are carried
-as printed, with an exact second-computation check (agreement exact).
+as printed, with an exact recomputation check (agreement exact).
 The chapter's image count stands at 12 (10 tableaux in §4.2 +
 2 graphs in §4.3); only their description was wrong.
 
-D4-3. Source cross-reference errors in Section 4.3 (three
+Defect 4.3. Source cross-reference errors in Section 4.3 (three
 sites): the text twice calls the simplex solution of the Niki
 problem "Example 4.1.1 in section 4.1" and once says the dual is
 solved "by the simplex method learned in section 4.1". The
 example is Example 4.2.1 in Section 4.2; Section 4.1 carries no
 numbered examples. Carried as printed, flagged at each site.
 
-D4-4. Section 4.1's six applications are titled formulations in
+Defect 4.4. Section 4.1's six applications are titled formulations in
 prose, not numbered examples; Section 4.3's text cross-refers
-to the first of them as "Example 4.1.1" (see D4-3). This edition
-carries them as Application 1–6 under their source titles. The chapter's worked-example count: 4 numbered examples (4.2.1; 4.3.1–4.3.3) plus the six §4.1
+to the first of them as "Example 4.1.1" (see Defect 4.3). This edition
+carries them as Application 1–6 under their source titles. The
+chapter's worked-example count for count comparison: 4
+numbered examples (4.2.1; 4.3.1–4.3.3) plus the six §4.1
 formulations.
 
-D4-5. Tableau image counts differ between sources: the web
+Defect 4.5. Tableau image counts differ between sources: the web
 source names ten tableau images for Example 4.2.1 (a, b, c, e,
 f, g, h, i, j, k — no "d" file exists in the source), while the
 print PDF carries nine small tableau images across folios
@@ -1275,7 +1289,7 @@ without reading entries, which the tableau rule forbids. Every
 prose step is covered by a recomputed tableau in this edition
 regardless.
 
-D4-6. Minor source typos carried as printed (or corrected with
+Defect 4.6. Minor source typos carried as printed (or corrected with
 a flag at the site): "industrial engineering hand management
 science" (§4.1, corrected to "and" with a flag); "sells its cars
 though dealers" (§4.1, carried as printed); "the desire

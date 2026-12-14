@@ -1,93 +1,55 @@
 # Applied Finite Mathematics — Spoken Edition
 
-This repository holds the complete spoken edition of *Applied Finite
-Mathematics* by Rupinder Sekhon and Roberta Bloom: the whole book as
-accessible text, one verified recording for every print page, spoken
-narrations for the book's figures, and an offline player. It was built
-so a blind student who needs this book can have it tomorrow, not next
-semester.
+A complete spoken (audio + accessible text) edition of *Applied Finite
+Mathematics* by Rupinder Sekhon and Roberta Bloom (LibreTexts),
+produced by Accessible Diabetes Technology Consulting (ADTC) so a
+blind student can turn to the same work at the same moment as sighted
+classmates.
 
-**Listen online:** every recording can be played right in your browser,
-chapter by chapter and page by page — no download needed:
-https://ismaelcollazo.github.io/spoken-applied-finite-mathematics/
+## What is here
 
-## What's here
+- `book/` — the whole-book accessible text, the embedded HTML edition
+  (all audio embedded, works offline), and the page-range player,
+  plus the text of each chapter as its own file.
+- `audit-receipts/` — the auditor's summary (`AUDIT.md`), the audio
+  collection hash list (`COLLECTION_SHA256.csv`, 434 recordings), and
+  the page-audio manifest (`PAGE_AUDIO_MANIFEST.csv`, 415 print
+  pages).
+- The recordings themselves are in the release downloads: one zip per
+  chapter, plus a full-book zip.
 
-- `book/` — the whole book: the accessible text and embedded edition,
-  the offline player, and the text chapter by chapter.
-- `audit-receipts/` — the proof: the independent auditor's summary, the
-  start-to-finish production timeline, and the hash of every delivered
-  file.
-- The audio itself is in this repository's **Releases**: one zip per
-  chapter (front matter and back matter have their own zips), plus one
-  full-book zip with everything.
+Every print page carries a spoken marker ("Print page N") in the text
+and has its own recording. Every equation is spoken in words first,
+with the compact notation in parentheses after it.
 
-## How a blind student uses it
+## The December 9, 2026 correction
 
-Start with `START-HERE.md`. Short version: download a chapter zip,
-unzip it, open the player file in any browser — no internet needed —
-pick a start and end page, and listen. Every recording opens by naming
-its print page, and the text carries the same "Print page N" markers,
-so when a professor says "turn to page 214," the student goes to
-page 214.
+This is the corrected edition. In Chapter 6, the printed book prints
+every problem set twice — once in a collected block (folios 171–178)
+and once at its own section's exercise pages. The first edition
+carried each set once. The corrected edition reproduces the printed
+duplication in full, every Chapter 6 marker stands in strict folio
+order, and the whole book was re-audited end to end against the
+printed book after the correction: the re-audit passed at zero
+errors (see `audit-receipts/AUDIT.md`).
 
-## The audit receipt, in plain words
+If you find an error in this spoken edition, please report it to
+izzy_adtc@yahoo.com so it can be corrected.
 
-Every recording in this edition was verified against the text, and the
-finished book was examined end to end by an independent auditor who
-built none of it. This book publishes only because that audit closed
-at zero errors. The auditor's summary — including the three findings
-the first audit raised and how each one was closed — is in
-`audit-receipts/AUDIT.md`. `audit-receipts/PAGE_AUDIO_MANIFEST.csv`
-lists every print page's recording, its file, and its duration, and
-`audit-receipts/COLLECTION_SHA256.csv` carries the SHA-256 hash of
-every audio file, so anyone can re-verify any file against the
-receipt. How long the book took, start to finish, is in
-`audit-receipts/PRODUCTION_TIMELINE.md`. On December 9, 2026, the
-edition was corrected in one respect (Chapter 6, below) and the whole
-corrected book was re-audited end to end; the auditor's summary covers
-that correction and re-audit as well. The book's front matter also
-tells readers how to report an error if they find one.
+## Known limits (disclosed, as in the book itself)
 
-Final count, from the auditor's own recount: 267 worked examples,
-990 exercises (every one answered, except three the book itself prints
-incomplete — see Known limits), 129 figures, 415 page recordings, and
-19 figure recordings.
+- Three exercises in the book have answers that cannot be recovered
+  from any source; they are marked UNAVAILABLE in place and were
+  never guessed.
+- Four Chapter 5 figures are schematic curves with no function or
+  data behind them; they are described in words, with that limit
+  stated in place.
+- PDF pages 1–3 of the printed book carry no printed folio, so they
+  carry no marker and no page audio; they are listed as unnumbered
+  in the page index.
 
-## License and attribution
+## License
 
-Applied Finite Mathematics by Rupinder Sekhon and Roberta Bloom, licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0). Spoken edition produced by Accessible Diabetes Technology Consulting (ADTC): accessible text, per-page audio, and figure narration added; original text unaltered apart from disclosed apparatus.
-
-Full license terms are in `LICENSE`. About 95.6 percent of the book's
-pages carry the license declaration in the book itself; the pages that
-do not are front and back matter — stated here so nothing is hidden.
-
-## What is NOT here
-
-This repository holds a finished book and its receipts — the product
-of a service, not a download. Institutions that need *their own*
-textbook converted the same way can reach Accessible Diabetes
-Technology Consulting through its website: https://accessibledtc.com
-
-## Known limits, honestly
-
-- Chapter 5's four figure narrations are text-only: they are in the
-  text and the embedded edition, but no recordings were made for those
-  four figures. The other 19 figure narrations are recorded.
-- Three exercises are marked UNAVAILABLE in the book, because their
-  problem statements are cut off in the printed source itself
-  (§9.1 Problem 6, Chapter 4 Review Problem 7, Chapter 11 Review
-  Problem 12). No answers were invented for them.
-- Chapter 6 is carried exactly as printed: the print book prints
-  every Chapter 6 problem set twice — once in a collected block on
-  folios 171–178, the sets flowing one after another, and once at
-  its own section's exercises pages — and this edition reproduces
-  that duplication in full, so every page marker in the chapter
-  stands in strict folio order at the content its print page
-  carries. The first release of this edition carried each set once,
-  at its section, with the collected block's markers anchored inside
-  the section copies; that divergence was corrected on
-  December 9, 2026, and the corrected book passed a full re-audit
-  before this release (see `audit-receipts/AUDIT.md`).
-- The back matter carries the book's index twice and its glossary
-  placeholder exactly as printed.
+The source book is licensed CC BY 4.0 (see `ATTRIBUTION.md` and
+`LICENSE`). This spoken edition is a derivative accessibility
+conversion of that text.

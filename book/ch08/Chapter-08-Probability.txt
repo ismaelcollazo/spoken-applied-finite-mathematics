@@ -13,11 +13,16 @@ example is carried step by step, every content table row by row
 included — in this chapter most problem sets stand in table cells
 in the source, and they are carried completely from those cells —
 with all answers separated to the end of the edition. The source
-publishes no answer key for this chapter; every exercise answer was computed independently for this edition and is marked "(computed)". Print-page markers ("Print page N.", the
+publishes no answer key for this chapter; every exercise answer was
+computed independently for this edition and is
+marked "(computed)". Print-page markers ("Print page N.", the
 book's printed folio numbers, aligned against the print PDF) stand
 at every print-page boundary in this chapter (folios 261-301).
 This chapter's four figures are all schematic diagrams — two tree
-diagrams and two Venn diagrams — with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is
+diagrams and two Venn diagrams — with no function or data behind
+them that a graph engine could read, so each is described in place
+from the values the surrounding worked examples themselves state;
+no figure readings is made for any of them, and that limit is
 disclosed at each figure. The chapter landing page carries no
 thumbnail image in the source. Disclosures about anything not
 carried, and the register of source defects, appear in place and
@@ -113,7 +118,7 @@ The possibility BGB, for example, indicates that the first born is a boy, the se
 
 We illustrate these possibilities with a tree diagram.
 
-Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure — no function or data to compute a reading from): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure narration is made for this figure; that limit is stated here.
+Figure 8.1. (Figure in the source: Example8.1.2.png, the tree diagram for Example 8.1.2.) Description in place (schematic figure; no function or data behind it): a tree diagram for a family of three children. The first branching is boy (B) or girl (G) for the first child; each branch branches again B or G for the second child, and again B or G for the third child, giving the eight endpoints the text lists: BBB, BBG, BGB, BGG, GBB, GBG, GGB, GGG. No figure reading is made for this figure; that limit is noted here.
 
 Example 3
 
@@ -522,7 +527,7 @@ S=\1,2,3,4,5,6\, E=\2,4,6\, F=\5,6\, \text and E \cap F=\6\ .
 
 Print page 271.
 
-Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure narration is made for this figure; that limit is stated here.
+Figure 8.2. (Figure in the source: Section8.2.png, the Venn diagram for Example 8.2.4.) Description in place (schematic figure): a Venn diagram of the sample space S = {1, 2, 3, 4, 5, 6} with two overlapping regions, E = {2, 4, 6} and F = {5, 6}; the overlap E intersect F is {6}, exactly as the text states below. The print caption reads: The above figure shows S, E, F, and E intersect F. No figure reading is made for this figure; that limit is noted here.
 
 The above figure shows S, E, F, and E \cap F.
 
@@ -624,7 +629,7 @@ Therefore, P(A \cap S) = .60.
 
 Example 8
 
-The probability that this weekend will be cold is .6, the probability that it will be rainy is .7, and probability that it will be both cold and rainy is .5. What is the probability that it will be neither cold nor rainy?
+The probability that this weekend will be cold is.6, the probability that it will be rainy is.7, and probability that it will be both cold and rainy is.5. What is the probability that it will be neither cold nor rainy?
 
 Solution
 
@@ -872,7 +877,7 @@ Let R be the event that the marble drawn is red, and let W be the event that the
 
 We draw the following tree diagram.
 
-Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure narration is made for this figure; that limit is stated here.
+Figure 8.3. (Figure in the source: Example8.3.3.png, the tree diagram for Example 8.3.3.) Description in place (schematic figure): a tree diagram for drawing two marbles without replacement from a jar of 3 red and 4 white marbles. First draw: red with probability 3/7 or white with probability 4/7. After a red first draw, the second draw is red with probability 2/6 or white with probability 4/6; after a white first draw, the second draw is red with probability 3/6 or white with probability 3/6. The worked results the text derives from it are P(RR) = 6/42, P(RW) = 12/42, and P(one red and one white) = 24/42. No figure reading is made for this figure; that limit is noted here.
 
 Print page 278.
 
@@ -1204,7 +1209,7 @@ Let us now develop a formula for the conditional probability P(E | F).
 
 Suppose an experiment consists of n equally likely events. Further suppose that there are m elements in F, and c elements in E \cap F, as shown in the following Venn diagram.
 
-Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure narration is made for this figure; that limit is stated here.
+Figure 8.4. (Figure in the source: Section8.4.png, the Venn diagram for the conditional-probability derivation.) Description in place (schematic figure): a Venn diagram showing the sample space with events E and F overlapping; F holds m elements and E intersect F holds c elements, out of n equally likely outcomes in all -- the counts the derivation below uses to obtain P(E given F) = c/m. No figure reading is made for this figure; that limit is noted here.
 
 If the event F has occurred, the set of all possible outcomes is no longer the entire sample space, but instead, the subset F. Therefore, we only look at the set F and at nothing outside of F. Since F has m elements, the denominator in the calculation of P(E | F) is m. We may think that the numerator for our conditional probability is the number of elements in E. But clearly we cannot consider the elements of E that are not in F. We can only count the elements of E that are in F, that is, the elements in E \cap F. Therefore,
 
@@ -1782,7 +1787,7 @@ Events E and G are independent events because P(E \cap G) = P(E) P(G)
 
 Example 6
 
-The probability that Jaime will visit his aunt in Baltimore this year is .30, and the probability that he will go river rafting on the Colorado river is .50. If the two events are independent, what is the probability that Jaime will do both?
+The probability that Jaime will visit his aunt in Baltimore this year is.30, and the probability that he will go river rafting on the Colorado river is.50. If the two events are independent, what is the probability that Jaime will do both?
 
 Solution
 
@@ -1854,7 +1859,7 @@ P(A \cup B)=P(A)+P(B)-P(A) P(B)
 
 By letting P(B) = x, and substituting values, we get
 
-\beginarrayl .7=.5+x-.5 x \\ .7=.5+.5 x \\ .2=.5 x \\ .4=x \endarray
+\beginarrayl.7=.5+x-.5 x \\ .7=.5+.5 x \\ .2=.5 x \\ .4=x \endarray
 
 Therefore, P(B) = .4
 
@@ -2058,7 +2063,7 @@ he is taking math or English?
 
 If there are 35 students in a class, what is the probability that at least two have the same birthday?
 
-A student feels that her probability of passing accounting is .62, of passing mathematics is .45, and her passing accounting or mathematics is .85. Find the probability that the student passes both accounting and math.
+A student feels that her probability of passing accounting is.62, of passing mathematics is.45, and her passing accounting or mathematics is.85. Find the probability that the student passes both accounting and math.
 
 There are nine judges on the U. S. Supreme Court. Suppose that five are conservative and four are liberal. This year the court will act on six major cases. What is the probability that out of six cases the court will favor the conservatives in at least four?
 
@@ -2142,7 +2147,8 @@ If P(E ) = .3 and P(F) = .4 and E and F are independent, find P(E | F).
 
 ANSWERS TO CHAPTER 8 EXERCISES (computed)
 
-No exercise key exists in the source. Every answer below was computed exactly for this edition and is marked (computed).
+No exercise key exists in the source. Every answer below was computed
+exactly for this edition in and is marked (computed).
 Disclosed readings: exercise 8.1.6's sample space is given as the 6
 unordered pairs (the ordered form has 12 outcomes); review problem 14
 is read as six independent cases, each favoring the conservatives
@@ -2360,32 +2366,33 @@ R.26: 3/10 (computed)
 
 ======================================================================
 
-DISCLOSURES AND SOURCE DEFECT REGISTER — CHAPTER 8
+NOTES AND SOURCE DEFECT REGISTER — CHAPTER 8
 
-D8-1. Example 8.1.9 (with replacement): the source text says the event
+Defect 8.1. Example 8.1.9 (with replacement): the source text says the event
 E is 'that the sum of the numbers is four' but lists E = {(2, 3), (3, 2)},
 the outcomes for a sum of 5, matching the problem statement; carried as
 printed and flagged here. The same example's note says a replaced marble
 'is not available in the jar to be drawn again' — the opposite of the
 with-replacement meaning stated in its own first note; carried as printed
 and flagged here.
-D8-2. Section 8.3: the source sentence 'The is an important result, called
+Defect 8.2. Section 8.3: the source sentence 'The is an important result, called
 the Multiplication Rule' is carried as printed (read 'This is').
-D8-3. Exercise 8.1.6: the problem (two marbles drawn from four) does not
+Defect 8.3. Exercise 8.1.6: the problem (two marbles drawn from four) does not
 state ordered or unordered; the answer is given as the 6 unordered pairs
-with the ordered count (12) stated here.
-D8-4. Review problem 14 (Supreme Court): the problem gives no per-case
+with the ordered count (12) disclosed, per the census addendum.
+Defect 8.4. Review problem 14 (Supreme Court): the problem gives no per-case
 probability model; the answer reads the six cases as independent, each
 favoring the conservatives with probability 5/9 (the conservative share
 of the nine-justice court), disclosed at the answer.
-D8-5. All four figures are schematic (two tree diagrams, two Venn
-diagrams) and are described in place from the values the surrounding text states; no figure narration exists for this chapter
+Defect 8.5. All four figures are schematic (two tree diagrams, two Venn
+diagrams) and are described in place from the values the surrounding
+text states ; no figure readings exists for this chapter
 and no figure content is invented beyond what the text states.
-D8-6. The LibreTexts 'This page titled...' boilerplate lines are site
+Defect 8.6. The LibreTexts 'This page titled...' boilerplate lines are site
 apparatus, not book content, and are not carried; everything else in
 the source pages — prose, examples, tables cell by cell, and all 165
 exercises (33 + 26 + 34 + 26 + 20 + 26 review) — is carried above.
-D8-7. Folio 268 is a boilerplate-only print page (the Section 8.1.1
+Defect 8.7. Folio 268 is a boilerplate-only print page (the Section 8.1.1
 page's closing boilerplate in the PDF text layer); its marker stands at
 the corresponding content end, the Ch 1/Ch 7 footer-page pattern, and
 its page-audio script is the marker line alone.

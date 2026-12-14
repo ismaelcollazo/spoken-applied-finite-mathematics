@@ -6,7 +6,9 @@ About this edition: This is a complete spoken-math conversion of Chapter 1.
 Equations are given in spoken words first, with the compact printed notation
 after in parentheses. Every worked example is carried step by step, every
 table row by row, and the complete exercise sets are included, with all
-answers separated to the end of the edition. The graphs are computed exactly (rational arithmetic) from the line data stated in the text; each graph reading below was computed from that data, not copied from the picture.
+answers separated to the end of the edition. The graphs are read by an exact
+line-graph engine (rational arithmetic); each graph reading below was
+computed from the line data stated in the text, not copied from the picture.
 Audio readings of every graph reading are available as the companion MP3
 files named Finite_Math_Ch1_Fig_<figure number>.mp3. Print-page markers
 ("Print page N.", the book's printed folio numbers, aligned against the
@@ -221,7 +223,8 @@ left to right, with slope one half. Its y-intercept is negative one half,
 at the point zero, negative one half. Points marked on it include: the
 point three, one; the point five, two; the point seven, three.
 
-(Editorial note on Figure 1.4: the y-intercept, negative one half, is computed exactly for this edition from the parametric points; the source does not
+(Editorial note on Figure 1.4: the y-intercept, negative one half, is the
+engine's exact computation from the parametric points; the source does not
 state an intercept for this line.)
 
 Horizontal and Vertical Lines
@@ -394,7 +397,7 @@ is m equals the fraction negative one minus three, over two minus two,
 equals four over zero, equals undefined, as printed in the source
 (m = (−1 − 3)/(2 − 2) = 4/0 = undefined).
 
-(Editorial note — source defect D1-1: the numerator −1 − 3 equals −4, not
+(Editorial note — source defect Defect 1.1: the numerator −1 − 3 equals −4, not
 +4 as printed; the printed "4/0" carries the wrong sign. The conclusion is
 unaffected: division by zero is undefined either way, and the line is
 vertical. The printed computation is carried above as it appears in the
@@ -455,7 +458,8 @@ one, two; the point five, negative one. The construction starts at the
 point one, two, goes down three units and right four units, reaching the
 point five, negative one.
 
-(Editorial note on Figure 1.9: the y-intercept, eleven fourths, is computed exactly for this edition from the given point and slope; the source
+(Editorial note on Figure 1.9: the y-intercept, eleven fourths, is the
+engine's exact computation from the given point and slope; the source
 does not state an intercept for this line.)
 
 Alternatively, since three over negative four represents the same number,
@@ -780,7 +784,7 @@ Solution. Solving for y, we get: negative four y equals negative three x
 plus ten; y equals three fourths x, minus five halves (−4y = −3x + 10;
 y = (3/4)x − 5/2) — labeled "Standard Form" in the source.
 
-(Editorial note — source defect D1-2: the result just obtained is in
+(Editorial note — source defect Defect 1.2: the result just obtained is in
 slope-intercept form, as the example requested; the source's closing label
 "Standard Form" is a mislabel. Carried as printed, with this disclosure.)
 
@@ -1003,7 +1007,7 @@ slope m, as printed in the source, equals the fraction three hundred
 twelve minus thirty-two, over one hundred minus zero, equals nine fifths
 (slope m = (312 − 32)/(100 − 0) = 9/5).
 
-(Editorial note — source defect D1-3: the numerator's first number should
+(Editorial note — source defect Defect 1.3: the numerator's first number should
 be 212, the boiling point in Fahrenheit given in this same example, not
 312 as printed. Two hundred twelve minus thirty-two, over one hundred,
 equals nine fifths; the printed result 9/5 is correct. Carried as
@@ -1050,7 +1054,7 @@ twenty-four point five, over thirty minus zero, equals nine point five
 over thirty, equals zero point three two, as printed in the source
 (m = (34 − 24.5)/(30 − 0) = 9.5/30 = 0.32).
 
-(Editorial note — source defect D1-4: nine point five over thirty equals
+(Editorial note — source defect Defect 1.4: nine point five over thirty equals
 zero point three one six six, repeating; the source prints the rounded
 value 0.32 without saying it is rounded, and part (b) below is computed
 from the rounded slope. Carried as printed, with this disclosure. From
@@ -1337,7 +1341,7 @@ source: three point five x minus fourteen equals negative twenty-five x
 plus thirty-four; six x equals forty-eight; x equals eight dollars
 (3.5x − 14 = −25x + 34; 6x = 48; x = $8).
 
-(Editorial note — source defect D1-5: the first equation of part (c) is
+(Editorial note — source defect Defect 1.5: the first equation of part (c) is
 printed with "−25x"; the demand slope given in this same example is
 −2.5, and with −2.5x the next printed line follows: 3.5x − 14 = −2.5x +
 34 gives 6x = 48. The printed answer, x = $8, is correct. Carried as
@@ -1625,7 +1629,7 @@ $6,800, and a variable cost of $2.30 per bulb. The bulbs sell for $4
 each. How many bulbs must be produced to break-even?
 34) A company producing tire pressure gauges has fixed costs of $7,500,
 and a variable cost of $1.50 per item. (The source prints "$1.50 cents";
-see the defect register, D1-7.) If the gauges sell for $4.50, how many
+see the defect register, Defect 1.7.) If the gauges sell for $4.50, how many
 must be produced to break-even?
 35) A company is introducing a new cordless travel shaver before the
 Christmas holidays. It hopes to sell 15,000 of these shavers in December.
@@ -1947,7 +1951,7 @@ produce one additional item.
 is zero.
 
 ======================================================================
-DISCLOSURES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, WHAT WAS NOT
+NOTES — WHAT WAS CARRIED, HOW IT WAS VERIFIED, WHAT WAS NOT
 ======================================================================
 
 Carried in full: all five sections' prose, the chapter introduction, all
@@ -1960,30 +1964,34 @@ Sections 1.1, 1.2, 1.3, 1.4, 1.5 and the Chapter Review), and answers to
 all 132, separated above.
 
 Figures: all 14 figures of the chapter are graphs of lines whose data are
-stated in the text; each is read in place, computed exactly (in rational arithmetic) from the data stated in the text and checked against independently computed values, and each reading is also an audio file. No figure in this chapter is picture-only.
+stated in the text; each is read in place by the chapter's line-graph
+engine (exact rational arithmetic; Python and JavaScript implementations
+in parity; independent truth suite), and each reading is also an audio
+file. No figure in this chapter is picture-only.
 
 Source defects, disclosed in place where they occur and registered here:
-D1-1 (§1.2, Example 1.2.2): the printed slope numerator gives +4 where
+Defect 1.1 (§1.2, Example 1.2.2): the printed slope numerator gives +4 where
 −1 − 3 = −4; conclusion (undefined) unaffected.
-D1-2 (§1.3, Example 1.3.9): the source labels a slope-intercept result
+Defect 1.2 (§1.3, Example 1.3.9): the source labels a slope-intercept result
 "Standard Form."
-D1-3 (§1.4, Example 1.4.4): the slope computation prints 312 where the
+Defect 1.3 (§1.4, Example 1.4.4): the slope computation prints 312 where the
 example's own data give 212; result 9/5 unaffected.
-D1-4 (§1.4, Example 1.4.5): the slope 9.5/30 is printed rounded to 0.32
+Defect 1.4 (§1.4, Example 1.4.5): the slope 9.5/30 is printed rounded to 0.32
 without disclosure, and the 2025 prediction uses the rounded slope
 (exact-slope prediction ≈ 38.8 million, source prints 38.9).
-D1-5 (§1.5, Example 1.5.5(c)): the equilibrium equation prints −25x for
+Defect 1.5 (§1.5, Example 1.5.5(c)): the equilibrium equation prints −25x for
 −2.5x; the following line and answer are correct.
-D1-6 (§1.5, Example 1.5.6): the cost function is introduced with the
+Defect 1.6 (§1.5, Example 1.5.6): the cost function is introduced with the
 letter y where the rest of the example uses C; carried with the letter
 regularized to C and the substitution noted in place. (This is the one
 regularization in the chapter; it changes a letter, not a value.)
-D1-7 (§1.6, Review item 34): the source prints the variable cost as
+Defect 1.7 (§1.6, Review item 34): the source prints the variable cost as
 "$1.50 cents"; read as $1.50 in the answer computation, as the break-even
 arithmetic requires.
 Provenance note: Example 1.2.3's figure and Example 1.5.5's figure are
 hosted in the source on googleusercontent rather than the LibreTexts file
-store; both are the graphs of their examples' lines and are read from the text data like the others.
+store; both are the graphs of their examples' lines and are read by the
+engine from the text data like the others.
 
 Not carried: the LibreTexts site chrome, the per-page "last modified /
 license" footers (the book's CC BY 4.0 license is carried in the front
@@ -1993,7 +2001,12 @@ was dropped. The chapter's exercise pages present some items inside
 layout tables; those tables are presentation, not content tables, and
 their items are carried as numbered lists above.
 
-Verification status of this chapter file: the figure narrations were checked against independently computed values and a separate set of known-correct readings, and the exercise answers were computed with exact rational arithmetic. The independent audit of this chapter is a separate examination by an auditor who did not build it; this file does not claim a pass.
+Verification status of this chapter file: builder's conversion; the
+figure readings were checked by the engine's parity run (Python and
+JavaScript byte-identical) and its independent truth suite, and the
+exercise answers were computed with exact rational arithmetic. The
+independent audit of this chapter is a separate pass by a different
+worker; this file does not claim a pass.
 
 Source: Applied Finite Mathematics, Sekhon and Bloom, LibreTexts
 Bookshelves edition, shared under a CC BY 4.0 license; authored, remixed,

@@ -13,18 +13,26 @@ was computed independently for this edition in exact rational
 arithmetic and is marked "(computed)".
 
 THE IMAGE-ONLY MATRICES. Many of this chapter's transition
-matrices exist in the source only as images. At conversion, each such matrix was read from the PRINT PDF page image, the reading was recorded in the chapter's work files (matrix as read, with its printed folio cited), and the answer was then computed exactly from the recorded reading; each such reading is also stated in words at
+matrices exist in the source only as images. At conversion
+, each such matrix was read from the PRINT PDF
+page image, the reading was recorded in the chapter's work
+files (ch10/CHAPTER_NOTES.md, matrix as read with its printed
+folio cited), and the answer was then computed exactly from the
+recorded reading; each such reading is also stated in words at
 its site in this edition, so no answer depends on anything the
 listener cannot hear. All 18 image-dependent problems were
 legible in the print; none is unavailable. The two maze
 diagrams were read the same way, and their door lists are
 carried at the problems, so the maze problems can be worked
 from this edition alone. No figure in this chapter is a
-function-backed graph, so no graph narration is used;
+function-backed graph, so no graph-figure readings is used;
 every figure is described in place from its recorded reading or
 from the values the prose itself states.
 
-One count correction is registered at the end (D10-1): the print numbers fourteen worked examples in this chapter (10.1.1-10.1.6, 10.3.1-10.3.2, 10.4.1-10.4.6); the web source's heading count found thirteen. All fourteen are carried.
+One census correction is registered at the end (Defect 10.1): the
+print numbers fourteen worked examples in this chapter
+(10.1.1-10.1.6, 10.3.1-10.3.2, 10.4.1-10.4.6); the staged web
+source's heading count found thirteen. All fourteen are carried.
 
 Print-page markers ("Print page N.", the book's printed folio
 numbers, aligned against the print PDF) stand at every
@@ -438,10 +446,10 @@ find that it stabilizes.
 T^5 = the matrix with rows [0.333984, 0.666016], [0.333007,
 0.666992]. (The source prints the first row's second entry as
 "666015" with no decimal point; read as 0.666016 — see defect
-D10-2.) T^10 = the matrix with rows [0.33333397, 0.66666603],
+Defect 10.2.) T^10 = the matrix with rows [0.33333397, 0.66666603],
 [0.33333301, 0.66666698]. (The source prints the second row's
 first entry as ".333333301", one digit longer than its
-companions; carried as printed — see defect D10-2.)
+companions; carried as printed — see defect Defect 10.2.)
 
 And T^20 = the matrix with rows [1/3, 2/3], [1/3, 2/3], and
 T^n = the same matrix for n greater than 20.
@@ -906,7 +914,7 @@ a. A = the matrix with rows [0, 1], [0.4, 0.6].
 b. B = the matrix with rows [1, 0], [0.3, 0.7]. (The source's
 extract prints B's second row as "3, 7"; the printed page reads
 0.3, 0.7, as its own B^2 computation confirms — see defect
-D10-3.)
+Defect 10.3.)
 
 Solution
 
@@ -963,7 +971,7 @@ BestTV customers stay with BestTV. On the other hand, 30% of
 the CableCast customers switch to BestTV and 70% of CableCast
 customers stay with CableCast. (The source extract prints "Best
 RV" for BestTV once; the printed page reads BestTV — see defect
-D10-3.)
+Defect 10.3.)
 
 The transition matrix is given below: rows and columns in the
 order BestTV, CableCast: row BestTV: 0.60, 0.40. Row CableCast:
@@ -1012,7 +1020,7 @@ This helps us answer the next question.
 Print page 344.
 
 ------ EXAMPLE 10.3.2 (print-only — carried from the printed
-page, folio 344; see D10-1) ------
+page, folio 344; see Defect 10.1) ------
 
 Three companies, A, B, and C, compete against each other. The
 transition matrix T for people switching each month among them
@@ -1031,7 +1039,7 @@ large power and get the distribution.
 
 T^20 has every row [13/55, 3/11, 27/55]. (The source prints the
 result as "T^20 = [13/55, 3/11, 27/55]", a single row; the
-equilibrium vector is meant — verified by an exact second computation
+equilibrium vector is meant — verified by exact recomputation
 for this edition: [13/55, 3/11, 27/55] times T = itself.)
 
 In the long term, Company A has 13/55 (about 23.64%) of the
@@ -1070,7 +1078,7 @@ points are recorded in the chapter's marker record.)
 Print page 345.
 
 ------ EXERCISE 10.3.3 (in-text; print-only — carried from the
-printed page, folio 345; see D10-1) ------
+printed page, folio 345; see Defect 10.1) ------
 
 Can the equilibrium vector E be found without raising the
 matrix to higher powers?
@@ -1095,7 +1103,7 @@ From the first entry: 0.30 e + 0.30 = e, giving e = 3/7.
 Therefore, E = [3/7, 4/7].
 
 ------ EXERCISE 10.3.4 (in-text; print-only — carried from the
-printed pages, folios 345-346; see D10-1) ------
+printed pages, folios 345-346; see Defect 10.1) ------
 
 Does the long term market share distribution for a Markov chain
 depend on the initial market share?
@@ -1412,7 +1420,7 @@ those absorbing states from either S4 or S5. If you are in
 state S4 or S5, you always remain transitioning between states
 S4 or S5 and can never get absorbed into either state S1 or S2.
 (The source extract prints "S5m" once; the printed page reads
-S5 — see defect D10-3.)
+S5 — see defect Defect 10.3.)
 
 In the remainder of this section, we'll examine absorbing
 Markov chains with two classic problems: the random drunkard's
@@ -1583,7 +1591,7 @@ rearrange the matrix so that the rows and columns corresponding
 to the absorbing states are listed first. This is called the
 Canonical form. The transition matrix of Example 10.4.4 (the
 source extract says "Example 1"; the gambler's ruin matrix of
-Example 10.4.4 is meant — see defect D10-3) in the canonical
+Example 10.4.4 is meant — see defect Defect 10.3) in the canonical
 form is listed below: rows and columns in the order 0, 5K, 1K,
 2K, 3K, 4K — row 0: 1, 0, then 0, 0, 0, 0; row 5K: 0, 1, then
 0, 0, 0, 0; row 1K: 0.60, 0, then 0, 0.40, 0, 0; row 2K: 0, 0,
@@ -1865,7 +1873,7 @@ a. The matrix with rows [0.1, 0.4, 0.5], [0.5, -0.3, 0.8],
 b. The matrix with rows [0.2, 0.6, 0.2], [0, 0, 0], [0.3, 0.4,
 0.3]. (The source extract prints the third row as [0.3, 0.4,
 0.5]; the printed page reads [0.3, 0.4, 0.3] — either way the
-verdict is unchanged; see defect D10-3.)
+verdict is unchanged; see defect Defect 10.3.)
 
 2. A survey of computer buyers indicates that if a person buys
 an Apple computer, there is an 80% chance that their next
@@ -1912,7 +1920,7 @@ b. Find the probability of a business major switching to a
 Liberal Arts during their second quarter.
 c. Find the probability of a science major switching to Liberal
 Arts during their third quarter. (The source prints "Artsr" in
-part (c); read as Arts — see defect D10-3.)
+part (c); read as Arts — see defect Defect 10.3.)
 
 6. John Elway, the football quarterback for the Denver Broncos,
 called his own plays. At every play he had to decide to either
@@ -1986,7 +1994,8 @@ Every answer below was computed independently for this edition
 in exact rational arithmetic and is marked "(computed)". The
 source publishes no answer key for this chapter. Answers for
 the 18 problems whose matrices exist only as images were
-computed from the recorded readings of the printed pages (folio cited at each problem statement and in the
+computed from the builder's recorded readings of the printed
+pages (folio cited at each problem statement and in the
 chapter's work files); a sample of the remaining answers was
 spot-recomputed at placement and agreed exactly.
 
@@ -2156,7 +2165,12 @@ trap) is 3/7.
 
 DEFECT REGISTER AND DISCLOSURES — CHAPTER 10
 
-D10-1 (count correction; print-only content). The print numbers fourteen worked examples in this chapter and carries four in-text exercises in Section 10.3 (10.3.1-10.3.4); the web source's headings show one numbered example for Section 10.3 and two of the in-text exercises, and the chapter's first count of 13 examples follows the web count.
+Defect 10.1 (census correction; print-only content). The print
+numbers fourteen worked examples in this chapter and carries
+four in-text exercises in Section 10.3 (10.3.1-10.3.4); the
+staged web source's headings show one numbered example for
+Section 10.3 and two of the in-text exercises, and the census
+addendum's chapter total of 13 examples follows the web count.
 This edition carries all fourteen print-numbered examples and
 all four in-text exercises; the print-only pieces (Example
 10.3.2 and Exercises 10.3.3 and 10.3.4) were taken from the
@@ -2164,13 +2178,13 @@ printed pages (folios 344-346) and are disclosed at their
 sites. The Section 10.3 summary box likewise stands in the
 print at folio 344 and is carried there.
 
-D10-2 (Example 10.1.6 printing slips). The source prints T^5's
+Defect 10.2 (Example 10.1.6 printing slips). The source prints T^5's
 first row as [0.333984, "666015"] and T^10's second row first
 entry as ".333333301". The edition reads them as 0.666016 and
 0.33333301, the values the stabilizing pattern requires, and
 discloses both at the example.
 
-D10-3 (minor source typos, each resolved against the printed
+Defect 10.3 (minor source typos, each resolved against the printed
 page and disclosed at its site). Example 10.3.1's matrix B is
 printed in the web extract with second row "3, 7"; the printed
 page reads 0.3, 0.7, as the book's own B^2 computation
@@ -2185,22 +2199,23 @@ probability of moving to "the state represented by row j"; the
 destination is the state in column j, as the book's own
 conditional-probability bullet states.
 
-D10-4 (Section 10.3 problem 5(d) wording). The part asks
+Defect 10.4 (Section 10.3 problem 5(d) wording). The part asks
 whether the long term distribution differs from the one "as
 given in part (c)"; part (c) asks for the long term
 distribution itself, and the comparison intended is with the
 initial distribution of part (b). Carried as printed with the
 note at the problem; the answer (no difference) is unaffected.
 
-D10-5 (loose statements carried as printed, with notes).
-Section 10.2's objectives heading carries no list (the section is prose by design — recorded in the chapter notes). The
+Defect 10.5 (loose statements carried as printed, with notes).
+Section 10.2's objectives heading carries no list (the section
+is prose by design — recorded in the census addendum). The
 Section 10.3 summary box's second point, "V0 T^n = E", and
 Example 10.3.2's display "T^20 = [13/55, 3/11, 27/55]" are the
 book's shorthand for the limiting statements; both are carried
 as printed with a note at the site, and Example 10.3.2's
-equilibrium was verified by an exact second computation.
+equilibrium was verified by exact recomputation.
 
-D10-6 (Review problem 6(a) wording). "What is the probability
+Defect 10.6 (Review problem 6(a) wording). "What is the probability
 that he handed handoff on the two plays later" is carried with
 its evident reading (hands off two plays later) noted at the
 problem.
@@ -2212,9 +2227,15 @@ summary list, every content table (the chapter's tables are its
 matrices, each read row by row), and all 40 exercises with
 answers separated above, each marked "(computed)". The 41
 figures are transition/state diagrams, matrix display images,
-and the two maze diagrams; none is a function-backed graph, so no graph narration was used, and each is described in place from its recorded reading or from values the prose states — the readings are recorded in the chapter notes with folios. Eighteen problems' matrices were read from the printed
+and the two maze diagrams; none is a function-backed graph, so
+no graph-figure readings was used, and each is described in
+place from its recorded reading or from values the prose states
+— the readings are recorded in ch10/CHAPTER_NOTES.md with
+folios. Eighteen problems' matrices were read from the printed
 page images at conversion (all legible; none unavailable) and
-their answers computed exactly from the recorded readings; the remaining answers were computed in the initial pass and a sample of them was spot-recomputed at placement (5 of 5 agreed). What
+their answers computed exactly from the recorded readings; the
+remaining answers were computed in the census leg and a sample
+of them was spot-recomputed at placement (5 of 5 agreed). What
 is NOT carried: the chapter landing page's decorative thumbnail
 (noted at the introduction) and the source pages' LibreTexts
 license footers. Nothing else was omitted, and no answer was

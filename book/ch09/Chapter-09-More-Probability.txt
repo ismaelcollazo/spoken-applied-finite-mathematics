@@ -11,7 +11,9 @@ P(E | F), unions and intersections are spoken as "E union F" and
 example is carried step by step, every content table row by row
 (table cells in reading order), and the complete exercise sets are
 included with all answers separated to the end of the edition. The
-source publishes no answer key for this chapter; every exercise answer was computed independently for this edition and is marked "(computed)". One answer could not be computed:
+source publishes no answer key for this chapter; every exercise
+answer was computed independently for this edition
+and is marked "(computed)". One answer could not be computed:
 Section 9.1 problem 6 is truncated mid-word in both the web source
 and the print PDF, so its answer is carried as UNAVAILABLE with the
 reason, never guessed — disclosed at the problem, in the answers,
@@ -19,7 +21,10 @@ and in the defect register. Print-page markers ("Print page N.",
 the book's printed folio numbers, aligned against the print PDF)
 stand at every print-page boundary in this chapter (folios
 302-326). This chapter's six figures are all schematic tree or
-Venn diagrams with no function or data behind them to compute a reading from, so each is described in place from the values the surrounding worked examples themselves state; no figure narration is made for any of them, and that limit is disclosed at
+Venn diagrams with no function or data behind them that a graph
+engine could read, so each is described in place from the values
+the surrounding worked examples themselves state; no engine
+narration is made for any of them, and that limit is disclosed at
 each figure. The chapter landing page carries no thumbnail image
 in the source. Disclosures about anything not carried, and the
 register of source defects, appear in place and at the very end.
@@ -128,7 +133,7 @@ This is a binomial experiment because it meets all four conditions. First, there
 
 We draw a tree diagram to show all situations.
 
-Figure 9.1. Example 9.1.1. Tree diagram for four times at bat. Each at-bat branches to S, a hit, with probability .3, and F, no hit, with probability .7, so the tree has sixteen end branches. The six branches with exactly two hits are SSFF, SFSF, SFFS, FSSF, FSFS, and FFSS, and the prose below works from exactly those six sequences, each with probability (.3)^2(.7)^2. This figure is a schematic tree diagram; it is described here in place from the branch probabilities and outcome sequences the surrounding prose itself states. No figure narration is made for it.
+Figure 9.1. Example 9.1.1. Tree diagram for four times at bat. Each at-bat branches to S, a hit, with probability.3, and F, no hit, with probability.7, so the tree has sixteen end branches. The six branches with exactly two hits are SSFF, SFSF, SFFS, FSSF, FSFS, and FFSS, and the prose below works from exactly those six sequences, each with probability (.3)^2(.7)^2. This figure is a schematic tree diagram; it is described here in place from the branch probabilities and outcome sequences the surrounding prose itself states. No figure reading is made for it.
 
 Let us first find the probability of getting, for example, two hits. We will have to consider the six possibilities, SSFF, SFSF, SFFS, FSSF, FSFS, FFSS, as shown in the above tree diagram. We list the probabilities of each below.
 
@@ -273,21 +278,21 @@ Print page 308.
 11) A telemarketing executive has determined that for a particular product, 20% of the people contacted will purchase the product. If 10 people are contacted, what is the probability that at most 2 will buy the product?
 12) To the problem: "Five cards are dealt from a deck of cards, find the probability that three of them are kings," the following incorrect answer was offered by a student. 5C3 (1/13)^3(12/13)^2 What change would you make in the wording of the problem for the given answer to be correct?
 13) 63% of all registered voters in a large city voted in the last election. 20 registered voters from this city are randomly selected. Find the probability that
-   (part a) exactly half of them voted in the last election
-   (part b) all of them voted
+ (part a) exactly half of them voted in the last election
+ (part b) all of them voted
 14) 30% of customers at BigMart pay cash for their purchases. Suppose that 15 customers are randomly selected. Find the probability that
-   (part a) 5 or 6 of them pay cash
-   (part b) at most 1 pays cash
+ (part a) 5 or 6 of them pay cash
+ (part b) at most 1 pays cash
 Print page 309.
 
 15) 12% of all cars on Brighton Expressway exceed the speed limit. If 10 vehicles on this road are randomly selected and their speed is recorded by radar, find the probability that
-   (part a) none of them are exceeding the speed limit
-   (part b) 1 or 2 are exceeding the speed limit
+ (part a) none of them are exceeding the speed limit
+ (part b) 1 or 2 are exceeding the speed limit
 16) Suppose that 73% of all people taking a professional certification exam pass the exam. If 12 people who take this exam are randomly selected, find the probability that
-   (part a) exactly half of them pass the exam
-   (part b) all of them pass the exam
-   (part c) 8 or 9 of them pass the exam
-Disclosure at problem 6: the problem's text ends mid-word — "what is the probabi" — in both the web source and the print PDF (folio 307). The statement is carried above exactly as printed, cut off where the source cuts off. No target event is printed, so no answer is computed for it; the answers section carries it as UNAVAILABLE. See defect D9-1.
+ (part a) exactly half of them pass the exam
+ (part b) all of them pass the exam
+ (part c) 8 or 9 of them pass the exam
+Disclosure at problem 6: the problem's text ends mid-word — "what is the probabi" — in both the web source and the print PDF (folio 307). The statement is carried above exactly as printed, cut off where the source cuts off. No target event is printed, so no answer is computed for it; the answers section carries it as UNAVAILABLE. See defect Defect 9.1.
 
 Print page 310.
 
@@ -321,7 +326,7 @@ Let J I be the event that Jar I is chosen, J II be the event that Jar II is chos
 
 We illustrate using a tree diagram.
 
-Figure 9.2. Example 9.2.1. Tree diagram for the two jars. The first branch chooses Jar I or Jar II, each with probability 1/2. From Jar I (one black and four white marbles) the branches are black with probability 1/5 and white with probability 4/5, giving branch products 1/10 for black and 4/10 for white. From Jar II (four black and six white marbles) the branches are black with probability 4/10 and white with probability 6/10, giving branch products 2/10 for black and 3/10 for white. The solution below reads P(B) = 1/10 + 2/10 = 3/10 off exactly these branches. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+Figure 9.2. Example 9.2.1. Tree diagram for the two jars. The first branch chooses Jar I or Jar II, each with probability 1/2. From Jar I (one black and four white marbles) the branches are black with probability 1/5 and white with probability 4/5, giving branch products 1/10 for black and 4/10 for white. From Jar II (four black and six white marbles) the branches are black with probability 4/10 and white with probability 6/10, giving branch products 2/10 for black and 3/10 for white. The solution below reads P(B) = 1/10 + 2/10 = 3/10 off exactly these branches. Schematic tree diagram, described in place from the values the prose states ; no figure readings.
 
 The probability that a black marble is chosen is P(B) = 1/10 + 2/10 = 3/10.
 
@@ -339,7 +344,7 @@ Let us first visualize the problem.
 
 We are given a sample space S and two mutually exclusive events J I and J II. That is, the two events, J I and J II, divide the sample space into two parts such that JI union JII=S. Furthermore, we are given an event B that has elements in both J I and J II, as shown in the Venn diagram below.
 
-Figure 9.3. Example 9.2.1, Venn diagram. The sample space S is divided into two parts, Jar I and Jar II. The event B, a black marble, has elements in both parts, so B is drawn overlapping both partitions: B = (B intersect J I) union (B intersect J II). Schematic diagram, described in place from the prose; no figure narration.
+Figure 9.3. Example 9.2.1, Venn diagram. The sample space S is divided into two parts, Jar I and Jar II. The event B, a black marble, has elements in both parts, so B is drawn overlapping both partitions: B = (B intersect J I) union (B intersect J II). Schematic diagram, described in place from the prose ; no figure readings.
 
 From the Venn diagram, we can see that B=(B intersect J I) union (B intersect J II) Therefore:
 
@@ -391,7 +396,7 @@ We will do this problem both by using a tree diagram and by using Bayes' formula
 
 We draw a tree diagram.
 
-Figure 9.4. Example 9.2.2. Tree diagram for the appliance manufacturers. The first branch is Manufacturer A with probability .50, Manufacturer B with probability .30, and Manufacturer C with probability .20. From each manufacturer a branch leads to "needs repair" with probability .06 from A, .05 from B, and .04 from C, giving the repair branch products .030, .015, and .008 that the solution below uses. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+Figure 9.4. Example 9.2.2. Tree diagram for the appliance manufacturers. The first branch is Manufacturer A with probability.50, Manufacturer B with probability.30, and Manufacturer C with probability.20. From each manufacturer a branch leads to "needs repair" with probability.06 from A, .05 from B, and.04 from C, giving the repair branch products.030, .015, and.008 that the solution below uses. Schematic tree diagram, described in place from the values the prose states ; no figure readings.
 
 The probability P(A | R), for example, is a fraction whose denominator is the sum of all probabilities of all branches of the tree that result in an appliance that needs repair before the warranty expires, and the numerator is the branch that is associated with Manufacturer A. P(B | R) and P(C | R) are found in the same way.
 
@@ -466,27 +471,27 @@ SECTION 9.2 PROBLEM SET: BAYES' FORMULA
 SECTION 9.2 PROBLEM SET: BAYES' FORMULA
 
 1) Jar I contains five red and three white marbles, and Jar II contains four red and two white marbles. A jar is picked at random and a marble is drawn. Draw a tree diagram below, and find the following probabilities.
-   (part a) P(marble is red)
-   (part b) P(It came from Jar II | marble is white)
-   (part c) P(Red | Jar I)
+ (part a) P(marble is red)
+ (part b) P(It came from Jar II | marble is white)
+ (part c) P(Red | Jar I)
 2) In Mr. Symons' class, if a student does homework most days, the chance of passing the course is 90%. On the other hand, if a student does not do homework most days, the chance of passing the course is only 20%. H = event that the student did homework C = event that the student passed the course Mr. Symons claims that 80% of his students do homework on a regular basis. If a student is chosen at random from Mr. Symons' class, find the following probabilities.
-   (part a) P(C)
-   (part b) P(H|C)
-   (part c) P(C|H)
+ (part a) P(C)
+ (part b) P(H|C)
+ (part c) P(C|H)
 3) A city has 60% Democrats, and 40% Republicans. In the last mayoral election, 60% of the Democrats voted for their Democratic candidate while 95% of the Republicans voted for their candidate. Which party's mayor runs city hall?
 4) In a certain population of 48% men and 52% women, 56% of the men and 8% of the women are color-blind.
-   (part a) What percent of the people are color-blind?
-   (part b) If a person is found to be color-blind, what is the probability that the person is a male?
+ (part a) What percent of the people are color-blind?
+ (part b) If a person is found to be color-blind, what is the probability that the person is a male?
 5) A test for a certain disease gives a positive result 95% of the time if the person actually carries the disease. However, the test also gives a positive result 3% of the time when the individual is not carrying the disease. It is known that 10% of the population carries the disease. If a person tests positive, what is the probability that he or she has the disease?
 6) A person has two coins: a fair coin and a two-headed coin. A coin is selected at random, and tossed. If the coin shows a head, what is the probability that the coin is fair?
 7) A computer company buys its chips from three different manufacturers. Manufacturer I provides 60% of the chips and is known to produce 5% defective; Manufacturer II supplies 30% of the chips and makes 4% defective; while the rest are supplied by Manufacturer III with 3% defective chips. If a chip is chosen at random, find the following probabilities:
-   (part a) P(the chip is defective)
-   (part b) P(chip is from Manufacturer II | defective)
-   (part c) P(defective |chip is from manufacturer III)
+ (part a) P(the chip is defective)
+ (part b) P(chip is from Manufacturer II | defective)
+ (part c) P(defective |chip is from manufacturer III)
 8) Lincoln Union High School District is made up of three high schools: Monterey, Fremont, and Kennedy, with an enrollment of 500, 300, and 200, respectively. On a given day, the percentage of students absent at Monterey High School is 6%, at Fremont 4%, and at Kennedy 5%. If a student is chosen at random, find the probabilities below: Hint: Convert the enrollments into percentages.
-   (part a) P(the student is absent)
-   (part b) P(student is from Kennedy | student is absent)
-   (part c) P(student is absent | student is from Fremont)
+ (part a) P(the student is absent)
+ (part b) P(student is from Kennedy | student is absent)
+ (part c) P(student is absent | student is from Fremont)
 Print page 315.
 
 9. At a retail store, 20% of customers use the store’s online app to assist them when shopping in the store ; 80% of store shoppers don’t use the app.
@@ -513,7 +518,7 @@ a. Find the probability that a woman at this clinic is pregnant and tests positi
 
 b. Find the probability that a woman at this clinic is actually pregnant given that she tests positive.
 
-Disclosure: problems 9 and 10 stand in paragraphs after the problem list in the source (not as list items); they are carried here in their numbered sequence, 9 and 10, exactly as printed. Print cross-check: folio 315 opens at problem 9. See defect D9-2.
+Disclosure: problems 9 and 10 stand in paragraphs after the problem list in the source (not as list items); they are carried here in their numbered sequence, 9 and 10, exactly as printed. Print cross-check: folio 315 opens at problem 9. See defect Defect 9.2.
 
 Print page 316.
 
@@ -668,11 +673,11 @@ Do the following problems using the expected value concepts learned in this sect
 Print page 320.
 
 13) In a housing development, 35% of households have no school age children, 20% of households have 1 school age child, 25% of households have 2 school age children, 15% have 3, and 5% have 4 school age children.
-   (part a) Find the average number of children per household
-   (part b) If there are 300 homes in this housing development, what is the total number of children expected to attend school?
+ (part a) Find the average number of children per household
+ (part b) If there are 300 homes in this housing development, what is the total number of children expected to attend school?
 14) At a large community college, 30% of students take one course, 15% take two courses, 25% take three courses and 20% take four courses. The rest of the students take five courses.
-   (part a) What percent of students take 5 courses?
-   (part b) Find the average number of courses that students take.
+ (part a) What percent of students take 5 courses?
+ (part b) Find the average number of courses that students take.
 Print page 321.
 
 SECTION 9.4 — PROBABILITY USING TREE DIAGRAMS
@@ -699,7 +704,7 @@ Solution
 
 Let U be the event that the door has been unlocked and L be the event that the door has not been unlocked. We illustrate with a tree diagram.
 
-Figure 9.5. Example 9.4.1. Tree diagram for the four keys. The first try unlocks with probability 1/4, or fails with probability 3/4. After one failure, the second try unlocks with probability 1/3, or fails with probability 2/3. After two failures, the third try unlocks with probability 1/2, or fails with probability 1/2. The solution below reads the three unlocking branch products 1/4, (3/4)(1/3) = 1/4, and (3/4)(2/3)(1/2) = 1/4 off this tree. Schematic tree diagram, described in place from the values the prose states; no figure narration.
+Figure 9.5. Example 9.4.1. Tree diagram for the four keys. The first try unlocks with probability 1/4, or fails with probability 3/4. After one failure, the second try unlocks with probability 1/3, or fails with probability 2/3. After two failures, the third try unlocks with probability 1/2, or fails with probability 1/2. The solution below reads the three unlocking branch products 1/4, (3/4)(1/3) = 1/4, and (3/4)(2/3)(1/2) = 1/4 off this tree. Schematic tree diagram, described in place from the values the prose states ; no figure readings.
 
 The probability of unlocking the door in the first try = 1/4
 
@@ -719,7 +724,7 @@ Solution
 
 We illustrate using a tree diagram.
 
-Figure 9.6. Example 9.4.2. Tree diagram for drawing marbles (three black, two white; a white marble is recorded and put back, drawing continues until two black marbles are drawn). The branches that end with exactly two black marbles in at most three tries carry the probabilities listed beside them in the figure: two black marbles in the first two tries, 3/10; first black, second white, third black, 3/20; first white, second black, third black, 3/25. The solution below adds exactly these three values. Schematic tree diagram, described in place from the values the prose and figure state; no figure narration.
+Figure 9.6. Example 9.4.2. Tree diagram for drawing marbles (three black, two white; a white marble is recorded and put back, drawing continues until two black marbles are drawn). The branches that end with exactly two black marbles in at most three tries carry the probabilities listed beside them in the figure: two black marbles in the first two tries, 3/10; first black, second white, third black, 3/20; first white, second black, third black, 3/25. The solution below adds exactly these three values. Schematic tree diagram, described in place from the values the prose and figure state ; no figure readings.
 
 The probability that we will get two black marbles in the first two tries is listed adjacent to the lowest branch, and it = 3/10.
 
@@ -741,7 +746,7 @@ It is quite easy to find the probability of the event that none of the resistors
 
 Print page 323.
 
-The probabilities that R_1, R_2, R_3 will not fail are .93, .90, and .92 respectively. Therefore, the probability that none of the resistors fails = (.93)(.90)(.92) =.77.
+The probabilities that R_1, R_2, R_3 will not fail are.93, .90, and.92 respectively. Therefore, the probability that none of the resistors fails = (.93)(.90)(.92) =.77.
 
 Thus, the probability that at least one of them will fail = 1 -.77 =.23.
 
@@ -772,8 +777,8 @@ SECTION 9.5 — CHAPTER REVIEW
 SECTION 9.5 PROBLEM SET: CHAPTER REVIEW
 
 1) A coin is tossed five times. Find the following
-   (part a) P(2 heads and 3 tails)
-   (part b) P(at least 4 tails)
+ (part a) P(2 heads and 3 tails)
+ (part b) P(at least 4 tails)
 2) A dandruff shampoo helps 80% of the people who use it. If 10 people apply this shampoo to their hair, what is the probability that 6 will be dandruff free?
 3) A baseball player has a.250 batting average. What is the probability that he will have 2 hits in 4 times at bat?
 4) Suppose that 60% of the voters in California intend to vote Democratic in the next election. If we choose five people at random, what is the probability that at least four will vote Democratic?
@@ -782,21 +787,21 @@ SECTION 9.5 PROBLEM SET: CHAPTER REVIEW
 7) A company finds that one out of four new applicants overstate their work experience. If ten people apply for a job at this company, what is the probability that at most two will overstate their work experience?
 8) A missile has a 70% chance of hitting a target. How many missiles should be fired to make sure that the target is destroyed with a probability of.99 or more?
 9) Jar I contains 4 red and 5 white marbles, and Jar II contains 2 red and 4 white marbles. A jar is picked at random and a marble is drawn. Draw a tree diagram and find,
-   (part a) P(Marble is red)
-   (part b) P(It is white given that it came from Jar II)
-   (part c) P(It came from Jar II knowing that the marble drawn is white)
+ (part a) P(Marble is red)
+ (part b) P(It is white given that it came from Jar II)
+ (part c) P(It came from Jar II knowing that the marble drawn is white)
 10) Suppose a test is given to determine if a person is infected with HIV. If a person is infected with HIV, the test will detect it in 90% of the cases; and if the person is not infected with HIV, the test will show a positive result 3% of the time. If we assume that 2% of the population is actually infected with HIV, what is the probability that a person obtaining a positive result is actually infected with HIV?
 11) A car dealer’s inventory consists of 70% cars and 30% trucks. 20% of the cars and 10% of the trucks are used vehicles. If a vehicle chosen at random is used, find the probability that it is a car.
 12) Two machines make all the products in a factory, with the first machine making 30% of the products and the second 70%. The first machine makes defective products 3% of the time and the second machine 5% of the time.
-   (part a) Overall what percent of the products made are defective?
-   (part b) If a defective product is found, what is the probability that it was made on the second machine?
-   (part c) If it was made on the second machine, what is the probability that it is defective?
+ (part a) Overall what percent of the products made are defective?
+ (part b) If a defective product is found, what is the probability that it was made on the second machine?
+ (part c) If it was made on the second machine, what is the probability that it is defective?
 13) An instructor in a finite math course estimates that a student who does his homework has a 90% of chance of passing the course, while a student who does not do the homework has only a 20% chance of passing the course. It has been determined that 60% of the students in a large class do their homework.
-   (part a) What percent of all the students will pass?
-   (part b) If a student passes, what is the probability that he did the homework?
+ (part a) What percent of all the students will pass?
+ (part b) If a student passes, what is the probability that he did the homework?
 14) Cars are produced at three factories. Factory I produces 10% of the cars and it is known that 2% are defective. Factory II produces 20% of the cars and 3% are defective. Factory III produces 70% of the cars and 4% of those are defective. A car is chosen at random. Find the following probabilities:
-   (part a) P(The car is defective)
-   (part b) P(The car came from Factory III | the car is defective)
+ (part a) P(The car is defective)
+ (part b) P(The car came from Factory III | the car is defective)
 15) A stock has a 50% chance of a 10% gain, a 30% chance of no gain, and otherwise it will lose 8%. Find the expected return.
 16) A game involves rolling a pair of dice. One receives the sum of the face value of both dice in dollars. How much should one be willing to pay to roll the dice to make the game fair?
 17) A roulette wheel consists of numbers 1 through 36, 0, and 00. If the wheel shows an odd number you win a dollar, otherwise you lose a dollar. If you play the game ten times, what is your expectation?
@@ -827,17 +832,17 @@ Every answer below was computed independently for this edition and is marked "(c
 4. C(5,3)(1/4)^3(3/4)^2 = 45/512 = 0.0879 (computed)
 5. P(X>=3), n=5, p=4/5 = 2944/3125 = 0.942080 (computed)
 6. UNAVAILABLE — the problem's question is cut off mid-word in the source
-   ('...what is the probabi'), in both the web source and the print PDF (computed)
-   (folio 307). No target event is printed; not guessed. (computed)
+ ('...what is the probabi'), in both the web source and the print PDF (computed)
+ (folio 307). No target event is printed; not guessed. (computed)
 7. C(25,2)(1/20)^2(19/20)^23 = 0.2305 (computed)
 8. 1-(4/5)^4 = 369/625 = 0.5904 (computed)
 9. P(X>=3), n=5, p=1/2 = 1/2 = 0.5000 (computed)
 10. P(X<=2), n=4, p=1/2 = 11/16 = 0.6875 (computed)
 11. P(X<=2), n=10, p=1/5 = 0.6778 (computed)
 12. The offered answer treats the five draws as independent (p=1/13 each (computed)
-    trial). Change the wording so the draws ARE independent: e.g. 'A card (computed)
-    is drawn from a deck, replaced, and the deck reshuffled; this is done (computed)
-    five times. Find the probability that three of the draws are kings.' (computed)
+ trial). Change the wording so the draws ARE independent: e.g. 'A card (computed)
+ is drawn from a deck, replaced, and the deck reshuffled; this is done (computed)
+ five times. Find the probability that three of the draws are kings.' (computed)
 13a. C(20,10)(63/100)^10(37/100)^10 = 0.0875 (computed)
 13b. (63/100)^20 = 0.000097 (computed)
 14a. P(X=5)+P(X=6), n=15, p=3/10 = 0.3534 (computed)
@@ -882,8 +887,8 @@ Every answer below was computed independently for this edition and is marked "(c
 10. 0.03*500000 + 0.06*150000 - 25000 = $-1000 (expected loss) (computed)
 11. 40000/1000000 - 1 = $-0.96 (computed)
 12. Fair odds 15-to-2 against the champion losing: a $10 bet on the loser (computed)
-    returns $75 profit ($85 with the stake) if the champion loses. (Disclosed (computed)
-    reading of 'hope to receive'.) (computed)
+ returns $75 profit ($85 with the stake) if the champion loses. (Disclosed (computed)
+ reading of 'hope to receive'.) (computed)
 13a. 27/20 children per household (computed)
 13b. 300 * 27/20 = 405 children (computed)
 14a. 100-(30+15+25+20) = 10% take five courses (computed)
@@ -934,49 +939,52 @@ Every answer below was computed independently for this edition and is marked "(c
 23. (1/4)(1/2) + (3/4)(1/3) = 3/8 = 0.3750 (computed)
 24. P(>=2 green) = 9/20 = 0.4500 (computed)
 25. LITERAL reading ('at least three tries' = she fails tries 1-2): (7/20)^2 = 49/400 = 0.1225. (computed)
-    Alternative at-most-three-tries reading: 1-(7/20)^3 = 0.957125 — disclosed; conversion carries both. (computed)
+ Alternative at-most-three-tries reading: 1-(7/20)^3 = 0.957125 — disclosed; conversion carries both. (computed)
 26. 3 * (3/10)^2 * (1/10) = 27/1000 = 0.0270 (computed)
 27. P(one person red) = 1/3; P(at least one of two) = 5/9 = 0.5556 (computed)
 28. Andre leads the moment his wins exceed Pete's. Winning game 1 (1/2) (computed)
-    ends it at once; the only later winning path is Pete, Andre, Andre (computed)
-    (1/8). P(Andre declared winner) = 1/2 + 1/8 = 5/8 = 0.6250. (computed)
+ ends it at once; the only later winning path is Pete, Andre, Andre (computed)
+ (1/8). P(Andre declared winner) = 1/2 + 1/8 = 5/8 = 0.6250. (computed)
 
 ======================================================================
 
 DEFECT REGISTER AND DISCLOSURES — CHAPTER 9
 
-D9-1. Section 9.1 problem 6 is truncated mid-word ("...what is the
+Defect 9.1. Section 9.1 problem 6 is truncated mid-word ("...what is the
 probabi") in both the web source and the print PDF (folio 307). The
 statement is carried exactly as printed; no target event exists in
-any source, so its answer is UNAVAILABLE and was never guessed. Disclosed at the problem and in the answers.
+any source, so its answer is UNAVAILABLE and was never guessed
+. Disclosed at the problem and in the answers.
 
-D9-2. Section 9.2 problems 9 and 10 stand in paragraphs after the
+Defect 9.2. Section 9.2 problems 9 and 10 stand in paragraphs after the
 section's decimal problem list in the source, not as list items.
 They are carried in sequence as problems 9 and 10. Print confirms
 the placement: folio 315 opens at problem 9.
 
-D9-3. Section 9.3 problem 12's phrase "hope to receive" is read as
+Defect 9.3. Section 9.3 problem 12's phrase "hope to receive" is read as
 the profit on a winning $10 bet (the answers carry the reading
 explicitly: $75 profit, $85 with the stake returned).
 
-D9-4. Review problem 25 admits two readings. The answers carry the
+Defect 9.4. Review problem 25 admits two readings. The answers carry the
 literal reading first ("at least three tries" = she fails tries 1
 and 2: 49/400 = 0.1225) and the alternative at-most-three-tries
 reading second (1 - (7/20)^3 = 0.957125), both marked (computed).
 
-D9-5. All six figures in this chapter are schematic tree or Venn
-diagrams. Each is described in place from the branch probabilities and values the surrounding prose itself states; no figure narration is made for any of them, and no branch value has
+Defect 9.5. All six figures in this chapter are schematic tree or Venn
+diagrams. Each is described in place from the branch probabilities
+and values the surrounding prose itself states ; no
+figure readings is made for any of them, and no branch value has
 been invented beyond what the prose or the worked solution states.
 
-D9-6. The chapter landing page carries no content thumbnail image
+Defect 9.6. The chapter landing page carries no content thumbnail image
 in the source; there is no landing figure to describe.
 
-D9-7. Tables in this chapter are carried with their cells in
+Defect 9.7. Tables in this chapter are carried with their cells in
 reading order, row by row as the source's table structure gives
 them.
 
 What was carried: all prose, all 13 learning objectives, all 4
 definitions, all 16 worked examples step by step, all content
-tables, all 6 figures (described in place, D9-5), and all 80
+tables, all 6 figures (described in place, Defect 9.5), and all 80
 exercises with separated computed answers — 79 computed, 1
-(Section 9.1 problem 6) UNAVAILABLE for the reason at D9-1.
+(Section 9.1 problem 6) UNAVAILABLE for the reason at Defect 9.1.
